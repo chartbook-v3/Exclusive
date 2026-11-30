@@ -208,24 +208,29 @@ def matches_biz_keyword(title: str) -> bool:
     return any(p.search(title) for p in _ASCII_KW_PATTERNS)
 
 
-def load_history() -> tuple[list[str], list[str]]:
+def load_history() -> tuple[list[str], list[str], list[dict]]:
     if os.path.exists(HISTORY_FILE):
         try:
             with open(HISTORY_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
                 if isinstance(data, dict):
-                    return data.get("links", []), data.get("titles", [])
+                    return (
+                        data.get("links", []),
+                        data.get("titles", []),
+                        data.get("recent_sent_articles", []),
+                    )
                 if isinstance(data, list):
-                    return data, []
+                    return data, [], []
         except Exception:
             pass
-    return [], []
+    return [], [], []
 
 
-def save_history(links: list[str], titles: list[str]) -> None:
+def save_history(links: list[str], titles: list[str], recent_articles: list[dict] | None = None) -> None:
     data = {
         "links": links[-3000:],
         "titles": titles[-150:],
+        "recent_sent_articles": (recent_articles or [])[-300:],
     }
     with open(HISTORY_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
@@ -508,7 +513,14 @@ def trigger_next_github_workflow() -> None:
         print(f"[RELAY] Init exception: {e}")
 
 
-def run_scan_cycle(sent_links: list[str], sent_set: set[str], recent_titles: list[str], max_age_minutes: int, dry_run: bool) -> int:
+def run_scan_cycle(
+    sent_links: list[str],
+    sent_set: set[str],
+    recent_titles: list[str],
+    recent_articles: list[dict],
+    max_age_minutes: int,
+    dry_run: bool,
+) -> int:
     candidates = []
     with ThreadPoolExecutor(max_workers=8) as executor:
         futures = [
@@ -537,6 +549,15 @@ def run_scan_cycle(sent_links: list[str], sent_set: set[str], recent_titles: lis
             sent_links.append(item["link"])
             sent_set.add(item["link"])
             recent_titles.append(item["title"])
+            recent_articles.append(
+                {
+                    "source": f"[단독] {item['press']}",
+                    "title_en": "",
+                    "title_ko": item["title"],
+                    "url": item["link"],
+                    "ts": int(time.time()),
+                }
+            )
             sent_count += 1
             if not dry_run:
                 time.sleep(0.5)
@@ -552,7 +573,7 @@ def main():
     parser.add_argument("--max-age", type=int, default=DEFAULT_MAX_AGE_MINUTES, help="수집 허용 최대 경과 시간(분)")
     args = parser.parse_args()
 
-    sent_links, recent_titles = load_history()
+    sent_links, recent_titles, recent_articles = load_history()
     sent_set = set(sent_links)
 
     if os.getenv("GITHUB_ACTIONS") == "true" and not args.dry_run:
@@ -566,10 +587,10 @@ def main():
                     break
                 cycle_start = time.time()
                 print(f"[CYCLE {idx + 1}/{burst_cycles}] scanning...")
-                sent = run_scan_cycle(sent_links, sent_set, recent_titles, args.max_age, dry_run=False)
+                sent = run_scan_cycle(sent_links, sent_set, recent_titles, recent_articles, args.max_age, dry_run=False)
                 total_sent += sent
                 if sent > 0:
-                    save_history(sent_links, recent_titles)
+                    save_history(sent_links, recent_titles, recent_articles)
                 if idx < burst_cycles - 1:
                     elapsed = time.time() - cycle_start
                     remaining = actions_deadline - time.time()
@@ -580,13 +601,13 @@ def main():
                         time.sleep(sleep_sec)
         finally:
             if total_sent > 0:
-                save_history(sent_links, recent_titles)
+                save_history(sent_links, recent_titles, recent_articles)
                 git_push_history_in_actions()
             trigger_next_github_workflow()
     else:
-        sent = run_scan_cycle(sent_links, sent_set, recent_titles, args.max_age, dry_run=args.dry_run)
+        sent = run_scan_cycle(sent_links, sent_set, recent_titles, recent_articles, args.max_age, dry_run=args.dry_run)
         if sent > 0 and not args.dry_run:
-            save_history(sent_links, recent_titles)
+            save_history(sent_links, recent_titles, recent_articles)
 
 
 if __name__ == "__main__":
