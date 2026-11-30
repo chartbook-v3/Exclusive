@@ -64,7 +64,8 @@
     "https://www.bloter.net/news/articleView.html?idxno=679964",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12b19FWk55SHpUWENxVFVsS2VRU1FMbTE4bVZGX0ctWVdMQlBSRFpndHJfTVFyYjRvM1FZTGxWXzVYNl9PazVqYjZIYWJ4M3ZncGNpMU9aYlE0MVE?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=679969",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2a1ZlR2R2Z1ZFTnZ1VTVZMldlMVllU0RZMVU2Rm5jdThXX3BLY2tMMmQ5T041djU4NThkdVRYV0dDeG93NGxoRXRIX0RTNUhfMHRxdFYweTBjSTZnUkZLZHRQbw?oc=5"
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2a1ZlR2R2Z1ZFTnZ1VTVZMldlMVllU0RZMVU2Rm5jdThXX3BLY2tMMmQ5T041djU4NThkdVRYV0dDeG93NGxoRXRIX0RTNUhfMHRxdFYweTBjSTZnUkZLZHRQbw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vRkxaQ05RZWdqV05JZWlOVFBHZXZUN1NKcHVVVlVhbG84aXF6NXRIYmV4SHhoRHFFMXNfcjZVMlE1WUd5NzN2LU5sWEFwbzYtNmdra2w1Z1JVX0E?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -131,7 +132,8 @@
     "현대차, 'HDA 주역' 이찬규 상무 재영입…AVP본부 합류",
     "엔비디아 아성 넘보는 아마존…자체 AI 칩 외부 판매로 ‘1000억 달러’ 승부수｜Global Money Club",
     "한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준",
-    "‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과조차 없어 충격”"
+    "‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과조차 없어 충격”",
+    "코어위브, 메타에 공급한 AI 칩 담보로 43억 달러 조달 나선다｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -140,6 +142,13 @@
       "title_ko": "‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과조차 없어 충격”",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2a1ZlR2R2Z1ZFTnZ1VTVZMldlMVllU0RZMVU2Rm5jdThXX3BLY2tMMmQ5T041djU4NThkdVRYV0dDeG93NGxoRXRIX0RTNUhfMHRxdFYweTBjSTZnUkZLZHRQbw?oc=5",
       "ts": 1796039132
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "코어위브, 메타에 공급한 AI 칩 담보로 43억 달러 조달 나선다｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vRkxaQ05RZWdqV05JZWlOVFBHZXZUN1NKcHVVVlVhbG84aXF6NXRIYmV4SHhoRHFFMXNfcjZVMlE1WUd5NzN2LU5sWEFwbzYtNmdra2w1Z1JVX0E?oc=5",
+      "ts": 1796045222
     }
   ]
 }
