@@ -76,7 +76,8 @@
     "https://www.donga.com/news/Economy/article/all/20261201/135124410/2",
     "https://biz.chosun.com/it-science/ict/2026/12/02/ZOEUP5VPVJGVZPZCVXQZUAK3PM/",
     "https://biz.chosun.com/stock/market_trend/2026/12/02/MAEWQSL6VFDFPOXVQ2UBFDM7VI/",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYWRhMXB1Wmt1TWVyNFBzYzFudmJleDBUVHJCLURoRjdVbGhOY1BhcE9uWGRqLWx4RXVZTTNyQXlDRWktYzhwQnNBQjdTSzdSTGQ0cERjZmg4M2lNQnZiNw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYWRhMXB1Wmt1TWVyNFBzYzFudmJleDBUVHJCLURoRjdVbGhOY1BhcE9uWGRqLWx4RXVZTTNyQXlDRWktYzhwQnNBQjdTSzdSTGQ0cERjZmg4M2lNQnZiNw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Fc3hPQ1BaTEpfT0Fwc3dXbDVCV1hjSlc3QV92LWFZVmptVGQwcF9FeXlDeGtFTmQwelVMLUJod3FWQzhiS1ZzelBMYndrUXVQREtwbkQxRWpQNlU?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -155,7 +156,8 @@
     "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
     "LG전자, 英 모시스 영상 제작 협력 사업 좌초… 투자 2년 만에 지분 가치 ‘0원’",
     "美시마론 팔고 공장도 매물로… 한화솔루션, 수소탱크 사업 손뗀다",
-    "'순자산 시총 3배 380억' 케이지에이, M&A 시장 매물로 나왔다"
+    "'순자산 시총 3배 380억' 케이지에이, M&A 시장 매물로 나왔다",
+    "젠슨 황 돌아왔는데…‘불륜설’ 엔비디아 부사장은 휴직｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -248,6 +250,13 @@
       "title_ko": "'순자산 시총 3배 380억' 케이지에이, M&A 시장 매물로 나왔다",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYWRhMXB1Wmt1TWVyNFBzYzFudmJleDBUVHJCLURoRjdVbGhOY1BhcE9uWGRqLWx4RXVZTTNyQXlDRWktYzhwQnNBQjdTSzdSTGQ0cERjZmg4M2lNQnZiNw?oc=5",
       "ts": 1796163091
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "젠슨 황 돌아왔는데…‘불륜설’ 엔비디아 부사장은 휴직｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Fc3hPQ1BaTEpfT0Fwc3dXbDVCV1hjSlc3QV92LWFZVmptVGQwcF9FeXlDeGtFTmQwelVMLUJod3FWQzhiS1ZzelBMYndrUXVQREtwbkQxRWpQNlU?oc=5",
+      "ts": 1796168765
     }
   ]
 }
