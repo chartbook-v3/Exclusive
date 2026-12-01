@@ -71,7 +71,8 @@
     "https://www.hankyung.com/article/202612011371i",
     "https://www.hankyung.com/article/202612011698i",
     "https://www.hankyung.com/article/202612012093i",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yUUZvc3pobmpCYTNLSThyTEpBYldRUUdOZG0zZnJWLVVwampLSXdKX2VNSjNoSWVIdGlzLXZKWnBleXl2dkktWHBncGdiYjRfN3fSAVNBVV95cUxOWlZTVmFhc1QzNlIzOVJQLTlQdDNWX2xCZkhsdDEwZzRDX1E2YjhtSm9FRl9jUml6MU44TGVlZU9jX0xfY0JUT3ppU281dWN3bVhxQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yUUZvc3pobmpCYTNLSThyTEpBYldRUUdOZG0zZnJWLVVwampLSXdKX2VNSjNoSWVIdGlzLXZKWnBleXl2dkktWHBncGdiYjRfN3fSAVNBVV95cUxOWlZTVmFhc1QzNlIzOVJQLTlQdDNWX2xCZkhsdDEwZzRDX1E2YjhtSm9FRl9jUml6MU44TGVlZU9jX0xfY0JUT3ppU281dWN3bVhxQQ?oc=5",
+    "https://www.hankyung.com/article/2026120126491"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -145,7 +146,8 @@
     "삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
     "유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수",
     "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진",
-    "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장"
+    "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
+    "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발"
   ],
   "recent_sent_articles": [
     {
@@ -203,6 +205,13 @@
       "title_ko": "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yUUZvc3pobmpCYTNLSThyTEpBYldRUUdOZG0zZnJWLVVwampLSXdKX2VNSjNoSWVIdGlzLXZKWnBleXl2dkktWHBncGdiYjRfN3fSAVNBVV95cUxOWlZTVmFhc1QzNlIzOVJQLTlQdDNWX2xCZkhsdDEwZzRDX1E2YjhtSm9FRl9jUml6MU44TGVlZU9jX0xfY0JUT3ppU281dWN3bVhxQQ?oc=5",
       "ts": 1796116839
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
+      "url": "https://www.hankyung.com/article/2026120126491",
+      "ts": 1796117185
     }
   ]
 }
