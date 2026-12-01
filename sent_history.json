@@ -73,7 +73,9 @@
     "https://www.hankyung.com/article/202612012093i",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yUUZvc3pobmpCYTNLSThyTEpBYldRUUdOZG0zZnJWLVVwampLSXdKX2VNSjNoSWVIdGlzLXZKWnBleXl2dkktWHBncGdiYjRfN3fSAVNBVV95cUxOWlZTVmFhc1QzNlIzOVJQLTlQdDNWX2xCZkhsdDEwZzRDX1E2YjhtSm9FRl9jUml6MU44TGVlZU9jX0xfY0JUT3ppU281dWN3bVhxQQ?oc=5",
     "https://www.hankyung.com/article/2026120126491",
-    "https://www.donga.com/news/Economy/article/all/20261201/135124410/2"
+    "https://www.donga.com/news/Economy/article/all/20261201/135124410/2",
+    "https://biz.chosun.com/it-science/ict/2026/12/02/ZOEUP5VPVJGVZPZCVXQZUAK3PM/",
+    "https://biz.chosun.com/stock/market_trend/2026/12/02/MAEWQSL6VFDFPOXVQ2UBFDM7VI/"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -149,7 +151,9 @@
     "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진",
     "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
     "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
-    "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선"
+    "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
+    "LG전자, 英 모시스 영상 제작 협력 사업 좌초… 투자 2년 만에 지분 가치 ‘0원’",
+    "美시마론 팔고 공장도 매물로… 한화솔루션, 수소탱크 사업 손뗀다"
   ],
   "recent_sent_articles": [
     {
@@ -221,6 +225,20 @@
       "title_ko": "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
       "url": "https://www.donga.com/news/Economy/article/all/20261201/135124410/2",
       "ts": 1796139090
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "LG전자, 英 모시스 영상 제작 협력 사업 좌초… 투자 2년 만에 지분 가치 ‘0원’",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/02/ZOEUP5VPVJGVZPZCVXQZUAK3PM/",
+      "ts": 1796159197
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "美시마론 팔고 공장도 매물로… 한화솔루션, 수소탱크 사업 손뗀다",
+      "url": "https://biz.chosun.com/stock/market_trend/2026/12/02/MAEWQSL6VFDFPOXVQ2UBFDM7VI/",
+      "ts": 1796159199
     }
   ]
 }
