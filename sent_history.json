@@ -69,7 +69,8 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZEp0R3kxaEFTbHhnUTNXejJ4YUNoT2VLRHJkaFZxSFBMb1Njc29qOWVaZXJUeExPX2tiel9zbjc1WkFZOXpISEhYRVVZazZuSGg0NnV6ZFo4T00?oc=5",
     "https://biz.chosun.com/stock/stock_general/2026/12/01/CL624NRJ2REZXFVMJVIWKXNWMU/",
     "https://www.hankyung.com/article/202612011371i",
-    "https://www.hankyung.com/article/202612011698i"
+    "https://www.hankyung.com/article/202612011698i",
+    "https://www.hankyung.com/article/202612012093i"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -141,7 +142,8 @@
     "스페이스X, 트럼프 ‘골든돔’ 우주 요격체 첫 평가서 탈락｜Global Money Club",
     "박현주 회장 장남 준범씨, 미래에셋증권 팀장 초고속 승진",
     "삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
-    "유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수"
+    "유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수",
+    "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진"
   ],
   "recent_sent_articles": [
     {
@@ -185,6 +187,13 @@
       "title_ko": "유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수",
       "url": "https://www.hankyung.com/article/202612011698i",
       "ts": 1796102957
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진",
+      "url": "https://www.hankyung.com/article/202612012093i",
+      "ts": 1796107730
     }
   ]
 }
