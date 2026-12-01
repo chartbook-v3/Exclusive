@@ -66,7 +66,8 @@
     "https://www.bloter.net/news/articleView.html?idxno=679969",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2a1ZlR2R2Z1ZFTnZ1VTVZMldlMVllU0RZMVU2Rm5jdThXX3BLY2tMMmQ5T041djU4NThkdVRYV0dDeG93NGxoRXRIX0RTNUhfMHRxdFYweTBjSTZnUkZLZHRQbw?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vRkxaQ05RZWdqV05JZWlOVFBHZXZUN1NKcHVVVlVhbG84aXF6NXRIYmV4SHhoRHFFMXNfcjZVMlE1WUd5NzN2LU5sWEFwbzYtNmdra2w1Z1JVX0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZEp0R3kxaEFTbHhnUTNXejJ4YUNoT2VLRHJkaFZxSFBMb1Njc29qOWVaZXJUeExPX2tiel9zbjc1WkFZOXpISEhYRVVZazZuSGg0NnV6ZFo4T00?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZEp0R3kxaEFTbHhnUTNXejJ4YUNoT2VLRHJkaFZxSFBMb1Njc29qOWVaZXJUeExPX2tiel9zbjc1WkFZOXpISEhYRVVZazZuSGg0NnV6ZFo4T00?oc=5",
+    "https://biz.chosun.com/stock/stock_general/2026/12/01/CL624NRJ2REZXFVMJVIWKXNWMU/"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -135,7 +136,8 @@
     "한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준",
     "‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과조차 없어 충격”",
     "코어위브, 메타에 공급한 AI 칩 담보로 43억 달러 조달 나선다｜Global Money Club",
-    "스페이스X, 트럼프 ‘골든돔’ 우주 요격체 첫 평가서 탈락｜Global Money Club"
+    "스페이스X, 트럼프 ‘골든돔’ 우주 요격체 첫 평가서 탈락｜Global Money Club",
+    "박현주 회장 장남 준범씨, 미래에셋증권 팀장 초고속 승진"
   ],
   "recent_sent_articles": [
     {
@@ -158,6 +160,13 @@
       "title_ko": "스페이스X, 트럼프 ‘골든돔’ 우주 요격체 첫 평가서 탈락｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZEp0R3kxaEFTbHhnUTNXejJ4YUNoT2VLRHJkaFZxSFBMb1Njc29qOWVaZXJUeExPX2tiel9zbjc1WkFZOXpISEhYRVVZazZuSGg0NnV6ZFo4T00?oc=5",
       "ts": 1796072783
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "박현주 회장 장남 준범씨, 미래에셋증권 팀장 초고속 승진",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/CL624NRJ2REZXFVMJVIWKXNWMU/",
+      "ts": 1796084965
     }
   ]
 }
