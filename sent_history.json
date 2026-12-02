@@ -84,7 +84,8 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
     "https://www.inews24.com/view/2032949",
     "https://biz.chosun.com/stock/stock_general/2026/12/02/D66JYTQJUBE7ZDFT6RCL5TONXY/",
-    "https://www.mt.co.kr/industry/2026/12/02/2026120214234297802"
+    "https://www.mt.co.kr/industry/2026/12/02/2026120214234297802",
+    "https://www.hankyung.com/article/2026120255171"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -171,7 +172,8 @@
     "이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다",
     "초유의 제재 나오나⋯쿠팡 ISMS-P 인증취소 절차 돌입",
     "미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속",
-    "'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문"
+    "'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문",
+    "논란의 고려아연 투자 엔터사, 현직 증선위원도 초기 주주였다"
   ],
   "recent_sent_articles": [
     {
@@ -320,6 +322,13 @@
       "title_ko": "'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문",
       "url": "https://www.mt.co.kr/industry/2026/12/02/2026120214234297802",
       "ts": 1796196069
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "논란의 고려아연 투자 엔터사, 현직 증선위원도 초기 주주였다",
+      "url": "https://www.hankyung.com/article/2026120255171",
+      "ts": 1796203828
     }
   ]
 }
