@@ -82,7 +82,8 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRM2xXdS1ZemlPS18wM1oycGFJdUxyT1JuOUtMZXJsMk5DNUlMb2U4a3M3Ny1lMy1WMGpIUWZManZQSFpQaGVpVWtQS2JHeXQwQktJLW5PNTFTR0E?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNVU1bWszWDlpNFFoODdONGtEc0ZrZnJuOVdzTmVLX25lNnNQLTIzZENnTXA3a0swaThqaFIyRzM4aWVEamRtbTVvVVpQSWNxNGdsaGJuUGJOX2s?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
-    "https://www.inews24.com/view/2032949"
+    "https://www.inews24.com/view/2032949",
+    "https://biz.chosun.com/stock/stock_general/2026/12/02/D66JYTQJUBE7ZDFT6RCL5TONXY/"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -167,7 +168,8 @@
     "골드만 “스페이스X 칩 채권 사고 데이터센터 팔아라”｜Global Money Club",
     "미 법무부, 엔비디아에 소환장 발부…수사 협조 요청｜Global Money Club",
     "이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다",
-    "초유의 제재 나오나⋯쿠팡 ISMS-P 인증취소 절차 돌입"
+    "초유의 제재 나오나⋯쿠팡 ISMS-P 인증취소 절차 돌입",
+    "미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속"
   ],
   "recent_sent_articles": [
     {
@@ -302,6 +304,13 @@
       "title_ko": "초유의 제재 나오나⋯쿠팡 ISMS-P 인증취소 절차 돌입",
       "url": "https://www.inews24.com/view/2032949",
       "ts": 1796190081
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/02/D66JYTQJUBE7ZDFT6RCL5TONXY/",
+      "ts": 1796190645
     }
   ]
 }
