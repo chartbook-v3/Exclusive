@@ -79,7 +79,8 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYWRhMXB1Wmt1TWVyNFBzYzFudmJleDBUVHJCLURoRjdVbGhOY1BhcE9uWGRqLWx4RXVZTTNyQXlDRWktYzhwQnNBQjdTSzdSTGQ0cERjZmg4M2lNQnZiNw?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Fc3hPQ1BaTEpfT0Fwc3dXbDVCV1hjSlc3QV92LWFZVmptVGQwcF9FeXlDeGtFTmQwelVMLUJod3FWQzhiS1ZzelBMYndrUXVQREtwbkQxRWpQNlU?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=680184",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRM2xXdS1ZemlPS18wM1oycGFJdUxyT1JuOUtMZXJsMk5DNUlMb2U4a3M3Ny1lMy1WMGpIUWZManZQSFpQaGVpVWtQS2JHeXQwQktJLW5PNTFTR0E?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRM2xXdS1ZemlPS18wM1oycGFJdUxyT1JuOUtMZXJsMk5DNUlMb2U4a3M3Ny1lMy1WMGpIUWZManZQSFpQaGVpVWtQS2JHeXQwQktJLW5PNTFTR0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNVU1bWszWDlpNFFoODdONGtEc0ZrZnJuOVdzTmVLX25lNnNQLTIzZENnTXA3a0swaThqaFIyRzM4aWVEamRtbTVvVVpQSWNxNGdsaGJuUGJOX2s?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -161,7 +162,8 @@
     "'순자산 시총 3배 380억' 케이지에이, M&A 시장 매물로 나왔다",
     "젠슨 황 돌아왔는데…‘불륜설’ 엔비디아 부사장은 휴직｜Global Money Club",
     "몸값 3000억이 30억으로…고려아연, 타이드스퀘어 투자 '참패'",
-    "골드만 “스페이스X 칩 채권 사고 데이터센터 팔아라”｜Global Money Club"
+    "골드만 “스페이스X 칩 채권 사고 데이터센터 팔아라”｜Global Money Club",
+    "미 법무부, 엔비디아에 소환장 발부…수사 협조 요청｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -275,6 +277,13 @@
       "title_ko": "골드만 “스페이스X 칩 채권 사고 데이터센터 팔아라”｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRM2xXdS1ZemlPS18wM1oycGFJdUxyT1JuOUtMZXJsMk5DNUlMb2U4a3M3Ny1lMy1WMGpIUWZManZQSFpQaGVpVWtQS2JHeXQwQktJLW5PNTFTR0E?oc=5",
       "ts": 1796178381
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "미 법무부, 엔비디아에 소환장 발부…수사 협조 요청｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNVU1bWszWDlpNFFoODdONGtEc0ZrZnJuOVdzTmVLX25lNnNQLTIzZENnTXA3a0swaThqaFIyRzM4aWVEamRtbTVvVVpQSWNxNGdsaGJuUGJOX2s?oc=5",
+      "ts": 1796181995
     }
   ]
 }
