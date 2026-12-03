@@ -90,7 +90,8 @@
     "https://www.hankyung.com/article/202612025425i",
     "https://www.etnews.com/20261203000065",
     "https://www.mk.co.kr/news/business/12224828",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wVXQwMVRjRkdBRWRkbG9OX0xJNUl5S2FUV21GeEc0WmpaaWNfazBObnM4a2JCUXVUdm4wV3puWWJmazQxRE1QbjB3TXpJZGhtWVBwc1o2Mkw3R3FpZFdDQWtKSDY?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wVXQwMVRjRkdBRWRkbG9OX0xJNUl5S2FUV21GeEc0WmpaaWNfazBObnM4a2JCUXVUdm4wV3puWWJmazQxRE1QbjB3TXpJZGhtWVBwc1o2Mkw3R3FpZFdDQWtKSDY?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqNVEybGpfbl9QbjhULXV2MVRVdEl4bFFxMldhTUp3TS1MbGlsMkdxaEtrdjlhZVhPSDVLTGxTVDRmZmJRZVJpbXJ4eTkwMG5xMHfSAVNBVV95cUxQbTFaWGtVV1RzX09Lb2ctaGNVS1FiRl9qSkp3aTlrVkViVm5sSGM4X2o5QjBleEVJSFplNkh4dUd0eWtfS3RGaVVjcktXWmZXN2ZTRQ?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -183,7 +184,8 @@
     "디지털자산업 윤곽 드러내는 키움증권…코인송금·STO 동시 추진",
     "토스뱅크, 애플페이 오늘 시작",
     "재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다",
-    "中 로봇 수출통제에 정부 긴급회의…반도체 이어 로봇 공급망도 흔든다[Why&Next]"
+    "中 로봇 수출통제에 정부 긴급회의…반도체 이어 로봇 공급망도 흔든다[Why&Next]",
+    "오석송 메타바이오메드 대표 “적대적 M&A 공시보고 알아…대응책 마련할 것” [시그널]"
   ],
   "recent_sent_articles": [
     {
@@ -374,6 +376,13 @@
       "title_ko": "中 로봇 수출통제에 정부 긴급회의…반도체 이어 로봇 공급망도 흔든다[Why&Next]",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wVXQwMVRjRkdBRWRkbG9OX0xJNUl5S2FUV21GeEc0WmpaaWNfazBObnM4a2JCUXVUdm4wV3puWWJmazQxRE1QbjB3TXpJZGhtWVBwc1o2Mkw3R3FpZFdDQWtKSDY?oc=5",
       "ts": 1796262238
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "오석송 메타바이오메드 대표 “적대적 M&A 공시보고 알아…대응책 마련할 것” [시그널]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqNVEybGpfbl9QbjhULXV2MVRVdEl4bFFxMldhTUp3TS1MbGlsMkdxaEtrdjlhZVhPSDVLTGxTVDRmZmJRZVJpbXJ4eTkwMG5xMHfSAVNBVV95cUxQbTFaWGtVV1RzX09Lb2ctaGNVS1FiRl9qSkp3aTlrVkViVm5sSGM4X2o5QjBleEVJSFplNkh4dUd0eWtfS3RGaVVjcktXWmZXN2ZTRQ?oc=5",
+      "ts": 1796263319
     }
   ]
 }
