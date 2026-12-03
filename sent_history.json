@@ -95,7 +95,8 @@
     "https://www.hankyung.com/article/202612036904i",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLcWE5NnBBUEdJUFNxRm54b0pvelFSWjVqdTBreS0tLWk4Mk9vUDQ0bEFkWGNDSjFPdUFiZWFkeUkyd0VkS2JSdS1NVExGdTdUT2Q2WDNWYTdIRnM?oc=5",
     "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921",
-    "https://biz.chosun.com/moneymove/mmna/2026/12/03/HMRLXMTNY5CJVNT67HHIOC3MOI/"
+    "https://biz.chosun.com/moneymove/mmna/2026/12/03/HMRLXMTNY5CJVNT67HHIOC3MOI/",
+    "https://www.etnews.com/20261203000378"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -193,7 +194,8 @@
     "네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
     "엔비디아의 지원에도 31억 달러 AI 칩 대출 난관｜Global Money Club",
     "LG전자 中에 TV사업 매각…'60년 대한민국 TV' 역사속으로",
-    "[MM] [단독] 다우키움·CJ, 중앙일보 이사회 구성 합의... 신세계 추천 사외이사 1인만 미정"
+    "[MM] [단독] 다우키움·CJ, 중앙일보 이사회 구성 합의... 신세계 추천 사외이사 1인만 미정",
+    "클릭 한 번에 '성범죄자' 누명·영구정지…카카오톡 보안 취약점 또 노출"
   ],
   "recent_sent_articles": [
     {
@@ -419,6 +421,13 @@
       "title_ko": "[MM] [단독] 다우키움·CJ, 중앙일보 이사회 구성 합의... 신세계 추천 사외이사 1인만 미정",
       "url": "https://biz.chosun.com/moneymove/mmna/2026/12/03/HMRLXMTNY5CJVNT67HHIOC3MOI/",
       "ts": 1796277041
+    },
+    {
+      "source": "[단독] 전자신문",
+      "title_en": "",
+      "title_ko": "클릭 한 번에 '성범죄자' 누명·영구정지…카카오톡 보안 취약점 또 노출",
+      "url": "https://www.etnews.com/20261203000378",
+      "ts": 1796281457
     }
   ]
 }
