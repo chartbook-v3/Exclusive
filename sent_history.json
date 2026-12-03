@@ -97,7 +97,8 @@
     "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921",
     "https://biz.chosun.com/moneymove/mmna/2026/12/03/HMRLXMTNY5CJVNT67HHIOC3MOI/",
     "https://www.etnews.com/20261203000378",
-    "https://www.chosun.com/economy/stock-finance/2026/12/03/G5RDGOBYGQ2GGNDFME3DINJVMY/"
+    "https://www.chosun.com/economy/stock-finance/2026/12/03/G5RDGOBYGQ2GGNDFME3DINJVMY/",
+    "https://www.hankyung.com/article/202612037800i"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -197,7 +198,8 @@
     "LG전자 中에 TV사업 매각…'60년 대한민국 TV' 역사속으로",
     "[MM] [단독] 다우키움·CJ, 중앙일보 이사회 구성 합의... 신세계 추천 사외이사 1인만 미정",
     "클릭 한 번에 '성범죄자' 누명·영구정지…카카오톡 보안 취약점 또 노출",
-    "라닉스, 경영권 매각 추진… ‘장부가 350억’ 논현동 사옥도 판다"
+    "라닉스, 경영권 매각 추진… ‘장부가 350억’ 논현동 사옥도 판다",
+    "'삼성 D램 기술 中 유출' 공소청, 이씨 징역 10년·강씨 7년 구형"
   ],
   "recent_sent_articles": [
     {
@@ -437,6 +439,13 @@
       "title_ko": "라닉스, 경영권 매각 추진… ‘장부가 350억’ 논현동 사옥도 판다",
       "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/G5RDGOBYGQ2GGNDFME3DINJVMY/",
       "ts": 1796282658
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "'삼성 D램 기술 中 유출' 공소청, 이씨 징역 10년·강씨 7년 구형",
+      "url": "https://www.hankyung.com/article/202612037800i",
+      "ts": 1796283097
     }
   ]
 }
