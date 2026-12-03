@@ -102,7 +102,8 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOVRiMkwxS01Cc1ZGT0lGaC1YZFZiVk5JdFQ4UDlPZUozbEUyQzgzUF92MTBIdTFTckRfb3hPcXZzQnJNamZvbjZrOEFmbTdDYkHSAVNBVV95cUxOWmR3b2dZTEZSUFZYV1d5VFltNExtbld3Q0VqWE85TFRxQ3RYRmJUb2x4YmVNUlRNNi1fcklKbXJuTW1DaUQzT1Q3ckI3Z251OHAwNA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyQ3lnT3Z3NGtlWUNudTFxTE5ULUpRSzBqbE1nenRyVFhYX2hXSnd1SUctTDNlSkw1WTQ5cnk4cDVpaDRNRnpnSEZRWEtkTFdDdEV2Sm5TWkN6d0U?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ERl9jQ19hZzV5bldxVHIxbEZ1dllmOHdNdGFMaVE0SU1FaFZyRlg2YjN6UWR5ZmFMdjZ6YU4tNTM1UThqRTNnQkNEdkRqMGJoOVFYY2gyai1OSm8?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZzQxS1BYS0tQLUdXNFFBTnlIeHFMSEQ1dDlJRGlmMlVEaHJJNXVVdnRYMVo4NlJkUmF5NmV2QW1nS2xQd3EwV3N0ck9GcXA2WFA1WHZ5amRyN2M?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZzQxS1BYS0tQLUdXNFFBTnlIeHFMSEQ1dDlJRGlmMlVEaHJJNXVVdnRYMVo4NlJkUmF5NmV2QW1nS2xQd3EwV3N0ck9GcXA2WFA1WHZ5amRyN2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc3hmME9yVWVqVGFlSm56X09NTGZCR0xiNlgtNTVHZVZqbHZFU19pS0VlajlnWmUyWFlGRU1QRkVMZEpTd0ptelljWXVuMjY4TE9BTzNJNXpNajYwUzFv?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -207,7 +208,8 @@
     "신세계그룹, AI에 베팅...제프 베이조스 스타트업에 투자",
     "메타, 스마트폰 닮은 기기 검토…AI ‘뮤즈’ 중심 하드웨어 재편｜Global Money Club",
     "AI 고전하는 애플에 손 내민 메타…“협력하면서 경쟁할 것”｜Global Money Club",
-    "고속도로 운행 중단한 웨이모…“몸값 약 185조원에 직원 지분 매각 논의”｜Global Money Club"
+    "고속도로 운행 중단한 웨이모…“몸값 약 185조원에 직원 지분 매각 논의”｜Global Money Club",
+    "삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출"
   ],
   "recent_sent_articles": [
     {
@@ -482,6 +484,13 @@
       "title_ko": "고속도로 운행 중단한 웨이모…“몸값 약 185조원에 직원 지분 매각 논의”｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZzQxS1BYS0tQLUdXNFFBTnlIeHFMSEQ1dDlJRGlmMlVEaHJJNXVVdnRYMVo4NlJkUmF5NmV2QW1nS2xQd3EwV3N0ck9GcXA2WFA1WHZ5amRyN2M?oc=5",
       "ts": 1796332449
+    },
+    {
+      "source": "[단독] 뉴스1",
+      "title_en": "",
+      "title_ko": "삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc3hmME9yVWVqVGFlSm56X09NTGZCR0xiNlgtNTVHZVZqbHZFU19pS0VlajlnWmUyWFlGRU1QRkVMZEpTd0ptelljWXVuMjY4TE9BTzNJNXpNajYwUzFv?oc=5",
+      "ts": 1796332891
     }
   ]
 }
