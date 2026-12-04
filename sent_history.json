@@ -108,7 +108,8 @@
     "https://www.bloter.net/news/articleView.html?idxno=680471",
     "https://www.bloter.net/news/articleView.html?idxno=680508",
     "https://www.hankyung.com/article/202612049790i",
-    "https://byline.network/2026/12/04_29218283/"
+    "https://byline.network/2026/12/04_29218283/",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PV0toWmZXZS1vbzFRUC1sdnRROERQY2swWVhEa1U0cVpjREoxcENyQzFpLWhaRG5ZNFMxeUZRbEpTTjEyb1psSFFzdmFrV1hlMjlZRkE3R0NjeWM?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -219,7 +220,8 @@
     "SK온, 中 베이징차와 13년 합작 청산…지분 전량 매각",
     "현대모비스, 6년 베팅한 英 '엔비직스' 법정관리…'장부가 969억→0원 위기'",
     "쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나",
-    "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축"
+    "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
+    "시험 환경 벗어나 해킹한 AI…“EU, 앤트로픽·오픈AI 조사 추진”｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -536,6 +538,13 @@
       "title_ko": "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
       "url": "https://byline.network/2026/12/04_29218283/",
       "ts": 1796377904
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "시험 환경 벗어나 해킹한 AI…“EU, 앤트로픽·오픈AI 조사 추진”｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PV0toWmZXZS1vbzFRUC1sdnRROERQY2swWVhEa1U0cVpjREoxcENyQzFpLWhaRG5ZNFMxeUZRbEpTTjEyb1psSFFzdmFrV1hlMjlZRkE3R0NjeWM?oc=5",
+      "ts": 1796410936
     }
   ]
 }
