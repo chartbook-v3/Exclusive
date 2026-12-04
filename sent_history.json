@@ -104,7 +104,8 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ERl9jQ19hZzV5bldxVHIxbEZ1dllmOHdNdGFMaVE0SU1FaFZyRlg2YjN6UWR5ZmFMdjZ6YU4tNTM1UThqRTNnQkNEdkRqMGJoOVFYY2gyai1OSm8?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZzQxS1BYS0tQLUdXNFFBTnlIeHFMSEQ1dDlJRGlmMlVEaHJJNXVVdnRYMVo4NlJkUmF5NmV2QW1nS2xQd3EwV3N0ck9GcXA2WFA1WHZ5amRyN2M?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKc3hmME9yVWVqVGFlSm56X09NTGZCR0xiNlgtNTVHZVZqbHZFU19pS0VlajlnWmUyWFlGRU1QRkVMZEpTd0ptelljWXVuMjY4TE9BTzNJNXpNajYwUzFv?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85NHlCTFRmOEw2SkhaT2VXYVJvU01DaFF1QThCUVJNUVpFT096b2tpMlFXanlNbEVQaFBGc2lBaGpRaHM5RnBjOXh0XzZndkNTNEQtRWJ6ODFwYVE?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85NHlCTFRmOEw2SkhaT2VXYVJvU01DaFF1QThCUVJNUVpFT096b2tpMlFXanlNbEVQaFBGc2lBaGpRaHM5RnBjOXh0XzZndkNTNEQtRWJ6ODFwYVE?oc=5",
+    "https://www.bloter.net/news/articleView.html?idxno=680471"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -211,7 +212,8 @@
     "AI 고전하는 애플에 손 내민 메타…“협력하면서 경쟁할 것”｜Global Money Club",
     "고속도로 운행 중단한 웨이모…“몸값 약 185조원에 직원 지분 매각 논의”｜Global Money Club",
     "삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출",
-    "인력 이탈 막는다…엔비디아, 직원들에 특별 주식 보상｜Global Money Club"
+    "인력 이탈 막는다…엔비디아, 직원들에 특별 주식 보상｜Global Money Club",
+    "SK온, 中 베이징차와 13년 합작 청산…지분 전량 매각"
   ],
   "recent_sent_articles": [
     {
@@ -500,6 +502,13 @@
       "title_ko": "인력 이탈 막는다…엔비디아, 직원들에 특별 주식 보상｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85NHlCTFRmOEw2SkhaT2VXYVJvU01DaFF1QThCUVJNUVpFT096b2tpMlFXanlNbEVQaFBGc2lBaGpRaHM5RnBjOXh0XzZndkNTNEQtRWJ6ODFwYVE?oc=5",
       "ts": 1796339355
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "SK온, 中 베이징차와 13년 합작 청산…지분 전량 매각",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680471",
+      "ts": 1796351573
     }
   ]
 }
