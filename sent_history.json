@@ -107,7 +107,8 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85NHlCTFRmOEw2SkhaT2VXYVJvU01DaFF1QThCUVJNUVpFT096b2tpMlFXanlNbEVQaFBGc2lBaGpRaHM5RnBjOXh0XzZndkNTNEQtRWJ6ODFwYVE?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=680471",
     "https://www.bloter.net/news/articleView.html?idxno=680508",
-    "https://www.hankyung.com/article/202612049790i"
+    "https://www.hankyung.com/article/202612049790i",
+    "https://byline.network/2026/12/04_29218283/"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -217,7 +218,8 @@
     "인력 이탈 막는다…엔비디아, 직원들에 특별 주식 보상｜Global Money Club",
     "SK온, 中 베이징차와 13년 합작 청산…지분 전량 매각",
     "현대모비스, 6년 베팅한 英 '엔비직스' 법정관리…'장부가 969억→0원 위기'",
-    "쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나"
+    "쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나",
+    "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축"
   ],
   "recent_sent_articles": [
     {
@@ -527,6 +529,13 @@
       "title_ko": "쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나",
       "url": "https://www.hankyung.com/article/202612049790i",
       "ts": 1796369667
+    },
+    {
+      "source": "[단독] 바이라인네트워크",
+      "title_en": "",
+      "title_ko": "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
+      "url": "https://byline.network/2026/12/04_29218283/",
+      "ts": 1796377904
     }
   ]
 }
