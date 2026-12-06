@@ -111,7 +111,8 @@
     "https://byline.network/2026/12/04_29218283/",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PV0toWmZXZS1vbzFRUC1sdnRROERQY2swWVhEa1U0cVpjREoxcENyQzFpLWhaRG5ZNFMxeUZRbEpTTjEyb1psSFFzdmFrV1hlMjlZRkE3R0NjeWM?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00LWY5TDRsOG1Jd1JzNjNhamcyWjVhS0w2RTFWU21UdlQ2UzFxbjNrQUg1OUIxT3dDVXpBZ3pWUUo0Uk5LR0gyMW5FU0xnbmk1bjF5enNrMktZWlk?oc=5",
-    "https://www.mk.co.kr/news/business/12227016"
+    "https://www.mk.co.kr/news/business/12227016",
+    "https://www.mk.co.kr/news/stock/12227059"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -225,7 +226,8 @@
     "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
     "시험 환경 벗어나 해킹한 AI…“EU, 앤트로픽·오픈AI 조사 추진”｜Global Money Club",
     "오픈AI, 내년 상장 앞두고 전략 선회…“이용자보다 매출”｜Global Money Club",
-    "삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수"
+    "삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
+    "센트로이드PE, 잭니클라우스GC 인수 추진"
   ],
   "recent_sent_articles": [
     {
@@ -563,6 +565,13 @@
       "title_ko": "삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
       "url": "https://www.mk.co.kr/news/business/12227016",
       "ts": 1796521173
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "센트로이드PE, 잭니클라우스GC 인수 추진",
+      "url": "https://www.mk.co.kr/news/stock/12227059",
+      "ts": 1796530266
     }
   ]
 }
