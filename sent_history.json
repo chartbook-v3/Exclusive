@@ -119,7 +119,8 @@
     "https://www.mk.co.kr/news/it/12227415",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd29kY2J3MVNud0E4SWMyQkpjODkyS3ZLY1NQbmgwamNLYTNxYUxyODVDcTZmS1FvWHdjWGljRUdNeWVGMWlScTh3bW01b3NqTzllN1Y4alJZZDAyczRCSERadWtSQVdtckVPNUt30gFzQVVfeXFMTjNVZVdPNVdGM2Q3OVFkbVc2dG83ZlgzWDRPcG9HUjZNaWZvVjE4SEl4Q2V3WVpvZ2Y5MjlidjJGTE9iVmtQZEt1VkdzX1FCQzdTdXVqUFVFdk5RQ3Y4S3gyZC1TelpDVURPckhQSGNEN0VQZw?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odFJsNExwZktwZEgtTU15SlFNUmYxbXd0UEl6VFgzZGNPUFlrOG42Y2VJd2t4TFNGT2YxWm0wMndsd3NXX1lpRTNHTWc4bG11YzV1a3ZB?oc=5",
-    "https://www.bloter.net/news/articleView.html?idxno=680596"
+    "https://www.bloter.net/news/articleView.html?idxno=680596",
+    "https://www.bloter.net/news/articleView.html?idxno=680598"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -241,7 +242,8 @@
     "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
     "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적",
     "LG전자도 사이버 공격 의심 정황…LG엔솔은 전 세계 공장 가동 중단",
-    "中 공세 밀린 삼성전자, 옥외 LED 사업 접는다"
+    "中 공세 밀린 삼성전자, 옥외 LED 사업 접는다",
+    "테슬라, 국내 FSD 특례에 200쪽분량 유럽 보고서 낸다"
   ],
   "recent_sent_articles": [
     {
@@ -635,6 +637,13 @@
       "title_ko": "中 공세 밀린 삼성전자, 옥외 LED 사업 접는다",
       "url": "https://www.bloter.net/news/articleView.html?idxno=680596",
       "ts": 1796608121
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "테슬라, 국내 FSD 특례에 200쪽분량 유럽 보고서 낸다",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680598",
+      "ts": 1796618188
     }
   ]
 }
