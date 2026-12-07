@@ -123,7 +123,8 @@
     "https://www.bloter.net/news/articleView.html?idxno=680598",
     "https://www.mk.co.kr/news/society/12227728",
     "https://www.hankyung.com/article/202612073704i",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MTFJRV2ZQbkJOa3Q3QlZIOWw5U0tvMmNhWTJmV1U2cHNhdHEtS2pHMEo1NU9NNTdyaUpIRllUelJ1Xzg3UW1oX2hMMmJ5Z29BaUHSAVNBVV95cUxONlFMZDFnMGtrdG1oblRQN0hDeVliMjRqeU8yOFRPX0xhNV8yUjVqMHZtMWFzVW9oQXMyT0lJSy1vS0RyYjI1X0VTMWFtUDNscUEtOA?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MTFJRV2ZQbkJOa3Q3QlZIOWw5U0tvMmNhWTJmV1U2cHNhdHEtS2pHMEo1NU9NNTdyaUpIRllUelJ1Xzg3UW1oX2hMMmJ5Z29BaUHSAVNBVV95cUxONlFMZDFnMGtrdG1oblRQN0hDeVliMjRqeU8yOFRPX0xhNV8yUjVqMHZtMWFzVW9oQXMyT0lJSy1vS0RyYjI1X0VTMWFtUDNscUEtOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -249,7 +250,8 @@
     "테슬라, 국내 FSD 특례에 200쪽분량 유럽 보고서 낸다",
     "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 조사",
     "메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지에 인수될 이유 없어\"",
-    "공정위, 신세계면세점 현장조사...‘총수 친인척 여행사’ 특혜 의혹"
+    "공정위, 신세계면세점 현장조사...‘총수 친인척 여행사’ 특혜 의혹",
+    "삼성 휴머노이드에 ‘꿈의 배터리’ 탑재…전고체 경쟁, 한-중 로봇서 붙는다"
   ],
   "recent_sent_articles": [
     {
@@ -671,6 +673,13 @@
       "title_ko": "공정위, 신세계면세점 현장조사...‘총수 친인척 여행사’ 특혜 의혹",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MTFJRV2ZQbkJOa3Q3QlZIOWw5U0tvMmNhWTJmV1U2cHNhdHEtS2pHMEo1NU9NNTdyaUpIRllUelJ1Xzg3UW1oX2hMMmJ5Z29BaUHSAVNBVV95cUxONlFMZDFnMGtrdG1oblRQN0hDeVliMjRqeU8yOFRPX0xhNV8yUjVqMHZtMWFzVW9oQXMyT0lJSy1vS0RyYjI1X0VTMWFtUDNscUEtOA?oc=5",
       "ts": 1796620423
+    },
+    {
+      "source": "[단독] 한겨레",
+      "title_en": "",
+      "title_ko": "삼성 휴머노이드에 ‘꿈의 배터리’ 탑재…전고체 경쟁, 한-중 로봇서 붙는다",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTE8yUlFxVEdHRGdReU1ZUDlFT3kwd0RLS2RNQzJQMHdUR1NUUXJVYXppNjBnLTNsY0JhZmNlWGtjOGh2a0VKTDdocWRlYjJJUVIxT25mM3VPOFBUeThLYWZyRDBFc1VrdVE?oc=5",
+      "ts": 1796624700
     }
   ]
 }
