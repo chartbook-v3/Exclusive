@@ -116,7 +116,8 @@
     "https://www.mk.co.kr/news/politics/12227081",
     "https://www.mk.co.kr/news/business/12227327",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5",
-    "https://www.mk.co.kr/news/it/12227415"
+    "https://www.mk.co.kr/news/it/12227415",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd29kY2J3MVNud0E4SWMyQkpjODkyS3ZLY1NQbmgwamNLYTNxYUxyODVDcTZmS1FvWHdjWGljRUdNeWVGMWlScTh3bW01b3NqTzllN1Y4alJZZDAyczRCSERadWtSQVdtckVPNUt30gFzQVVfeXFMTjNVZVdPNVdGM2Q3OVFkbVc2dG83ZlgzWDRPcG9HUjZNaWZvVjE4SEl4Q2V3WVpvZ2Y5MjlidjJGTE9iVmtQZEt1VkdzX1FCQzdTdXVqUFVFdk5RQ3Y4S3gyZC1TelpDVURPckhQSGNEN0VQZw?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -235,7 +236,8 @@
     "英 채텀하우스 “韓 경제안보 전략 배워야”…조선·반도체 경쟁력 주목",
     "너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
     "전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
-    "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소"
+    "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
+    "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적"
   ],
   "recent_sent_articles": [
     {
@@ -608,6 +610,13 @@
       "title_ko": "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
       "url": "https://www.mk.co.kr/news/it/12227415",
       "ts": 1796602010
+    },
+    {
+      "source": "[단독] 한국일보",
+      "title_en": "",
+      "title_ko": "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd29kY2J3MVNud0E4SWMyQkpjODkyS3ZLY1NQbmgwamNLYTNxYUxyODVDcTZmS1FvWHdjWGljRUdNeWVGMWlScTh3bW01b3NqTzllN1Y4alJZZDAyczRCSERadWtSQVdtckVPNUt30gFzQVVfeXFMTjNVZVdPNVdGM2Q3OVFkbVc2dG83ZlgzWDRPcG9HUjZNaWZvVjE4SEl4Q2V3WVpvZ2Y5MjlidjJGTE9iVmtQZEt1VkdzX1FCQzdTdXVqUFVFdk5RQ3Y4S3gyZC1TelpDVURPckhQSGNEN0VQZw?oc=5",
+      "ts": 1796605007
     }
   ]
 }
