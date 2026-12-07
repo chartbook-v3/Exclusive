@@ -117,7 +117,8 @@
     "https://www.mk.co.kr/news/business/12227327",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5",
     "https://www.mk.co.kr/news/it/12227415",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd29kY2J3MVNud0E4SWMyQkpjODkyS3ZLY1NQbmgwamNLYTNxYUxyODVDcTZmS1FvWHdjWGljRUdNeWVGMWlScTh3bW01b3NqTzllN1Y4alJZZDAyczRCSERadWtSQVdtckVPNUt30gFzQVVfeXFMTjNVZVdPNVdGM2Q3OVFkbVc2dG83ZlgzWDRPcG9HUjZNaWZvVjE4SEl4Q2V3WVpvZ2Y5MjlidjJGTE9iVmtQZEt1VkdzX1FCQzdTdXVqUFVFdk5RQ3Y4S3gyZC1TelpDVURPckhQSGNEN0VQZw?oc=5"
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd29kY2J3MVNud0E4SWMyQkpjODkyS3ZLY1NQbmgwamNLYTNxYUxyODVDcTZmS1FvWHdjWGljRUdNeWVGMWlScTh3bW01b3NqTzllN1Y4alJZZDAyczRCSERadWtSQVdtckVPNUt30gFzQVVfeXFMTjNVZVdPNVdGM2Q3OVFkbVc2dG83ZlgzWDRPcG9HUjZNaWZvVjE4SEl4Q2V3WVpvZ2Y5MjlidjJGTE9iVmtQZEt1VkdzX1FCQzdTdXVqUFVFdk5RQ3Y4S3gyZC1TelpDVURPckhQSGNEN0VQZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odFJsNExwZktwZEgtTU15SlFNUmYxbXd0UEl6VFgzZGNPUFlrOG42Y2VJd2t4TFNGT2YxWm0wMndsd3NXX1lpRTNHTWc4bG11YzV1a3ZB?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -237,7 +238,8 @@
     "너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
     "전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
     "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
-    "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적"
+    "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적",
+    "LG전자도 사이버 공격 의심 정황…LG엔솔은 전 세계 공장 가동 중단"
   ],
   "recent_sent_articles": [
     {
@@ -617,6 +619,13 @@
       "title_ko": "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd29kY2J3MVNud0E4SWMyQkpjODkyS3ZLY1NQbmgwamNLYTNxYUxyODVDcTZmS1FvWHdjWGljRUdNeWVGMWlScTh3bW01b3NqTzllN1Y4alJZZDAyczRCSERadWtSQVdtckVPNUt30gFzQVVfeXFMTjNVZVdPNVdGM2Q3OVFkbVc2dG83ZlgzWDRPcG9HUjZNaWZvVjE4SEl4Q2V3WVpvZ2Y5MjlidjJGTE9iVmtQZEt1VkdzX1FCQzdTdXVqUFVFdk5RQ3Y4S3gyZC1TelpDVURPckhQSGNEN0VQZw?oc=5",
       "ts": 1796605007
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "LG전자도 사이버 공격 의심 정황…LG엔솔은 전 세계 공장 가동 중단",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odFJsNExwZktwZEgtTU15SlFNUmYxbXd0UEl6VFgzZGNPUFlrOG42Y2VJd2t4TFNGT2YxWm0wMndsd3NXX1lpRTNHTWc4bG11YzV1a3ZB?oc=5",
+      "ts": 1796607525
     }
   ]
 }
