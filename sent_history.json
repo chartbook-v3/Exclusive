@@ -121,7 +121,8 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1odFJsNExwZktwZEgtTU15SlFNUmYxbXd0UEl6VFgzZGNPUFlrOG42Y2VJd2t4TFNGT2YxWm0wMndsd3NXX1lpRTNHTWc4bG11YzV1a3ZB?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=680596",
     "https://www.bloter.net/news/articleView.html?idxno=680598",
-    "https://www.mk.co.kr/news/society/12227728"
+    "https://www.mk.co.kr/news/society/12227728",
+    "https://www.hankyung.com/article/202612073704i"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -245,7 +246,8 @@
     "LG전자도 사이버 공격 의심 정황…LG엔솔은 전 세계 공장 가동 중단",
     "中 공세 밀린 삼성전자, 옥외 LED 사업 접는다",
     "테슬라, 국내 FSD 특례에 200쪽분량 유럽 보고서 낸다",
-    "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 조사"
+    "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 조사",
+    "메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지에 인수될 이유 없어\""
   ],
   "recent_sent_articles": [
     {
@@ -653,6 +655,13 @@
       "title_ko": "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 조사",
       "url": "https://www.mk.co.kr/news/society/12227728",
       "ts": 1796618857
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지에 인수될 이유 없어\"",
+      "url": "https://www.hankyung.com/article/202612073704i",
+      "ts": 1796619091
     }
   ]
 }
