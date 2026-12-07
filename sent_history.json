@@ -129,7 +129,8 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NYjN4eVNmTlVZdjVCZVBVdU15b016cW5qb25rOXpKMk1iTmg5ZjRwNWsybnFrcDJRRWZrTFdKZ21GTEFxQURfMkFJWGVONm5sUkHSAVNBVV95cUxPVUxvOC1IR09BWW5pTDluc1NiSDAtMER5eUlRVTBEaVRiUE91Z1B6cUsxcm1aMW4zOEszdUFfM1dNeWlMQXhEQ3phSVVTdnVoZmZmNA?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51ck11dGRSMU5xZjFGOEhZTS1fMzBQTmlHRGJ1MjZJNGRnZGNZcHEzOGdLRkx1ZXRHemFNWE9YR3FsSTktQzFoOF82TXN0cXFzZEHSAVNBVV95cUxQemFRTFJTYjhPbzVzWVhzM2dmYjJ2UXNsSDBPYmhHZG5QcU9kTFpCYVpwOHpYdmFZY2lsZmF3d3RCWkxqTWhBSEhQQXk4Z0JmbEE0dw?oc=5",
     "https://www.chosun.com/economy/science/2026/12/07/ME3TOYJSGZRDOMBUGA3WCMTFHA/",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSWtBZEZKcm9VMHV6TWZyZFFZbEkyNjFrdDRKYUExVXBFbmU3NFJZVi12cURjN0NCYkJGNU5EX1BrakV2TEJuaFlpWVNZdkI4X2ozTVhiU1FsVEU?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSWtBZEZKcm9VMHV6TWZyZFFZbEkyNjFrdDRKYUExVXBFbmU3NFJZVi12cURjN0NCYkJGNU5EX1BrakV2TEJuaFlpWVNZdkI4X2ozTVhiU1FsVEU?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95eFdyTzYyQndUa3F4bFZzZXpNX1JYYlFBQ192NFJ0WG5scjY1SWxwRUw5b0w2QlRVWl9hcHl2UUVTQUVWZ1d5dGNaRGR6MjF2aDVQTmVTSFhqM3M?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -261,7 +262,8 @@
     "대한항공, 아시아나 파트너사도 흡수…첫 타자는 에어차이나",
     "“전력망 정원 최소 150명 늘려달라”… 한전, 72조 투자 속도전",
     "한미약품, 황상연 대표 9개월 만에 퇴진…연말까지 자진 사임",
-    "젠슨 황 파문에 내부통제 비상…엔비디아, 창사 첫 최고준법감시인 물색｜Global Money Club"
+    "젠슨 황 파문에 내부통제 비상…엔비디아, 창사 첫 최고준법감시인 물색｜Global Money Club",
+    "테슬라 배터리 생산 총괄 퇴사했다｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -725,6 +727,13 @@
       "title_ko": "젠슨 황 파문에 내부통제 비상…엔비디아, 창사 첫 최고준법감시인 물색｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fSWtBZEZKcm9VMHV6TWZyZFFZbEkyNjFrdDRKYUExVXBFbmU3NFJZVi12cURjN0NCYkJGNU5EX1BrakV2TEJuaFlpWVNZdkI4X2ozTVhiU1FsVEU?oc=5",
       "ts": 1796666830
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "테슬라 배터리 생산 총괄 퇴사했다｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95eFdyTzYyQndUa3F4bFZzZXpNX1JYYlFBQ192NFJ0WG5scjY1SWxwRUw5b0w2QlRVWl9hcHl2UUVTQUVWZ1d5dGNaRGR6MjF2aDVQTmVTSFhqM3M?oc=5",
+      "ts": 1796686114
     }
   ]
 }
