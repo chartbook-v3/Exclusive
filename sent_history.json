@@ -135,7 +135,9 @@
     "https://www.mk.co.kr/news/it/12228806",
     "https://www.mk.co.kr/news/business/12228814",
     "https://www.hankyung.com/article/202612086654i",
-    "https://www.hankyung.com/article/202612086908i"
+    "https://www.hankyung.com/article/202612086908i",
+    "https://www.hankyung.com/article/2026120874931",
+    "https://www.hankyung.com/article/2026120874641"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -273,7 +275,9 @@
     "네이버클라우드, 국내 스타트업들과 국방 AI 동맹 구축",
     "G마켓, 메타와도 손잡는다… ‘뮤즈’ 국내 파트너 참여 추진",
     "롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
-    "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전"
+    "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전",
+    "반도체 호황에 무거워진 '상생 숙제'…고민 깊어진 대기업들",
+    "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열"
   ],
   "recent_sent_articles": [
     {
@@ -779,6 +783,20 @@
       "title_ko": "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전",
       "url": "https://www.hankyung.com/article/202612086908i",
       "ts": 1796712152
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "반도체 호황에 무거워진 '상생 숙제'…고민 깊어진 대기업들",
+      "url": "https://www.hankyung.com/article/2026120874931",
+      "ts": 1796721934
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
+      "url": "https://www.hankyung.com/article/2026120874641",
+      "ts": 1796721936
     }
   ]
 }
