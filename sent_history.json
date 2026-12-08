@@ -137,7 +137,8 @@
     "https://www.hankyung.com/article/202612086654i",
     "https://www.hankyung.com/article/202612086908i",
     "https://www.hankyung.com/article/2026120874931",
-    "https://www.hankyung.com/article/2026120874641"
+    "https://www.hankyung.com/article/2026120874641",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVkdQS2N0S3JXTngzOGZjXzBNNTZsU01TNjN1NGNuWWlpZlBacXdSdFMyOTNHdXBhWkxJSFc2cE1EczMxRUFiaWJfczJrQ0lIT1HSAVNBVV95cUxObS1WbHRHbXBVSWlRXzNLQU85endNS0xoN1VydmVrdHV2TUhsUk4xc0YyM2tVeEgzLXhRbDF1YkpxQmxZX1NDNEVkWGllYUV3Q3VhTQ?oc=5"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -277,7 +278,8 @@
     "롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
     "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전",
     "반도체 호황에 무거워진 '상생 숙제'…고민 깊어진 대기업들",
-    "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열"
+    "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
+    "‘농슬라’로 떴던 대동, M&A 매물로 나왔다 [시그널]"
   ],
   "recent_sent_articles": [
     {
@@ -797,6 +799,13 @@
       "title_ko": "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
       "url": "https://www.hankyung.com/article/2026120874641",
       "ts": 1796721936
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "‘농슬라’로 떴던 대동, M&A 매물로 나왔다 [시그널]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVkdQS2N0S3JXTngzOGZjXzBNNTZsU01TNjN1NGNuWWlpZlBacXdSdFMyOTNHdXBhWkxJSFc2cE1EczMxRUFiaWJfczJrQ0lIT1HSAVNBVV95cUxObS1WbHRHbXBVSWlRXzNLQU85endNS0xoN1VydmVrdHV2TUhsUk4xc0YyM2tVeEgzLXhRbDF1YkpxQmxZX1NDNEVkWGllYUV3Q3VhTQ?oc=5",
+      "ts": 1796723028
     }
   ]
 }
