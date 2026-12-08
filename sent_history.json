@@ -140,7 +140,8 @@
     "https://www.hankyung.com/article/2026120874641",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVkdQS2N0S3JXTngzOGZjXzBNNTZsU01TNjN1NGNuWWlpZlBacXdSdFMyOTNHdXBhWkxJSFc2cE1EczMxRUFiaWJfczJrQ0lIT1HSAVNBVV95cUxObS1WbHRHbXBVSWlRXzNLQU85endNS0xoN1VydmVrdHV2TUhsUk4xc0YyM2tVeEgzLXhRbDF1YkpxQmxZX1NDNEVkWGllYUV3Q3VhTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE44MmpzckRyVnA4cXh1b2gtYm1QRVNaamxiWm0xbzdwcFk5LXdockpEalpwYnQ0a0FYamZvSWxIb0U2SC00dnRJclVpNmJ2NE5CRVR0bmhpTm5qU00xZS12QUJaZGZHMnhuQlE?oc=5",
-    "https://www.donga.com/news/Economy/article/all/20261209/135165510/2"
+    "https://www.donga.com/news/Economy/article/all/20261209/135165510/2",
+    "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -283,7 +284,8 @@
     "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
     "‘농슬라’로 떴던 대동, M&A 매물로 나왔다 [시그널]",
     "통합 항공사 출범 코앞 기내식 대란…대한항공·아시아나 지연율 60% 안팎 껑충",
-    "아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려"
+    "아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려",
+    "네이버, ‘AI슬롭’ 거르는 시스템 개발...저품질 게시물 노출 90% 감소"
   ],
   "recent_sent_articles": [
     {
@@ -824,6 +826,13 @@
       "title_ko": "아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려",
       "url": "https://www.donga.com/news/Economy/article/all/20261209/135165510/2",
       "ts": 1796758452
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "네이버, ‘AI슬롭’ 거르는 시스템 개발...저품질 게시물 노출 90% 감소",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
+      "ts": 1796763858
     }
   ]
 }
