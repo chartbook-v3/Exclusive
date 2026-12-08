@@ -134,7 +134,8 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MUVN2RTVtaVFic29QMzJtbFlENjMtcHVLRUVvb2lHTFR5TFI5Rk1WUW5uRkd2dF9jYmRQU3U3YVIzZjRNR2hveEJ1X0pJbVFEcFHSAVNBVV95cUxOazJHOVloUjFNZURDa3I0bEFkTHFIUmFDNDlhVGY0R2gwcHduRTZpbk9nbVE4cUNORU5TNHJvUy1zN2pTd2VqNEJzaWpDSmt5N2Vfbw?oc=5",
     "https://www.mk.co.kr/news/it/12228806",
     "https://www.mk.co.kr/news/business/12228814",
-    "https://www.hankyung.com/article/202612086654i"
+    "https://www.hankyung.com/article/202612086654i",
+    "https://www.hankyung.com/article/202612086908i"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -271,7 +272,8 @@
     "해킹에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입",
     "네이버클라우드, 국내 스타트업들과 국방 AI 동맹 구축",
     "G마켓, 메타와도 손잡는다… ‘뮤즈’ 국내 파트너 참여 추진",
-    "롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화"
+    "롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
+    "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전"
   ],
   "recent_sent_articles": [
     {
@@ -770,6 +772,13 @@
       "title_ko": "롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
       "url": "https://www.hankyung.com/article/202612086654i",
       "ts": 1796708488
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전",
+      "url": "https://www.hankyung.com/article/202612086908i",
+      "ts": 1796712152
     }
   ]
 }
