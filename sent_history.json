@@ -152,10 +152,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yc2g0elFJbzd5LUlSZUhHWjE4RGxCVFBlNTJ3T2l2YUVOS1dscFNKeDYwaTBIcmcxZ3kxNGQ2eUtyZFBmUHhMcGtQb2F2QjNrQnfSAVNBVV95cUxNRXlac2MzTW9rZV9Zd3lqNEluaEhUbjRicEw5Z3JyWWZKSWpKZXBhRktHU1FjOUJvVnQ1MTRJNi1tcFVSNjJXY29IS0tRYkVtZ25zSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neGc0ekVyNWtDT1lZZTczOHlZcnBWQndaNGl2RW5YSVRnNTJybnNtRjdsRmJGc2l0YU5RVmlyY1hlZmxqMFBCOU5GeVZ5alEyajM5VTFPYjlpcGs?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kSGlQME9jMjMzNXVRV20ycmg4UEJtd21ta184LWp4ck8yNkFCb091QVMwN09leFkzRnVYRkQ5VjJsQWtDUy1oTVpHWGZNTjBVSGstanJOdU0xcTg?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbnE0R0NRR0RTLXVCQzEwdFNVUzNuMllEZ2NaNldzZzcxVXo5NFdFYkpSRzVSMHhJSHM1bHRXMHVTcmg0T05DYi1ENTVCMGdMSnBxa0dBb1QySFU?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbnE0R0NRR0RTLXVCQzEwdFNVUzNuMllEZ2NaNldzZzcxVXo5NFdFYkpSRzVSMHhJSHM1bHRXMHVTcmg0T05DYi1ENTVCMGdMSnBxa0dBb1QySFU?oc=5",
+    "https://www.donga.com/news/Economy/article/all/20261209/135172146/2"
   ],
   "titles": [
-    "국산 NPU 상용 시대 열었다...리벨리온, SKT에 '리벨' 칩 서버 40대 공급",
     "\"울쎄라 비껴\"…에이피알, 첫 병·의원용 리프팅장비 내달 1일 출시",
     "SKT·네이버, AI 에이전트 전화 응대 거부키로...법적 지위 모호해 현장 혼란",
     "네이버 물류 자회사 ‘네이버로직스’...수장에 김범준 COO 내정",
@@ -304,7 +304,8 @@
     "빗썸의 ‘수상한’ 7만원 이벤트",
     "앤트로픽 계약 걸린 엔스케일, 자금난에 애니스케일 인수 철회｜Global Money Club",
     "비트코인 캐다 AI 데이터센터로…기가에너지 몸값 19억 달러｜Global Money Club",
-    "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club"
+    "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club",
+    "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략"
   ],
   "recent_sent_articles": [
     {
@@ -929,6 +930,13 @@
       "title_ko": "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbnE0R0NRR0RTLXVCQzEwdFNVUzNuMllEZ2NaNldzZzcxVXo5NFdFYkpSRzVSMHhJSHM1bHRXMHVTcmg0T05DYi1ENTVCMGdMSnBxa0dBb1QySFU?oc=5",
       "ts": 1796826005
+    },
+    {
+      "source": "[단독] 동아일보",
+      "title_en": "",
+      "title_ko": "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략",
+      "url": "https://www.donga.com/news/Economy/article/all/20261209/135172146/2",
+      "ts": 1796830330
     }
   ]
 }
