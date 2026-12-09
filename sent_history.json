@@ -149,10 +149,10 @@
     "https://www.bloter.net/news/articleView.html?idxno=680778",
     "https://www.mk.co.kr/news/it/12230042",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2M0JQVHlWM1dENHQyLXEyTUNfcWhJRk80c0VEV2UxQkVhWG9lU2ZtbmFYY2Z3Vl9Dc3JCZ2tUcjNQRmdUTlpPQ2hpRFJtdFYxMElSSGhkbXRONm9oRE1CNkQtdG5uYWI2d3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yc2g0elFJbzd5LUlSZUhHWjE4RGxCVFBlNTJ3T2l2YUVOS1dscFNKeDYwaTBIcmcxZ3kxNGQ2eUtyZFBmUHhMcGtQb2F2QjNrQnfSAVNBVV95cUxNRXlac2MzTW9rZV9Zd3lqNEluaEhUbjRicEw5Z3JyWWZKSWpKZXBhRktHU1FjOUJvVnQ1MTRJNi1tcFVSNjJXY29IS0tRYkVtZ25zSQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yc2g0elFJbzd5LUlSZUhHWjE4RGxCVFBlNTJ3T2l2YUVOS1dscFNKeDYwaTBIcmcxZ3kxNGQ2eUtyZFBmUHhMcGtQb2F2QjNrQnfSAVNBVV95cUxNRXlac2MzTW9rZV9Zd3lqNEluaEhUbjRicEw5Z3JyWWZKSWpKZXBhRktHU1FjOUJvVnQ1MTRJNi1tcFVSNjJXY29IS0tRYkVtZ25zSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neGc0ekVyNWtDT1lZZTczOHlZcnBWQndaNGl2RW5YSVRnNTJybnNtRjdsRmJGc2l0YU5RVmlyY1hlZmxqMFBCOU5GeVZ5alEyajM5VTFPYjlpcGs?oc=5"
   ],
   "titles": [
-    "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
     "\"이젠 후공정까지\"… SK에코플랜트 반도체 영토확장",
     "필리핀 넘어 제3국으로…한·미 AI·반도체 공동 진출 검토",
     "국산 NPU 상용 시대 열었다...리벨리온, SKT에 '리벨' 칩 서버 40대 공급",
@@ -301,7 +301,8 @@
     "넷마블 메타버스 백기…608억 적자에 250억 전초기지 매물로",
     "쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진",
     "‘기내식 대란’ 대한항공·아시아나, 이번엔 예약·발권·탑승수속 ‘먹통’",
-    "빗썸의 ‘수상한’ 7만원 이벤트"
+    "빗썸의 ‘수상한’ 7만원 이벤트",
+    "앤트로픽 계약 걸린 엔스케일, 자금난에 애니스케일 인수 철회｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -905,6 +906,13 @@
       "title_ko": "빗썸의 ‘수상한’ 7만원 이벤트",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yc2g0elFJbzd5LUlSZUhHWjE4RGxCVFBlNTJ3T2l2YUVOS1dscFNKeDYwaTBIcmcxZ3kxNGQ2eUtyZFBmUHhMcGtQb2F2QjNrQnfSAVNBVV95cUxNRXlac2MzTW9rZV9Zd3lqNEluaEhUbjRicEw5Z3JyWWZKSWpKZXBhRktHU1FjOUJvVnQ1MTRJNi1tcFVSNjJXY29IS0tRYkVtZ25zSQ?oc=5",
       "ts": 1796806102
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "앤트로픽 계약 걸린 엔스케일, 자금난에 애니스케일 인수 철회｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neGc0ekVyNWtDT1lZZTczOHlZcnBWQndaNGl2RW5YSVRnNTJybnNtRjdsRmJGc2l0YU5RVmlyY1hlZmxqMFBCOU5GeVZ5alEyajM5VTFPYjlpcGs?oc=5",
+      "ts": 1796811940
     }
   ]
 }
