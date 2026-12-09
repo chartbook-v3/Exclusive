@@ -145,7 +145,8 @@
     "https://www.mt.co.kr/tech/2026/12/09/2026120908350313167",
     "https://www.mt.co.kr/tech/2026/12/09/2026120809241264663",
     "https://www.chosun.com/economy/tech_it/2026/12/09/YQDWKSOAH5CETDI2HKJOXXKAQM/",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xYlViWFlfOWxNMC1PTzFlSnZEdm9ZdHI5ekFmcFVDWDRtRWRLb29NMExnNTVjb2hyR3FzQ3hVdXBpbmhSemZvU0wyZ2JrcVNHX0NHREZSanBHN3I3R0RyOVU5QTc?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xYlViWFlfOWxNMC1PTzFlSnZEdm9ZdHI5ekFmcFVDWDRtRWRLb29NMExnNTVjb2hyR3FzQ3hVdXBpbmhSemZvU0wyZ2JrcVNHX0NHREZSanBHN3I3R0RyOVU5QTc?oc=5",
+    "https://www.bloter.net/news/articleView.html?idxno=680778"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -293,7 +294,8 @@
     "KT, 개인정보위 상대 540억 과징금 취소소송…쟁점은 '관련 매출액'",
     "개인정보위, 변호사 모셔간다…쿠팡·SKT·KT 맞서 송무 역량 강화",
     "네이버, 이해진 의장 주재로 전략 워크숍…“긴장감 높았다”",
-    "SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료"
+    "SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료",
+    "넷마블 메타버스 백기…608억 적자에 250억 전초기지 매물로"
   ],
   "recent_sent_articles": [
     {
@@ -869,6 +871,13 @@
       "title_ko": "SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xYlViWFlfOWxNMC1PTzFlSnZEdm9ZdHI5ekFmcFVDWDRtRWRLb29NMExnNTVjb2hyR3FzQ3hVdXBpbmhSemZvU0wyZ2JrcVNHX0NHREZSanBHN3I3R0RyOVU5QTc?oc=5",
       "ts": 1796781948
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "넷마블 메타버스 백기…608억 적자에 250억 전초기지 매물로",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680778",
+      "ts": 1796798323
     }
   ]
 }
