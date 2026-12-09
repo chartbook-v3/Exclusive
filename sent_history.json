@@ -155,10 +155,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbnE0R0NRR0RTLXVCQzEwdFNVUzNuMllEZ2NaNldzZzcxVXo5NFdFYkpSRzVSMHhJSHM1bHRXMHVTcmg0T05DYi1ENTVCMGdMSnBxa0dBb1QySFU?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261209/135172146/2",
     "https://www.chosun.com/economy/tech_it/2026/12/10/4CNXWZQLXNH5PMR7FY6BVAIKSE/",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53eTF5MUhnVGZIOGRUTEtVVDN2UUhZMi1wWFRtdW5jZjloRk85THNaN0JTcEt4UndoVVNmOVp2ejQwWmh1Wmh3c1dYOVhhMVpIdFdhb05INTlKQzhWbWV3SmJR?oc=5"
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53eTF5MUhnVGZIOGRUTEtVVDN2UUhZMi1wWFRtdW5jZjloRk85THNaN0JTcEt4UndoVVNmOVp2ejQwWmh1Wmh3c1dYOVhhMVpIdFdhb05INTlKQzhWbWV3SmJR?oc=5",
+    "https://www.hankyung.com/article/202612100622i"
   ],
   "titles": [
-    "네이버 물류 자회사 ‘네이버로직스’...수장에 김범준 COO 내정",
     "반도체 공장 지을 26만명 어디서…국토부, 삼성·SK와 양성책 짠다",
     "카카오표 모두의 AI, '톡톡'으로 선보일까",
     "올해 회계감사 ‘최대어’ LG전자, 3년 만에 다시 삼일 품으로",
@@ -307,7 +307,8 @@
     "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club",
     "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략",
     "네이버, ‘AI 슬롭’ 검색 노출 줄이는 시스템 개발",
-    "한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력 모색"
+    "한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력 모색",
+    "메타 AI 비서 '뮤즈' 한국 상륙…시장 쟁탈전 본격화"
   ],
   "recent_sent_articles": [
     {
@@ -953,6 +954,13 @@
       "title_ko": "한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력 모색",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53eTF5MUhnVGZIOGRUTEtVVDN2UUhZMi1wWFRtdW5jZjloRk85THNaN0JTcEt4UndoVVNmOVp2ejQwWmh1Wmh3c1dYOVhhMVpIdFdhb05INTlKQzhWbWV3SmJR?oc=5",
       "ts": 1796853940
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "메타 AI 비서 '뮤즈' 한국 상륙…시장 쟁탈전 본격화",
+      "url": "https://www.hankyung.com/article/202612100622i",
+      "ts": 1796857276
     }
   ]
 }
