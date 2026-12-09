@@ -153,10 +153,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neGc0ekVyNWtDT1lZZTczOHlZcnBWQndaNGl2RW5YSVRnNTJybnNtRjdsRmJGc2l0YU5RVmlyY1hlZmxqMFBCOU5GeVZ5alEyajM5VTFPYjlpcGs?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kSGlQME9jMjMzNXVRV20ycmg4UEJtd21ta184LWp4ck8yNkFCb091QVMwN09leFkzRnVYRkQ5VjJsQWtDUy1oTVpHWGZNTjBVSGstanJOdU0xcTg?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbnE0R0NRR0RTLXVCQzEwdFNVUzNuMllEZ2NaNldzZzcxVXo5NFdFYkpSRzVSMHhJSHM1bHRXMHVTcmg0T05DYi1ENTVCMGdMSnBxa0dBb1QySFU?oc=5",
-    "https://www.donga.com/news/Economy/article/all/20261209/135172146/2"
+    "https://www.donga.com/news/Economy/article/all/20261209/135172146/2",
+    "https://www.chosun.com/economy/tech_it/2026/12/10/4CNXWZQLXNH5PMR7FY6BVAIKSE/"
   ],
   "titles": [
-    "\"울쎄라 비껴\"…에이피알, 첫 병·의원용 리프팅장비 내달 1일 출시",
     "SKT·네이버, AI 에이전트 전화 응대 거부키로...법적 지위 모호해 현장 혼란",
     "네이버 물류 자회사 ‘네이버로직스’...수장에 김범준 COO 내정",
     "반도체 공장 지을 26만명 어디서…국토부, 삼성·SK와 양성책 짠다",
@@ -305,7 +305,8 @@
     "앤트로픽 계약 걸린 엔스케일, 자금난에 애니스케일 인수 철회｜Global Money Club",
     "비트코인 캐다 AI 데이터센터로…기가에너지 몸값 19억 달러｜Global Money Club",
     "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club",
-    "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략"
+    "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략",
+    "네이버, ‘AI 슬롭’ 검색 노출 줄이는 시스템 개발"
   ],
   "recent_sent_articles": [
     {
@@ -937,6 +938,13 @@
       "title_ko": "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략",
       "url": "https://www.donga.com/news/Economy/article/all/20261209/135172146/2",
       "ts": 1796830330
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "네이버, ‘AI 슬롭’ 검색 노출 줄이는 시스템 개발",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/10/4CNXWZQLXNH5PMR7FY6BVAIKSE/",
+      "ts": 1796846742
     }
   ]
 }
