@@ -143,7 +143,8 @@
     "https://www.donga.com/news/Economy/article/all/20261209/135165510/2",
     "https://www.chosun.com/economy/tech_it/2026/12/09/WCUBVVDWIJBYJDEWJE7H2PUSJ4/",
     "https://www.mt.co.kr/tech/2026/12/09/2026120908350313167",
-    "https://www.mt.co.kr/tech/2026/12/09/2026120809241264663"
+    "https://www.mt.co.kr/tech/2026/12/09/2026120809241264663",
+    "https://www.chosun.com/economy/tech_it/2026/12/09/YQDWKSOAH5CETDI2HKJOXXKAQM/"
   ],
   "titles": [
     "이용철 재단대표 시절 특혜 채용 의혹…‘이재명 시장 인수위’서 합격자 부친과 인연",
@@ -289,7 +290,8 @@
     "아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려",
     "네이버, ‘AI슬롭’ 거르는 시스템 개발...저품질 게시물 노출 90% 감소",
     "KT, 개인정보위 상대 540억 과징금 취소소송…쟁점은 '관련 매출액'",
-    "개인정보위, 변호사 모셔간다…쿠팡·SKT·KT 맞서 송무 역량 강화"
+    "개인정보위, 변호사 모셔간다…쿠팡·SKT·KT 맞서 송무 역량 강화",
+    "네이버, 이해진 의장 주재로 전략 워크숍…“긴장감 높았다”"
   ],
   "recent_sent_articles": [
     {
@@ -851,6 +853,13 @@
       "title_ko": "개인정보위, 변호사 모셔간다…쿠팡·SKT·KT 맞서 송무 역량 강화",
       "url": "https://www.mt.co.kr/tech/2026/12/09/2026120809241264663",
       "ts": 1796780479
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "네이버, 이해진 의장 주재로 전략 워크숍…“긴장감 높았다”",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/09/YQDWKSOAH5CETDI2HKJOXXKAQM/",
+      "ts": 1796781436
     }
   ]
 }
