@@ -164,10 +164,10 @@
     "https://www.etnews.com/20261210000367",
     "https://www.bloter.net/news/articleView.html?idxno=680963",
     "https://www.hankyung.com/article/202612101997i",
-    "https://www.mk.co.kr/news/business/12231135"
+    "https://www.mk.co.kr/news/business/12231135",
+    "https://www.hankyung.com/article/2026121026951"
   ],
   "titles": [
-    "네이버 물류자회사 수장에 ‘배민 CEO’…배달의 기운 심는다",
     "대한항공 조종사노조 찬반투표 부결… 파업불씨 남은 채로 통합 수순",
     "‘젠슨 황 해임’ 뒤집은 엔비디아…경영진과 상의도 없었다｜Global Money Club",
     "고객 반발에 선회한 앤트로픽…데이터 통제권은 기업이 쥔다｜Global Money Club",
@@ -316,7 +316,8 @@
     "신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대",
     "우리금융, 우리투자증권 8000억 추가 증자 검토…종투사 정조준",
     "현대차그룹, 1차 협력사 부품 관세 보전키로",
-    "LG생활건강, 비건 화장품 ‘퓨리토서울’ 인수 추진"
+    "LG생활건강, 비건 화장품 ‘퓨리토서울’ 인수 추진",
+    "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화"
   ],
   "recent_sent_articles": [
     {
@@ -1025,6 +1026,13 @@
       "title_ko": "LG생활건강, 비건 화장품 ‘퓨리토서울’ 인수 추진",
       "url": "https://www.mk.co.kr/news/business/12231135",
       "ts": 1796889626
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
+      "url": "https://www.hankyung.com/article/2026121026951",
+      "ts": 1796893471
     }
   ]
 }
