@@ -160,10 +160,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNDRzdWVyZ1VsT0FaOWdPNTdzVTZBS1cwSUxDM1AtWjdsYUNRbm1SUTFydnZKWE5tY1lBRGp4NUlUWWdwNjFkRGVNZkF2VTlUazVkejd2UmlFUmppSkRBZw?oc=5",
     "https://www.inews24.com/view/2035935",
     "https://www.hankyung.com/article/202612101422i",
-    "https://www.etnews.com/20261210000256"
+    "https://www.etnews.com/20261210000256",
+    "https://www.etnews.com/20261210000367"
   ],
   "titles": [
-    "\"팔란티어보다 일부 기술 앞서는데 가격은 10분의 1\"…마키나락스의 자신감",
     "한진, 에코프로와 합작사 설립…배터리 물류 사업 본격화",
     "노르웨이 국부펀드, 현대모비스 램프 분할에 '반대'",
     "삼성, 中 시안팹 증설...AIDC용 낸드 생산 5배 늘린다",
@@ -312,7 +312,8 @@
     "스마트폰서 독립한 AI 비서…메타 '뮤즈 참' 써보니",
     "삼양식품, 中서 자체 곤약 스낵 판매…3조원대 시장 정조준",
     "\"40만원짜리 선물, 기아 직원만?\"…현대차 노조 '발끈'",
-    "러시아 1위 통신사 MTS  “한국 6G·AI 방향 인상적…삼성·SKT·KT 협력 의지”"
+    "러시아 1위 통신사 MTS  “한국 6G·AI 방향 인상적…삼성·SKT·KT 협력 의지”",
+    "신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대"
   ],
   "recent_sent_articles": [
     {
@@ -993,6 +994,13 @@
       "title_ko": "러시아 1위 통신사 MTS  “한국 6G·AI 방향 인상적…삼성·SKT·KT 협력 의지”",
       "url": "https://www.etnews.com/20261210000256",
       "ts": 1796877202
+    },
+    {
+      "source": "[단독] 전자신문",
+      "title_en": "",
+      "title_ko": "신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대",
+      "url": "https://www.etnews.com/20261210000367",
+      "ts": 1796880819
     }
   ]
 }
