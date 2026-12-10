@@ -157,10 +157,10 @@
     "https://www.chosun.com/economy/tech_it/2026/12/10/4CNXWZQLXNH5PMR7FY6BVAIKSE/",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53eTF5MUhnVGZIOGRUTEtVVDN2UUhZMi1wWFRtdW5jZjloRk85THNaN0JTcEt4UndoVVNmOVp2ejQwWmh1Wmh3c1dYOVhhMVpIdFdhb05INTlKQzhWbWV3SmJR?oc=5",
     "https://www.hankyung.com/article/202612100622i",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNDRzdWVyZ1VsT0FaOWdPNTdzVTZBS1cwSUxDM1AtWjdsYUNRbm1SUTFydnZKWE5tY1lBRGp4NUlUWWdwNjFkRGVNZkF2VTlUazVkejd2UmlFUmppSkRBZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNDRzdWVyZ1VsT0FaOWdPNTdzVTZBS1cwSUxDM1AtWjdsYUNRbm1SUTFydnZKWE5tY1lBRGp4NUlUWWdwNjFkRGVNZkF2VTlUazVkejd2UmlFUmppSkRBZw?oc=5",
+    "https://www.inews24.com/view/2035935"
   ],
   "titles": [
-    "카카오표 모두의 AI, '톡톡'으로 선보일까",
     "올해 회계감사 ‘최대어’ LG전자, 3년 만에 다시 삼일 품으로",
     "카카오, ‘준법과신뢰위원회’ 폐지 가닥 잡았다가 전면 백지화",
     "\"팔란티어보다 일부 기술 앞서는데 가격은 10분의 1\"…마키나락스의 자신감",
@@ -309,7 +309,8 @@
     "네이버, ‘AI 슬롭’ 검색 노출 줄이는 시스템 개발",
     "한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력 모색",
     "메타 AI 비서 '뮤즈' 한국 상륙…시장 쟁탈전 본격화",
-    "스마트폰서 독립한 AI 비서…메타 '뮤즈 참' 써보니"
+    "스마트폰서 독립한 AI 비서…메타 '뮤즈 참' 써보니",
+    "삼양식품, 中서 자체 곤약 스낵 판매…3조원대 시장 정조준"
   ],
   "recent_sent_articles": [
     {
@@ -969,6 +970,13 @@
       "title_ko": "스마트폰서 독립한 AI 비서…메타 '뮤즈 참' 써보니",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GNDRzdWVyZ1VsT0FaOWdPNTdzVTZBS1cwSUxDM1AtWjdsYUNRbm1SUTFydnZKWE5tY1lBRGp4NUlUWWdwNjFkRGVNZkF2VTlUazVkejd2UmlFUmppSkRBZw?oc=5",
       "ts": 1796858618
+    },
+    {
+      "source": "[단독] 아이뉴스24",
+      "title_en": "",
+      "title_ko": "삼양식품, 中서 자체 곤약 스낵 판매…3조원대 시장 정조준",
+      "url": "https://www.inews24.com/view/2035935",
+      "ts": 1796869943
     }
   ]
 }
