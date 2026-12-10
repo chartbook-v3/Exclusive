@@ -168,10 +168,10 @@
     "https://www.hankyung.com/article/2026121026951",
     "https://www.hankyung.com/article/2026121026801",
     "https://www.hankyung.com/article/2026121026821",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PY0YtNUwzWGxWb0l4WWt2eFFYVnkwQnIySVdmbElqSWV2cXJOYWNzWEI2TDFoM3I0WDVLa29mMWQtRGtkTGVLdDlkUTlWSkhUSnfSAVNBVV95cUxQT0V1ZXpyTnlOVTc3dk1TWVQtSzlHYWpoQmIwNW1rZm1tMG8yTTktb0FObGxVb2FrQ29EMkp2WlJldHh1c0lRTk04NzFqMTRiTmtzSQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PY0YtNUwzWGxWb0l4WWt2eFFYVnkwQnIySVdmbElqSWV2cXJOYWNzWEI2TDFoM3I0WDVLa29mMWQtRGtkTGVLdDlkUTlWSkhUSnfSAVNBVV95cUxQT0V1ZXpyTnlOVTc3dk1TWVQtSzlHYWpoQmIwNW1rZm1tMG8yTTktb0FObGxVb2FrQ29EMkp2WlJldHh1c0lRTk04NzFqMTRiTmtzSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QaVlCbFBJRWptQWJrRkhFdDJsa3g2N0NTY0FNRUZES05xdnBjQTQ3VGJvQ2V5UG5LcUVXd0ZINUZlSlFIbUUxMWRZLWk4RDc3eDAwZ2VNUThRb1E?oc=5"
   ],
   "titles": [
-    "통신3사·네이버, AI 비서의 전화 상담에 답변 안 한다",
     "삼성 첫 휴머노이드, 한손당 모터 20개 탑재 ‘초정밀 작업’ 가능",
     "애플, 단종했던 ‘레드’ 되살린다…“홈팟·에어팟 맥스 신모델 출시 준비”｜Global Money Club",
     "‘비만약 강자’ 일라이 릴리, 항암제에 승부수…“다음 성장축 될 것”｜Global Money Club",
@@ -320,7 +320,8 @@
     "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
     "HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
     "현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
-    "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화"
+    "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
+    "로완, 텍사스 400MW 데이터센터 공사 중단｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -1057,6 +1058,13 @@
       "title_ko": "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PY0YtNUwzWGxWb0l4WWt2eFFYVnkwQnIySVdmbElqSWV2cXJOYWNzWEI2TDFoM3I0WDVLa29mMWQtRGtkTGVLdDlkUTlWSkhUSnfSAVNBVV95cUxQT0V1ZXpyTnlOVTc3dk1TWVQtSzlHYWpoQmIwNW1rZm1tMG8yTTktb0FObGxVb2FrQ29EMkp2WlJldHh1c0lRTk04NzFqMTRiTmtzSQ?oc=5",
       "ts": 1796896070
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "로완, 텍사스 400MW 데이터센터 공사 중단｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QaVlCbFBJRWptQWJrRkhFdDJsa3g2N0NTY0FNRUZES05xdnBjQTQ3VGJvQ2V5UG5LcUVXd0ZINUZlSlFIbUUxMWRZLWk4RDc3eDAwZ2VNUThRb1E?oc=5",
+      "ts": 1796946653
     }
   ]
 }
