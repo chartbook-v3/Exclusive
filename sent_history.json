@@ -165,11 +165,11 @@
     "https://www.bloter.net/news/articleView.html?idxno=680963",
     "https://www.hankyung.com/article/202612101997i",
     "https://www.mk.co.kr/news/business/12231135",
-    "https://www.hankyung.com/article/2026121026951"
+    "https://www.hankyung.com/article/2026121026951",
+    "https://www.hankyung.com/article/2026121026801",
+    "https://www.hankyung.com/article/2026121026821"
   ],
   "titles": [
-    "대한항공 조종사노조 찬반투표 부결… 파업불씨 남은 채로 통합 수순",
-    "‘젠슨 황 해임’ 뒤집은 엔비디아…경영진과 상의도 없었다｜Global Money Club",
     "고객 반발에 선회한 앤트로픽…데이터 통제권은 기업이 쥔다｜Global Money Club",
     "통신3사·네이버, AI 비서의 전화 상담에 답변 안 한다",
     "삼성 첫 휴머노이드, 한손당 모터 20개 탑재 ‘초정밀 작업’ 가능",
@@ -317,7 +317,9 @@
     "우리금융, 우리투자증권 8000억 추가 증자 검토…종투사 정조준",
     "현대차그룹, 1차 협력사 부품 관세 보전키로",
     "LG생활건강, 비건 화장품 ‘퓨리토서울’ 인수 추진",
-    "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화"
+    "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
+    "HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
+    "현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\""
   ],
   "recent_sent_articles": [
     {
@@ -1033,6 +1035,20 @@
       "title_ko": "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
       "url": "https://www.hankyung.com/article/2026121026951",
       "ts": 1796893471
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
+      "url": "https://www.hankyung.com/article/2026121026801",
+      "ts": 1796894142
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
+      "url": "https://www.hankyung.com/article/2026121026821",
+      "ts": 1796894143
     }
   ]
 }
