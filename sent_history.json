@@ -171,10 +171,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PY0YtNUwzWGxWb0l4WWt2eFFYVnkwQnIySVdmbElqSWV2cXJOYWNzWEI2TDFoM3I0WDVLa29mMWQtRGtkTGVLdDlkUTlWSkhUSnfSAVNBVV95cUxQT0V1ZXpyTnlOVTc3dk1TWVQtSzlHYWpoQmIwNW1rZm1tMG8yTTktb0FObGxVb2FrQ29EMkp2WlJldHh1c0lRTk04NzFqMTRiTmtzSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QaVlCbFBJRWptQWJrRkhFdDJsa3g2N0NTY0FNRUZES05xdnBjQTQ3VGJvQ2V5UG5LcUVXd0ZINUZlSlFIbUUxMWRZLWk4RDc3eDAwZ2VNUThRb1E?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OX2hPREdXNmhDSVMyS3pJQ3BvUXA5QktWTkMzeEZCQkFEMnpYU3A2LXZqNFluc3FpY3FkOU56cDRCblJpNWFCT2E1em5OTnRGRkJiaHV3?oc=5",
-    "https://www.bloter.net/news/articleView.html?idxno=681052"
+    "https://www.bloter.net/news/articleView.html?idxno=681052",
+    "https://www.chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M/"
   ],
   "titles": [
-    "‘비만약 강자’ 일라이 릴리, 항암제에 승부수…“다음 성장축 될 것”｜Global Money Club",
     "아이엘, 산업용 휴머노이드 자체 개발…中 자이노바 핵심부품 활용",
     "매장 줄이던 신세계톰보이…성수에 플래그십 개점",
     "다올투자증권 M&A 매물로…이병철 회장 지분 매각 추진",
@@ -323,7 +323,8 @@
     "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
     "로완, 텍사스 400MW 데이터센터 공사 중단｜Global Money Club",
     "롯데케미칼, 여수 이어 울산도 4조 2교대 추진",
-    "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전"
+    "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전",
+    "네이버, AI 에이전트 ‘버드’ 다음 주 출시한다"
   ],
   "recent_sent_articles": [
     {
@@ -1081,6 +1082,13 @@
       "title_ko": "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전",
       "url": "https://www.bloter.net/news/articleView.html?idxno=681052",
       "ts": 1796966084
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "네이버, AI 에이전트 ‘버드’ 다음 주 출시한다",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M/",
+      "ts": 1796971313
     }
   ]
 }
