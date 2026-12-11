@@ -173,10 +173,10 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OX2hPREdXNmhDSVMyS3pJQ3BvUXA5QktWTkMzeEZCQkFEMnpYU3A2LXZqNFluc3FpY3FkOU56cDRCblJpNWFCT2E1em5OTnRGRkJiaHV3?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=681052",
     "https://www.chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M/",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWUpqck9rdm91RlZ4aEFSS282ZzQwcG9NTnByQVRsbXNBRWRkQ0w4ZHpld0QxRkdLcnk3UXFRMFFIWjk1RDdmdDBJSnNFYTIyZk5HU1IyUWZkNjdfbnhzX0pLZkVSUFJ5?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWUpqck9rdm91RlZ4aEFSS282ZzQwcG9NTnByQVRsbXNBRWRkQ0w4ZHpld0QxRkdLcnk3UXFRMFFIWjk1RDdmdDBJSnNFYTIyZk5HU1IyUWZkNjdfbnhzX0pLZkVSUFJ5?oc=5",
+    "https://www.hankyung.com/article/202612114640i"
   ],
   "titles": [
-    "매장 줄이던 신세계톰보이…성수에 플래그십 개점",
     "다올투자증권 M&A 매물로…이병철 회장 지분 매각 추진",
     "유암코, 사천 신공장 준공 1월로…항공우주 밸류체인 '안갯속'",
     "현대차그룹, 26일 사장단 인사... 현대차·기아 대표 유임키로",
@@ -325,7 +325,8 @@
     "롯데케미칼, 여수 이어 울산도 4조 2교대 추진",
     "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전",
     "네이버, AI 에이전트 ‘버드’ 다음 주 출시한다",
-    "네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\""
+    "네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
+    "카카오, 내년 1월 제주서 자율주행 화물차 첫 실증 [정지은의 테크킥]"
   ],
   "recent_sent_articles": [
     {
@@ -1097,6 +1098,13 @@
       "title_ko": "네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWUpqck9rdm91RlZ4aEFSS282ZzQwcG9NTnByQVRsbXNBRWRkQ0w4ZHpld0QxRkdLcnk3UXFRMFFIWjk1RDdmdDBJSnNFYTIyZk5HU1IyUWZkNjdfbnhzX0pLZkVSUFJ5?oc=5",
       "ts": 1796971697
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "카카오, 내년 1월 제주서 자율주행 화물차 첫 실증 [정지은의 테크킥]",
+      "url": "https://www.hankyung.com/article/202612114640i",
+      "ts": 1796975558
     }
   ]
 }
