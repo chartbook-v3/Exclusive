@@ -176,10 +176,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWUpqck9rdm91RlZ4aEFSS282ZzQwcG9NTnByQVRsbXNBRWRkQ0w4ZHpld0QxRkdLcnk3UXFRMFFIWjk1RDdmdDBJSnNFYTIyZk5HU1IyUWZkNjdfbnhzX0pLZkVSUFJ5?oc=5",
     "https://www.hankyung.com/article/202612114640i",
     "https://www.bloter.net/news/articleView.html?idxno=681154",
-    "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/Y6TZ6KCTKNFRTPA2R7WE5NZ2VU/"
+    "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/Y6TZ6KCTKNFRTPA2R7WE5NZ2VU/",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVFHXzMtX01RVlJHYVZPdnViRjZVNUVTSHh6dS1PREhGYlNDTDhqSDQxWVRfbGpTMkp3UlZ6cUtHTjN5eGswcFZ1UTdoXzZ3T0NSVXJRWHdOd0VzZ0swbkU3Y1NlbVl4R19jSW1YR3jSAXRBVV95cUxOTDZoUUExRVIyb19YTFlDSXdIazNQZV90NzFIaUMzdkZSa05XNVEwNHNWbzZZcHExZGRKVDBPbTJFSXlnSXVZVVZsNV9KQUFvZFpNRjJzb1I4WW1hUHNhaWJWanZOYk8xTV9pS2tyNms3a1VuaA?oc=5"
   ],
   "titles": [
-    "현대차그룹, 26일 사장단 인사... 현대차·기아 대표 유임키로",
     "다올證 인수전, DB·유진·LF 참전하나",
     "현대차그룹, 26일 인사…주요 CEO 유임 속 쇄신",
     "속도 관건인 반도체 팹, 건설 인력난… “전역 軍간부 활용 검토”",
@@ -328,7 +328,8 @@
     "네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
     "카카오, 내년 1월 제주서 자율주행 화물차 첫 실증 [정지은의 테크킥]",
     "윤신원 TPG 부대표, 카카오모빌리티 이사 네 번째 중임",
-    "압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소"
+    "압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
+    "NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해"
   ],
   "recent_sent_articles": [
     {
@@ -1121,6 +1122,13 @@
       "title_ko": "압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
       "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/Y6TZ6KCTKNFRTPA2R7WE5NZ2VU/",
       "ts": 1796978760
+    },
+    {
+      "source": "[단독] IT조선",
+      "title_en": "",
+      "title_ko": "NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVFHXzMtX01RVlJHYVZPdnViRjZVNUVTSHh6dS1PREhGYlNDTDhqSDQxWVRfbGpTMkp3UlZ6cUtHTjN5eGswcFZ1UTdoXzZ3T0NSVXJRWHdOd0VzZ0swbkU3Y1NlbVl4R19jSW1YR3jSAXRBVV95cUxOTDZoUUExRVIyb19YTFlDSXdIazNQZV90NzFIaUMzdkZSa05XNVEwNHNWbzZZcHExZGRKVDBPbTJFSXlnSXVZVVZsNV9KQUFvZFpNRjJzb1I4WW1hUHNhaWJWanZOYk8xTV9pS2tyNms3a1VuaA?oc=5",
+      "ts": 1796979549
     }
   ]
 }
