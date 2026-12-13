@@ -186,10 +186,10 @@
     "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iamw5T1ROWk9NN2c4SF9LOWVqR25xMDYxNHoxYmZkbm01a1hpZEdmY1NFa3llcFEwV0RKY0J3a19Tbl9YX0wzM0xnVUwxczJ2RnNicGN6RHRqOXRpbG91VS13?oc=5",
     "https://biz.chosun.com/science-chosun/bio/2026/12/14/IXHLNSAYGRDBNF3EMW6LNSZAQE/",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRjJvYkNWWVFpZkV0NFRUYVgwalR3dkc0YVJfVGlSYVJvZnpXeUZLaG9SVnNpZkFWRGJKWTNGMzJMM0tOcF9Nc1BZMFg4MUJXN3NOdA?oc=5"
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRjJvYkNWWVFpZkV0NFRUYVgwalR3dkc0YVJfVGlSYVJvZnpXeUZLaG9SVnNpZkFWRGJKWTNGMzJMM0tOcF9Nc1BZMFg4MUJXN3NOdA?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VDNHWVh6QWpoLV9fZE5kQlR5bWdlWjN0Q0N0dmNsMkQxREU0Ty0zbVBKaXJvajA0X21BU21JUHBwWnZuTmhzZGU1b1g2RmhLdlHSAVNBVV95cUxONFNyT0N0NFl5VGthay1yWnlOZUFRUW5MNW16YTlHVXBGRUdneHBvUnMtSzFnVGtBNjVLQlZFMWVhc2Z5bW9UOUhUMDZ4TkY1ZE5pVQ?oc=5"
   ],
   "titles": [
-    "[MM] [단독] IMM인베, ‘바디프랜드 자회사’ 메디컬AI 290억에 경영권 인수",
     "'현대차 투자' 美 배터리사, 포스코와 손잡은 韓 배터리사에 특허 소송",
     "네이버·신한·우리·NH농협·삼성카드, 원화 스테이블코인 맞손",
     "박현주, 코스피 무너진날 “10조 증안펀드, 100조로 키우자” 제안",
@@ -338,7 +338,8 @@
     "‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
     "'8.32% 최대주주' 우리금융 우리사주조합, 독립이사 추천권 요구",
     "K비만약 ‘에페’ 상륙 첫달…위고비·마운자로 수입·공급량 줄었다",
-    "아마존에 제동 건 獨경쟁당국 수장 \"플랫폼의 가격통제, 결국 소비자 피해\""
+    "아마존에 제동 건 獨경쟁당국 수장 \"플랫폼의 가격통제, 결국 소비자 피해\"",
+    "210억원 ‘군용 로봇개’ 구매 기종 내년 12월말 선정…현대로템 vs LIG D&A 2파전[이현호의 방산!톡]"
   ],
   "recent_sent_articles": [
     {
@@ -1201,6 +1202,13 @@
       "title_ko": "아마존에 제동 건 獨경쟁당국 수장 \"플랫폼의 가격통제, 결국 소비자 피해\"",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRjJvYkNWWVFpZkV0NFRUYVgwalR3dkc0YVJfVGlSYVJvZnpXeUZLaG9SVnNpZkFWRGJKWTNGMzJMM0tOcF9Nc1BZMFg4MUJXN3NOdA?oc=5",
       "ts": 1797196344
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "210억원 ‘군용 로봇개’ 구매 기종 내년 12월말 선정…현대로템 vs LIG D&A 2파전[이현호의 방산!톡]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VDNHWVh6QWpoLV9fZE5kQlR5bWdlWjN0Q0N0dmNsMkQxREU0Ty0zbVBKaXJvajA0X21BU21JUHBwWnZuTmhzZGU1b1g2RmhLdlHSAVNBVV95cUxONFNyT0N0NFl5VGthay1yWnlOZUFRUW5MNW16YTlHVXBGRUdneHBvUnMtSzFnVGtBNjVLQlZFMWVhc2Z5bW9UOUhUMDZ4TkY1ZE5pVQ?oc=5",
+      "ts": 1797199778
     }
   ]
 }
