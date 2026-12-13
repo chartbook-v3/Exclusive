@@ -178,10 +178,10 @@
     "https://www.bloter.net/news/articleView.html?idxno=681154",
     "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/Y6TZ6KCTKNFRTPA2R7WE5NZ2VU/",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVFHXzMtX01RVlJHYVZPdnViRjZVNUVTSHh6dS1PREhGYlNDTDhqSDQxWVRfbGpTMkp3UlZ6cUtHTjN5eGswcFZ1UTdoXzZ3T0NSVXJRWHdOd0VzZ0swbkU3Y1NlbVl4R19jSW1YR3jSAXRBVV95cUxOTDZoUUExRVIyb19YTFlDSXdIazNQZV90NzFIaUMzdkZSa05XNVEwNHNWbzZZcHExZGRKVDBPbTJFSXlnSXVZVVZsNV9KQUFvZFpNRjJzb1I4WW1hUHNhaWJWanZOYk8xTV9pS2tyNms3a1VuaA?oc=5",
-    "https://www.mk.co.kr/news/business/12232521"
+    "https://www.mk.co.kr/news/business/12232521",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd3RjZ2ttS2s0SEtRclJ6TWsxX0hMLUgwb2hyOHZaT2RKeGlFV3JHenBxODd5bGZtNHZQTklUMlY5Zks4ZXhVeTlPeF9TeS02TWfSAVNBVV95cUxNTlhzNERhcTY4YjAwYU5SNWF0MG1zbEZ5bjdhZUYyZXNVNWlyNlVlYW9DZ1JqUW9SV09Hal9mSHNraUxkbWRmb0pWdG1aMkxDRjQ2dw?oc=5"
   ],
   "titles": [
-    "현대차그룹, 26일 인사…주요 CEO 유임 속 쇄신",
     "속도 관건인 반도체 팹, 건설 인력난… “전역 軍간부 활용 검토”",
     "통합 대한항공 출범하지만 조종사 당분간 '끼리끼리' 비행",
     "삼성전자 HBM4E, 핀당 17Gbps 구현…6개월 만에 최고속도 경신",
@@ -330,7 +330,8 @@
     "윤신원 TPG 부대표, 카카오모빌리티 이사 네 번째 중임",
     "압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
     "NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
-    "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사"
+    "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
+    "삼성전자, 리벨리온에 2억 달러 투자한다"
   ],
   "recent_sent_articles": [
     {
@@ -1137,6 +1138,13 @@
       "title_ko": "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
       "url": "https://www.mk.co.kr/news/business/12232521",
       "ts": 1797034244
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "삼성전자, 리벨리온에 2억 달러 투자한다",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd3RjZ2ttS2s0SEtRclJ6TWsxX0hMLUgwb2hyOHZaT2RKeGlFV3JHenBxODd5bGZtNHZQTklUMlY5Zks4ZXhVeTlPeF9TeS02TWfSAVNBVV95cUxNTlhzNERhcTY4YjAwYU5SNWF0MG1zbEZ5bjdhZUYyZXNVNWlyNlVlYW9DZ1JqUW9SV09Hal9mSHNraUxkbWRmb0pWdG1aMkxDRjQ2dw?oc=5",
+      "ts": 1797140841
     }
   ]
 }
