@@ -185,10 +185,10 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iamw5T1ROWk9NN2c4SF9LOWVqR25xMDYxNHoxYmZkbm01a1hpZEdmY1NFa3llcFEwV0RKY0J3a19Tbl9YX0wzM0xnVUwxczJ2RnNicGN6RHRqOXRpbG91VS13?oc=5",
-    "https://biz.chosun.com/science-chosun/bio/2026/12/14/IXHLNSAYGRDBNF3EMW6LNSZAQE/"
+    "https://biz.chosun.com/science-chosun/bio/2026/12/14/IXHLNSAYGRDBNF3EMW6LNSZAQE/",
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRjJvYkNWWVFpZkV0NFRUYVgwalR3dkc0YVJfVGlSYVJvZnpXeUZLaG9SVnNpZkFWRGJKWTNGMzJMM0tOcF9Nc1BZMFg4MUJXN3NOdA?oc=5"
   ],
   "titles": [
-    "코스피 6% 급락한 날…정부, 증안펀드 확대 추진",
     "[MM] [단독] IMM인베, ‘바디프랜드 자회사’ 메디컬AI 290억에 경영권 인수",
     "'현대차 투자' 美 배터리사, 포스코와 손잡은 韓 배터리사에 특허 소송",
     "네이버·신한·우리·NH농협·삼성카드, 원화 스테이블코인 맞손",
@@ -337,7 +337,8 @@
     "국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
     "‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
     "'8.32% 최대주주' 우리금융 우리사주조합, 독립이사 추천권 요구",
-    "K비만약 ‘에페’ 상륙 첫달…위고비·마운자로 수입·공급량 줄었다"
+    "K비만약 ‘에페’ 상륙 첫달…위고비·마운자로 수입·공급량 줄었다",
+    "아마존에 제동 건 獨경쟁당국 수장 \"플랫폼의 가격통제, 결국 소비자 피해\""
   ],
   "recent_sent_articles": [
     {
@@ -1193,6 +1194,13 @@
       "title_ko": "K비만약 ‘에페’ 상륙 첫달…위고비·마운자로 수입·공급량 줄었다",
       "url": "https://biz.chosun.com/science-chosun/bio/2026/12/14/IXHLNSAYGRDBNF3EMW6LNSZAQE/",
       "ts": 1797196047
+    },
+    {
+      "source": "[단독] 뉴스1",
+      "title_en": "",
+      "title_ko": "아마존에 제동 건 獨경쟁당국 수장 \"플랫폼의 가격통제, 결국 소비자 피해\"",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRjJvYkNWWVFpZkV0NFRUYVgwalR3dkc0YVJfVGlSYVJvZnpXeUZLaG9SVnNpZkFWRGJKWTNGMzJMM0tOcF9Nc1BZMFg4MUJXN3NOdA?oc=5",
+      "ts": 1797196344
     }
   ]
 }
