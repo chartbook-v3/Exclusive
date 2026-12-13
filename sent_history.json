@@ -181,10 +181,10 @@
     "https://www.mk.co.kr/news/business/12232521",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd3RjZ2ttS2s0SEtRclJ6TWsxX0hMLUgwb2hyOHZaT2RKeGlFV3JHenBxODd5bGZtNHZQTklUMlY5Zks4ZXhVeTlPeF9TeS02TWfSAVNBVV95cUxNTlhzNERhcTY4YjAwYU5SNWF0MG1zbEZ5bjdhZUYyZXNVNWlyNlVlYW9DZ1JqUW9SV09Hal9mSHNraUxkbWRmb0pWdG1aMkxDRjQ2dw?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04bkt4NzZ4MERXbWdkZXhHbXpxejh5LUpGbHhDRDVXbHpMVzFCamVXYU05OFN5bEdCLXBZNDQtTHZSOTdQY05Ma2lRV2FmYm5oaVHSAVNBVV95cUxQcldaMzFMUmtBcUMzUlR1cnRINGpiQnIxTXlDdDcxTG5yVDhra2gycHZza0xVRHVHZVpueU1zOTM5eTBMLWNPNVE4NHdYYVhYUmFpQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNi01M09VQ18tbDlKRDROSkdmRXVqXzN6dE9YZlFLV0VpZDJDOHhxWWJrelVUaTZKdnJRdm1MUTFTd29KdC1vYzdNSWtoUFNpaUHSAVNBVV95cUxOcEZ5X3V1ZzlQVFFIWURCNk5MQlpzTjRiSUpYZHhDZ3Z0dklaWUttT0lWVEo2R2NzcXVDcFRObkpZWFlsSU92d2pOWW1DR1RiNFZUaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNi01M09VQ18tbDlKRDROSkdmRXVqXzN6dE9YZlFLV0VpZDJDOHhxWWJrelVUaTZKdnJRdm1MUTFTd29KdC1vYzdNSWtoUFNpaUHSAVNBVV95cUxOcEZ5X3V1ZzlQVFFIWURCNk5MQlpzTjRiSUpYZHhDZ3Z0dklaWUttT0lWVEo2R2NzcXVDcFRObkpZWFlsSU92d2pOWW1DR1RiNFZUaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5"
   ],
   "titles": [
-    "삼성전자 HBM4E, 핀당 17Gbps 구현…6개월 만에 최고속도 경신",
     "‘대한항공 마일리지 합산 거부는 차별’ 동성부부 진정에 인권위 ‘제도개선’ 권고",
     "네이버, 내달 첫 '버추얼 콘서트' 연다",
     "업비트는 케뱅, 빗썸은 KB…금융당국 '1거래소 1은행' 안 푼다",
@@ -333,7 +333,8 @@
     "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
     "삼성전자, 리벨리온에 2억 달러 투자한다",
     "삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다",
-    "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인"
+    "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인",
+    "국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임"
   ],
   "recent_sent_articles": [
     {
@@ -1161,6 +1162,13 @@
       "title_ko": "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNi01M09VQ18tbDlKRDROSkdmRXVqXzN6dE9YZlFLV0VpZDJDOHhxWWJrelVUaTZKdnJRdm1MUTFTd29KdC1vYzdNSWtoUFNpaUHSAVNBVV95cUxOcEZ5X3V1ZzlQVFFIWURCNk5MQlpzTjRiSUpYZHhDZ3Z0dklaWUttT0lWVEo2R2NzcXVDcFRObkpZWFlsSU92d2pOWW1DR1RiNFZUaw?oc=5",
       "ts": 1797143827
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5",
+      "ts": 1797145461
     }
   ]
 }
