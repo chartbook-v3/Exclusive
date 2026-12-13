@@ -180,10 +180,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVFHXzMtX01RVlJHYVZPdnViRjZVNUVTSHh6dS1PREhGYlNDTDhqSDQxWVRfbGpTMkp3UlZ6cUtHTjN5eGswcFZ1UTdoXzZ3T0NSVXJRWHdOd0VzZ0swbkU3Y1NlbVl4R19jSW1YR3jSAXRBVV95cUxOTDZoUUExRVIyb19YTFlDSXdIazNQZV90NzFIaUMzdkZSa05XNVEwNHNWbzZZcHExZGRKVDBPbTJFSXlnSXVZVVZsNV9KQUFvZFpNRjJzb1I4WW1hUHNhaWJWanZOYk8xTV9pS2tyNms3a1VuaA?oc=5",
     "https://www.mk.co.kr/news/business/12232521",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd3RjZ2ttS2s0SEtRclJ6TWsxX0hMLUgwb2hyOHZaT2RKeGlFV3JHenBxODd5bGZtNHZQTklUMlY5Zks4ZXhVeTlPeF9TeS02TWfSAVNBVV95cUxNTlhzNERhcTY4YjAwYU5SNWF0MG1zbEZ5bjdhZUYyZXNVNWlyNlVlYW9DZ1JqUW9SV09Hal9mSHNraUxkbWRmb0pWdG1aMkxDRjQ2dw?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04bkt4NzZ4MERXbWdkZXhHbXpxejh5LUpGbHhDRDVXbHpMVzFCamVXYU05OFN5bEdCLXBZNDQtTHZSOTdQY05Ma2lRV2FmYm5oaVHSAVNBVV95cUxQcldaMzFMUmtBcUMzUlR1cnRINGpiQnIxTXlDdDcxTG5yVDhra2gycHZza0xVRHVHZVpueU1zOTM5eTBMLWNPNVE4NHdYYVhYUmFpQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04bkt4NzZ4MERXbWdkZXhHbXpxejh5LUpGbHhDRDVXbHpMVzFCamVXYU05OFN5bEdCLXBZNDQtTHZSOTdQY05Ma2lRV2FmYm5oaVHSAVNBVV95cUxQcldaMzFMUmtBcUMzUlR1cnRINGpiQnIxTXlDdDcxTG5yVDhra2gycHZza0xVRHVHZVpueU1zOTM5eTBMLWNPNVE4NHdYYVhYUmFpQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNi01M09VQ18tbDlKRDROSkdmRXVqXzN6dE9YZlFLV0VpZDJDOHhxWWJrelVUaTZKdnJRdm1MUTFTd29KdC1vYzdNSWtoUFNpaUHSAVNBVV95cUxOcEZ5X3V1ZzlQVFFIWURCNk5MQlpzTjRiSUpYZHhDZ3Z0dklaWUttT0lWVEo2R2NzcXVDcFRObkpZWFlsSU92d2pOWW1DR1RiNFZUaw?oc=5"
   ],
   "titles": [
-    "통합 대한항공 출범하지만 조종사 당분간 '끼리끼리' 비행",
     "삼성전자 HBM4E, 핀당 17Gbps 구현…6개월 만에 최고속도 경신",
     "‘대한항공 마일리지 합산 거부는 차별’ 동성부부 진정에 인권위 ‘제도개선’ 권고",
     "네이버, 내달 첫 '버추얼 콘서트' 연다",
@@ -332,7 +332,8 @@
     "NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
     "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
     "삼성전자, 리벨리온에 2억 달러 투자한다",
-    "삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다"
+    "삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다",
+    "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인"
   ],
   "recent_sent_articles": [
     {
@@ -1153,6 +1154,13 @@
       "title_ko": "삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04bkt4NzZ4MERXbWdkZXhHbXpxejh5LUpGbHhDRDVXbHpMVzFCamVXYU05OFN5bEdCLXBZNDQtTHZSOTdQY05Ma2lRV2FmYm5oaVHSAVNBVV95cUxQcldaMzFMUmtBcUMzUlR1cnRINGpiQnIxTXlDdDcxTG5yVDhra2gycHZza0xVRHVHZVpueU1zOTM5eTBMLWNPNVE4NHdYYVhYUmFpQQ?oc=5",
       "ts": 1797141282
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNi01M09VQ18tbDlKRDROSkdmRXVqXzN6dE9YZlFLV0VpZDJDOHhxWWJrelVUaTZKdnJRdm1MUTFTd29KdC1vYzdNSWtoUFNpaUHSAVNBVV95cUxOcEZ5X3V1ZzlQVFFIWURCNk5MQlpzTjRiSUpYZHhDZ3Z0dklaWUttT0lWVEo2R2NzcXVDcFRObkpZWFlsSU92d2pOWW1DR1RiNFZUaw?oc=5",
+      "ts": 1797143827
     }
   ]
 }
