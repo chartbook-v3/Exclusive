@@ -197,10 +197,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mcWdfV0JyRjlvdGxZbDUyR3pTcGpFbFlmUkk0eTctNDVTSE9GWWMyTDdvdUFzdVgwcjloN2VmTnV6TlFmaklQb2RGZVNPcXBXQ3fSAVNBVV95cUxQU2JYUU5yNmJiTUZNRXRvMnhYeVhVNHRvcnF1SnA3T2VXVG5wVnpJYUpIWWJ5cHhxN215bTZlNkdGcGpaRjQ3LVozSDRYTGlQdG5ySQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEV2S0tiVllEUlZlbVNjX2V5VFIzVjZ2LXlKMkwxYVVod3VqUTBvdEg5bDBTc3RaQmhiYWw3cUF4NzlWZHpIdExoZ2c5a0MwcGfSAVNBVV95cUxPTTAxY1ZhNjhrbWk1c0QtbGVhcnVDc0gwOWxfM0EwTnJtMExDU1VjZnU2UjFrOFc2T3NvRkNvbzdqVnNZVk8wWVJwZEpmVTljaGtUQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NldIeFBvanhxc0NZSndZbjZjMXRRSDZHTTJPT2FEQi1TejhRRW5TRXZrLXlEY3FkMl9pN2p1TVZwYVV2c1NpNVlvVEIzRnAza3dmYnBlR2czUkE?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NldIeFBvanhxc0NZSndZbjZjMXRRSDZHTTJPT2FEQi1TejhRRW5TRXZrLXlEY3FkMl9pN2p1TVZwYVV2c1NpNVlvVEIzRnAza3dmYnBlR2czUkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5"
   ],
   "titles": [
-    "가스터빈부터 변압기·케이블까지…美 전력 호황 올라탄 韓 기업",
     "신세계, HLL중앙 인수전 발 뺐다…중앙일보 730억 투자에 무게",
     "\"반도체만 대박인 줄 알았는데\"…美 220조 '잭팟' 터지나",
     "‘마일드세븐’ 만든 일본담배, 320억 달러 英 담배회사 인수 검토｜Global Money Club",
@@ -349,7 +349,8 @@
     "코인시장 방치에...업비트 글로벌 점유율 고작 ‘4%’",
     "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다",
     "삼성전자, 내년 3월 HBM4E 세계 최초 양산",
-    "데이터센터 건설비 최대 53조원…보험사, ‘대재해채권’ 발행 검토｜Global Money Club"
+    "데이터센터 건설비 최대 53조원…보험사, ‘대재해채권’ 발행 검토｜Global Money Club",
+    "오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -1289,6 +1290,13 @@
       "title_ko": "데이터센터 건설비 최대 53조원…보험사, ‘대재해채권’ 발행 검토｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NldIeFBvanhxc0NZSndZbjZjMXRRSDZHTTJPT2FEQi1TejhRRW5TRXZrLXlEY3FkMl9pN2p1TVZwYVV2c1NpNVlvVEIzRnAza3dmYnBlR2czUkE?oc=5",
       "ts": 1797259806
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
+      "ts": 1797278353
     }
   ]
 }
