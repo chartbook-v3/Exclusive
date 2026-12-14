@@ -191,10 +191,10 @@
     "https://www.inews24.com/view/2036847",
     "https://www.bloter.net/news/articleView.html?idxno=681243",
     "https://www.bloter.net/news/articleView.html?idxno=681246",
-    "https://www.chosun.com/economy/industry-company/2026/12/14/GFSGENBWGY2DOYJTGU3TMZJZGM/"
+    "https://www.chosun.com/economy/industry-company/2026/12/14/GFSGENBWGY2DOYJTGU3TMZJZGM/",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yUFZGMjZ1X1dhb2VESllEN3ctUHpyUS0xS1JIY19ETmZFU0dWWHhyUDQzV09fLXhaX1BGYlc3elR2WWJuUzhTZDR6b3VMOE5oWXh5Qm9GQi1iUWlybEl4TA?oc=5"
   ],
   "titles": [
-    "피해자도, 유출 기간도 늘어…빗썸 해킹 추가 피해 확인",
     "반도체 접고 골프기기로 재기…美 '홈골프' 노리는 보이스캐디 창업자",
     "쿠팡 로켓그로스, 내년부터 판매자·상품 골라받는다",
     "[MM] [단독] VL인베스트먼트, GS칼텍스 車·가전 소재 사업부 인수 추진",
@@ -343,7 +343,8 @@
     "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
     "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
     "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥",
-    "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다"
+    "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다",
+    "국민연금·KIC 美 엣지 데이터센터 펀드에 1조 베팅"
   ],
   "recent_sent_articles": [
     {
@@ -1241,6 +1242,13 @@
       "title_ko": "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다",
       "url": "https://www.chosun.com/economy/industry-company/2026/12/14/GFSGENBWGY2DOYJTGU3TMZJZGM/",
       "ts": 1797223829
+    },
+    {
+      "source": "[단독] 아시아경제",
+      "title_en": "",
+      "title_ko": "국민연금·KIC 美 엣지 데이터센터 펀드에 1조 베팅",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yUFZGMjZ1X1dhb2VESllEN3ctUHpyUS0xS1JIY19ETmZFU0dWWHhyUDQzV09fLXhaX1BGYlc3elR2WWJuUzhTZDR6b3VMOE5oWXh5Qm9GQi1iUWlybEl4TA?oc=5",
+      "ts": 1797235427
     }
   ]
 }
