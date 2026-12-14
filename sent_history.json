@@ -188,10 +188,10 @@
     "https://biz.chosun.com/science-chosun/bio/2026/12/14/IXHLNSAYGRDBNF3EMW6LNSZAQE/",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aRjJvYkNWWVFpZkV0NFRUYVgwalR3dkc0YVJfVGlSYVJvZnpXeUZLaG9SVnNpZkFWRGJKWTNGMzJMM0tOcF9Nc1BZMFg4MUJXN3NOdA?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VDNHWVh6QWpoLV9fZE5kQlR5bWdlWjN0Q0N0dmNsMkQxREU0Ty0zbVBKaXJvajA0X21BU21JUHBwWnZuTmhzZGU1b1g2RmhLdlHSAVNBVV95cUxONFNyT0N0NFl5VGthay1yWnlOZUFRUW5MNW16YTlHVXBGRUdneHBvUnMtSzFnVGtBNjVLQlZFMWVhc2Z5bW9UOUhUMDZ4TkY1ZE5pVQ?oc=5",
-    "https://www.inews24.com/view/2036847"
+    "https://www.inews24.com/view/2036847",
+    "https://www.bloter.net/news/articleView.html?idxno=681243"
   ],
   "titles": [
-    "네이버·신한·우리·NH농협·삼성카드, 원화 스테이블코인 맞손",
     "박현주, 코스피 무너진날 “10조 증안펀드, 100조로 키우자” 제안",
     "가상자산 영토확장 노린다…금융사 절반 \"거래소 지분 인수할 것\"",
     "피해자도, 유출 기간도 늘어…빗썸 해킹 추가 피해 확인",
@@ -340,7 +340,8 @@
     "K비만약 ‘에페’ 상륙 첫달…위고비·마운자로 수입·공급량 줄었다",
     "아마존에 제동 건 獨경쟁당국 수장 \"플랫폼의 가격통제, 결국 소비자 피해\"",
     "210억원 ‘군용 로봇개’ 구매 기종 내년 12월말 선정…현대로템 vs LIG D&A 2파전[이현호의 방산!톡]",
-    "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'"
+    "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
+    "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대"
   ],
   "recent_sent_articles": [
     {
@@ -1217,6 +1218,13 @@
       "title_ko": "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
       "url": "https://www.inews24.com/view/2036847",
       "ts": 1797207851
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681243",
+      "ts": 1797213702
     }
   ]
 }
