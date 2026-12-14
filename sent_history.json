@@ -195,10 +195,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yUFZGMjZ1X1dhb2VESllEN3ctUHpyUS0xS1JIY19ETmZFU0dWWHhyUDQzV09fLXhaX1BGYlc3elR2WWJuUzhTZDR6b3VMOE5oWXh5Qm9GQi1iUWlybEl4TA?oc=5",
     "https://biz.chosun.com/moneymove/minvestment/2026/12/14/MGRN4PBYZFBTZNKT6BDYDMT7U4/",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mcWdfV0JyRjlvdGxZbDUyR3pTcGpFbFlmUkk0eTctNDVTSE9GWWMyTDdvdUFzdVgwcjloN2VmTnV6TlFmaklQb2RGZVNPcXBXQ3fSAVNBVV95cUxQU2JYUU5yNmJiTUZNRXRvMnhYeVhVNHRvcnF1SnA3T2VXVG5wVnpJYUpIWWJ5cHhxN215bTZlNkdGcGpaRjQ3LVozSDRYTGlQdG5ySQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEV2S0tiVllEUlZlbVNjX2V5VFIzVjZ2LXlKMkwxYVVod3VqUTBvdEg5bDBTc3RaQmhiYWw3cUF4NzlWZHpIdExoZ2c5a0MwcGfSAVNBVV95cUxPTTAxY1ZhNjhrbWk1c0QtbGVhcnVDc0gwOWxfM0EwTnJtMExDU1VjZnU2UjFrOFc2T3NvRkNvbzdqVnNZVk8wWVJwZEpmVTljaGtUQQ?oc=5"
   ],
   "titles": [
-    "금감원, 공개매수신고서 심사 강화한다…일반주주 보호 포석",
     "삼성전자, DS부문에 로보틱스팀 신설...반도체 수작업 '로봇'으로 대체",
     "가스터빈부터 변압기·케이블까지…美 전력 호황 올라탄 韓 기업",
     "신세계, HLL중앙 인수전 발 뺐다…중앙일보 730억 투자에 무게",
@@ -347,7 +347,8 @@
     "국민연금·KIC 美 엣지 데이터센터 펀드에 1조 베팅",
     "[MM] [단독] 카카오, 가이드라인 건너뛰고 ‘카모 ADR’ 반대… 1.5조 국제중재 ‘변수’로",
     "코인시장 방치에...업비트 글로벌 점유율 고작 ‘4%’",
-    "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다"
+    "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다",
+    "삼성전자, 내년 3월 HBM4E 세계 최초 양산"
   ],
   "recent_sent_articles": [
     {
@@ -1273,6 +1274,13 @@
       "title_ko": "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5",
       "ts": 1797240148
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "삼성전자, 내년 3월 HBM4E 세계 최초 양산",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEV2S0tiVllEUlZlbVNjX2V5VFIzVjZ2LXlKMkwxYVVod3VqUTBvdEg5bDBTc3RaQmhiYWw3cUF4NzlWZHpIdExoZ2c5a0MwcGfSAVNBVV95cUxPTTAxY1ZhNjhrbWk1c0QtbGVhcnVDc0gwOWxfM0EwTnJtMExDU1VjZnU2UjFrOFc2T3NvRkNvbzdqVnNZVk8wWVJwZEpmVTljaGtUQQ?oc=5",
+      "ts": 1797240752
     }
   ]
 }
