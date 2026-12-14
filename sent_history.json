@@ -194,10 +194,10 @@
     "https://www.chosun.com/economy/industry-company/2026/12/14/GFSGENBWGY2DOYJTGU3TMZJZGM/",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yUFZGMjZ1X1dhb2VESllEN3ctUHpyUS0xS1JIY19ETmZFU0dWWHhyUDQzV09fLXhaX1BGYlc3elR2WWJuUzhTZDR6b3VMOE5oWXh5Qm9GQi1iUWlybEl4TA?oc=5",
     "https://biz.chosun.com/moneymove/minvestment/2026/12/14/MGRN4PBYZFBTZNKT6BDYDMT7U4/",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mcWdfV0JyRjlvdGxZbDUyR3pTcGpFbFlmUkk0eTctNDVTSE9GWWMyTDdvdUFzdVgwcjloN2VmTnV6TlFmaklQb2RGZVNPcXBXQ3fSAVNBVV95cUxQU2JYUU5yNmJiTUZNRXRvMnhYeVhVNHRvcnF1SnA3T2VXVG5wVnpJYUpIWWJ5cHhxN215bTZlNkdGcGpaRjQ3LVozSDRYTGlQdG5ySQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mcWdfV0JyRjlvdGxZbDUyR3pTcGpFbFlmUkk0eTctNDVTSE9GWWMyTDdvdUFzdVgwcjloN2VmTnV6TlFmaklQb2RGZVNPcXBXQ3fSAVNBVV95cUxQU2JYUU5yNmJiTUZNRXRvMnhYeVhVNHRvcnF1SnA3T2VXVG5wVnpJYUpIWWJ5cHhxN215bTZlNkdGcGpaRjQ3LVozSDRYTGlQdG5ySQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5"
   ],
   "titles": [
-    "[MM] [단독] VL인베스트먼트, GS칼텍스 車·가전 소재 사업부 인수 추진",
     "금감원, 공개매수신고서 심사 강화한다…일반주주 보호 포석",
     "삼성전자, DS부문에 로보틱스팀 신설...반도체 수작업 '로봇'으로 대체",
     "가스터빈부터 변압기·케이블까지…美 전력 호황 올라탄 韓 기업",
@@ -346,7 +346,8 @@
     "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다",
     "국민연금·KIC 美 엣지 데이터센터 펀드에 1조 베팅",
     "[MM] [단독] 카카오, 가이드라인 건너뛰고 ‘카모 ADR’ 반대… 1.5조 국제중재 ‘변수’로",
-    "코인시장 방치에...업비트 글로벌 점유율 고작 ‘4%’"
+    "코인시장 방치에...업비트 글로벌 점유율 고작 ‘4%’",
+    "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다"
   ],
   "recent_sent_articles": [
     {
@@ -1265,6 +1266,13 @@
       "title_ko": "코인시장 방치에...업비트 글로벌 점유율 고작 ‘4%’",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mcWdfV0JyRjlvdGxZbDUyR3pTcGpFbFlmUkk0eTctNDVTSE9GWWMyTDdvdUFzdVgwcjloN2VmTnV6TlFmaklQb2RGZVNPcXBXQ3fSAVNBVV95cUxQU2JYUU5yNmJiTUZNRXRvMnhYeVhVNHRvcnF1SnA3T2VXVG5wVnpJYUpIWWJ5cHhxN215bTZlNkdGcGpaRjQ3LVozSDRYTGlQdG5ySQ?oc=5",
       "ts": 1797238986
+    },
+    {
+      "source": "[단독] 한겨레",
+      "title_en": "",
+      "title_ko": "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5",
+      "ts": 1797240148
     }
   ]
 }
