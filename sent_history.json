@@ -190,10 +190,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56VDNHWVh6QWpoLV9fZE5kQlR5bWdlWjN0Q0N0dmNsMkQxREU0Ty0zbVBKaXJvajA0X21BU21JUHBwWnZuTmhzZGU1b1g2RmhLdlHSAVNBVV95cUxONFNyT0N0NFl5VGthay1yWnlOZUFRUW5MNW16YTlHVXBGRUdneHBvUnMtSzFnVGtBNjVLQlZFMWVhc2Z5bW9UOUhUMDZ4TkY1ZE5pVQ?oc=5",
     "https://www.inews24.com/view/2036847",
     "https://www.bloter.net/news/articleView.html?idxno=681243",
-    "https://www.bloter.net/news/articleView.html?idxno=681246"
+    "https://www.bloter.net/news/articleView.html?idxno=681246",
+    "https://www.chosun.com/economy/industry-company/2026/12/14/GFSGENBWGY2DOYJTGU3TMZJZGM/"
   ],
   "titles": [
-    "가상자산 영토확장 노린다…금융사 절반 \"거래소 지분 인수할 것\"",
     "피해자도, 유출 기간도 늘어…빗썸 해킹 추가 피해 확인",
     "반도체 접고 골프기기로 재기…美 '홈골프' 노리는 보이스캐디 창업자",
     "쿠팡 로켓그로스, 내년부터 판매자·상품 골라받는다",
@@ -342,7 +342,8 @@
     "210억원 ‘군용 로봇개’ 구매 기종 내년 12월말 선정…현대로템 vs LIG D&A 2파전[이현호의 방산!톡]",
     "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
     "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
-    "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥"
+    "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥",
+    "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다"
   ],
   "recent_sent_articles": [
     {
@@ -1233,6 +1234,13 @@
       "title_ko": "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥",
       "url": "https://www.bloter.net/news/articleView.html?idxno=681246",
       "ts": 1797215423
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다",
+      "url": "https://www.chosun.com/economy/industry-company/2026/12/14/GFSGENBWGY2DOYJTGU3TMZJZGM/",
+      "ts": 1797223829
     }
   ]
 }
