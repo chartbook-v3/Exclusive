@@ -198,10 +198,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DSEdSM2drSzZoMVZ6Zk1UQ0hycVJQUGQ2MWxOcHZSbE1qSWpReUNVTmMxeHJFbko2aEpaekYyOXBhQ0JxLU95ekZFNURpSXJMUmxrdmJBN1FUTTBkeXNNVlhiRFFZdzg?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEV2S0tiVllEUlZlbVNjX2V5VFIzVjZ2LXlKMkwxYVVod3VqUTBvdEg5bDBTc3RaQmhiYWw3cUF4NzlWZHpIdExoZ2c5a0MwcGfSAVNBVV95cUxPTTAxY1ZhNjhrbWk1c0QtbGVhcnVDc0gwOWxfM0EwTnJtMExDU1VjZnU2UjFrOFc2T3NvRkNvbzdqVnNZVk8wWVJwZEpmVTljaGtUQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NldIeFBvanhxc0NZSndZbjZjMXRRSDZHTTJPT2FEQi1TejhRRW5TRXZrLXlEY3FkMl9pN2p1TVZwYVV2c1NpNVlvVEIzRnAza3dmYnBlR2czUkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
+    "https://www.inews24.com/view/2037137"
   ],
   "titles": [
-    "신세계, HLL중앙 인수전 발 뺐다…중앙일보 730억 투자에 무게",
     "\"반도체만 대박인 줄 알았는데\"…美 220조 '잭팟' 터지나",
     "‘마일드세븐’ 만든 일본담배, 320억 달러 英 담배회사 인수 검토｜Global Money Club",
     "카카오 인적분할 또 암초…이번엔 카카오엔터 ‘연예인 주주’ 반발",
@@ -350,7 +350,8 @@
     "80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다",
     "삼성전자, 내년 3월 HBM4E 세계 최초 양산",
     "데이터센터 건설비 최대 53조원…보험사, ‘대재해채권’ 발행 검토｜Global Money Club",
-    "오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club"
+    "오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
+    "현대차, 광주에 '로보택시' 거점…자체 AI '레벨4' 검증 시동"
   ],
   "recent_sent_articles": [
     {
@@ -1297,6 +1298,13 @@
       "title_ko": "오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
       "ts": 1797278353
+    },
+    {
+      "source": "[단독] 아이뉴스24",
+      "title_en": "",
+      "title_ko": "현대차, 광주에 '로보택시' 거점…자체 AI '레벨4' 검증 시동",
+      "url": "https://www.inews24.com/view/2037137",
+      "ts": 1797285755
     }
   ]
 }
