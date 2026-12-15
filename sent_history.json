@@ -208,10 +208,10 @@
     "https://www.hankyung.com/article/202612150914i",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBSNEY4NmIwdVo3UHNIbzY3d1J5NjRLcjBWOWI5bVROallpcmMtMUgxNHNUY1Y5Nk5rRVZ5al9PbGtMRlBMcUpsS2NSUVBRc0R3T2hVTHh6TmI2bFZwRHVEN0FBRnBycW5NWnNFTGlDTlRDdw?oc=5",
     "https://www.hankyung.com/article/202612150711i",
-    "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/"
+    "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
+    "https://www.hankyung.com/article/202612151390i"
   ],
   "titles": [
-    "삼성 휴머노이드, 내년 하반기부터 공장 투입…두뇌는 엔비디아 칩",
     "전기·스팀 독점 공급 '한주' 맞서 울산 석유화학업체 집단행동",
     "현대차, 'HDA 주역' 이찬규 상무 재영입…AVP본부 합류",
     "엔비디아 아성 넘보는 아마존…자체 AI 칩 외부 판매로 ‘1000억 달러’ 승부수｜Global Money Club",
@@ -360,7 +360,8 @@
     "현대차 노조, 사내 방송국 '타격' 투쟁…노사 갈등 격화",
     "중수청, 경찰 ‘내사 종결’ 코스닥 상장사 압수수색…조달청 상대 사기 혐의",
     "삼성바이오에피스 차세대 ADC, 엑사테칸·에리불린 유도체 함께 실었다",
-    "SK에코플랜트 용인 반도체 현장서 대규모 정전… “원인 파악 중”"
+    "SK에코플랜트 용인 반도체 현장서 대규모 정전… “원인 파악 중”",
+    "SK, 일본 정부에 'TSMC급 지원' 요청…미야기에 첫 반도체 공장"
   ],
   "recent_sent_articles": [
     {
@@ -1377,6 +1378,13 @@
       "title_ko": "SK에코플랜트 용인 반도체 현장서 대규모 정전… “원인 파악 중”",
       "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
       "ts": 1797314645
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "SK, 일본 정부에 'TSMC급 지원' 요청…미야기에 첫 반도체 공장",
+      "url": "https://www.hankyung.com/article/202612151390i",
+      "ts": 1797317365
     }
   ]
 }
