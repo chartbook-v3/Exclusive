@@ -201,10 +201,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeHZSbEZhUkg4NWg4cnkxS1duZk5jSkhUM3d1LUp6c09QblVEX1EzakM4RTUxS3pQbnl3V2NSQktJSW9fOTlxcnRERG96MHJBTnZsSFJlYTZXSmc?oc=5",
     "https://www.inews24.com/view/2037137",
     "https://www.etnews.com/20261215000081",
-    "https://biz.chosun.com/rm/rm_legal/2026/12/15/WWSRPBCJGRDOLBCENMOPS3TWJE/"
+    "https://biz.chosun.com/rm/rm_legal/2026/12/15/WWSRPBCJGRDOLBCENMOPS3TWJE/",
+    "https://www.mk.co.kr/news/society/12234457"
   ],
   "titles": [
-    "카카오 인적분할 또 암초…이번엔 카카오엔터 ‘연예인 주주’ 반발",
     "HLL중앙 인수전, 하이브·아이즈 2파전…美 허스트 동의 '변수'",
     "북경한미약품 ‘매출채권’ 특감결과 이르면 오늘 발표",
     "조주완 LG전자 전 사장, 부산대 초대 AX융합연구원장 선임",
@@ -353,7 +353,8 @@
     "오픈AI, 말로 컴퓨터 조작하는 챗GPT 기능 출시｜Global Money Club",
     "현대차, 광주에 '로보택시' 거점…자체 AI '레벨4' 검증 시동",
     "네이버, 내년 5월 'N배송 2.0' 출격…쿠팡 로켓배송에 맞불",
-    "[RM] [단독] ‘모나리자 화장지’ 모나리자에스엠, 법정관리 1년 5개월 만에 졸업"
+    "[RM] [단독] ‘모나리자 화장지’ 모나리자에스엠, 법정관리 1년 5개월 만에 졸업",
+    "회식서 3시간 부하 성추행… 현대차 임원 ‘정직 2개월’ 그쳐"
   ],
   "recent_sent_articles": [
     {
@@ -1321,6 +1322,13 @@
       "title_ko": "[RM] [단독] ‘모나리자 화장지’ 모나리자에스엠, 법정관리 1년 5개월 만에 졸업",
       "url": "https://biz.chosun.com/rm/rm_legal/2026/12/15/WWSRPBCJGRDOLBCENMOPS3TWJE/",
       "ts": 1797298784
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "회식서 3시간 부하 성추행… 현대차 임원 ‘정직 2개월’ 그쳐",
+      "url": "https://www.mk.co.kr/news/society/12234457",
+      "ts": 1797301139
     }
   ]
 }
