@@ -210,10 +210,10 @@
     "https://www.hankyung.com/article/202612150711i",
     "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
     "https://www.hankyung.com/article/202612151390i",
-    "https://www.mt.co.kr/industry/2026/12/15/2026121511090472644"
+    "https://www.mt.co.kr/industry/2026/12/15/2026121511090472644",
+    "https://www.etnews.com/20261215000399"
   ],
   "titles": [
-    "현대차, 'HDA 주역' 이찬규 상무 재영입…AVP본부 합류",
     "엔비디아 아성 넘보는 아마존…자체 AI 칩 외부 판매로 ‘1000억 달러’ 승부수｜Global Money Club",
     "한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준",
     "‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과조차 없어 충격”",
@@ -362,7 +362,8 @@
     "삼성바이오에피스 차세대 ADC, 엑사테칸·에리불린 유도체 함께 실었다",
     "SK에코플랜트 용인 반도체 현장서 대규모 정전… “원인 파악 중”",
     "SK, 일본 정부에 'TSMC급 지원' 요청…미야기에 첫 반도체 공장",
-    "돈 벌어주는 하이브리드차…정부 신규 R&D 지원 3년째 '0건'"
+    "돈 벌어주는 하이브리드차…정부 신규 R&D 지원 3년째 '0건'",
+    "카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동"
   ],
   "recent_sent_articles": [
     {
@@ -1393,6 +1394,13 @@
       "title_ko": "돈 벌어주는 하이브리드차…정부 신규 R&D 지원 3년째 '0건'",
       "url": "https://www.mt.co.kr/industry/2026/12/15/2026121511090472644",
       "ts": 1797319249
+    },
+    {
+      "source": "[단독] 전자신문",
+      "title_en": "",
+      "title_ko": "카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
+      "url": "https://www.etnews.com/20261215000399",
+      "ts": 1797321825
     }
   ]
 }
