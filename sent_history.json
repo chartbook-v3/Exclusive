@@ -214,10 +214,10 @@
     "https://www.etnews.com/20261215000399",
     "https://www.mk.co.kr/news/business/12234839",
     "https://www.mk.co.kr/news/business/12234935",
-    "https://www.hankyung.com/article/2026121519671"
+    "https://www.hankyung.com/article/2026121519671",
+    "https://www.bloter.net/news/articleView.html?idxno=681367"
   ],
   "titles": [
-    "코어위브, 메타에 공급한 AI 칩 담보로 43억 달러 조달 나선다｜Global Money Club",
     "스페이스X, 트럼프 ‘골든돔’ 우주 요격체 첫 평가서 탈락｜Global Money Club",
     "박현주 회장 장남 준범씨, 미래에셋증권 팀장 초고속 승진",
     "삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
@@ -366,7 +366,8 @@
     "카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
     "악수 2년만에 손놓는 현대차·GM…신차 공동개발 무산",
     "'돈줄' 하이브리드車 주도권 갈등… 현대차·GM 각자도생 선언",
-    "보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까"
+    "보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
+    "PEF 7개 중 1개 설립보고 기한 넘겼다…유암코는 273일"
   ],
   "recent_sent_articles": [
     {
@@ -1425,6 +1426,13 @@
       "title_ko": "보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
       "url": "https://www.hankyung.com/article/2026121519671",
       "ts": 1797324701
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "PEF 7개 중 1개 설립보고 기한 넘겼다…유암코는 273일",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681367",
+      "ts": 1797378296
     }
   ]
 }
