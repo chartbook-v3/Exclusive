@@ -209,10 +209,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBSNEY4NmIwdVo3UHNIbzY3d1J5NjRLcjBWOWI5bVROallpcmMtMUgxNHNUY1Y5Nk5rRVZ5al9PbGtMRlBMcUpsS2NSUVBRc0R3T2hVTHh6TmI2bFZwRHVEN0FBRnBycW5NWnNFTGlDTlRDdw?oc=5",
     "https://www.hankyung.com/article/202612150711i",
     "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/",
-    "https://www.hankyung.com/article/202612151390i"
+    "https://www.hankyung.com/article/202612151390i",
+    "https://www.mt.co.kr/industry/2026/12/15/2026121511090472644"
   ],
   "titles": [
-    "전기·스팀 독점 공급 '한주' 맞서 울산 석유화학업체 집단행동",
     "현대차, 'HDA 주역' 이찬규 상무 재영입…AVP본부 합류",
     "엔비디아 아성 넘보는 아마존…자체 AI 칩 외부 판매로 ‘1000억 달러’ 승부수｜Global Money Club",
     "한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준",
@@ -361,7 +361,8 @@
     "중수청, 경찰 ‘내사 종결’ 코스닥 상장사 압수수색…조달청 상대 사기 혐의",
     "삼성바이오에피스 차세대 ADC, 엑사테칸·에리불린 유도체 함께 실었다",
     "SK에코플랜트 용인 반도체 현장서 대규모 정전… “원인 파악 중”",
-    "SK, 일본 정부에 'TSMC급 지원' 요청…미야기에 첫 반도체 공장"
+    "SK, 일본 정부에 'TSMC급 지원' 요청…미야기에 첫 반도체 공장",
+    "돈 벌어주는 하이브리드차…정부 신규 R&D 지원 3년째 '0건'"
   ],
   "recent_sent_articles": [
     {
@@ -1385,6 +1386,13 @@
       "title_ko": "SK, 일본 정부에 'TSMC급 지원' 요청…미야기에 첫 반도체 공장",
       "url": "https://www.hankyung.com/article/202612151390i",
       "ts": 1797317365
+    },
+    {
+      "source": "[단독] 머니투데이",
+      "title_en": "",
+      "title_ko": "돈 벌어주는 하이브리드차…정부 신규 R&D 지원 3년째 '0건'",
+      "url": "https://www.mt.co.kr/industry/2026/12/15/2026121511090472644",
+      "ts": 1797319249
     }
   ]
 }
