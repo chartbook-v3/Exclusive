@@ -220,10 +220,10 @@
     "https://www.bloter.net/news/articleView.html?idxno=681415",
     "https://www.mk.co.kr/news/business/12235415",
     "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/",
-    "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/"
+    "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
+    "https://www.hankyung.com/article/2026121646421"
   ],
   "titles": [
-    "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
     "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
     "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
     "LG전자, 英 모시스 영상 제작 협력 사업 좌초… 투자 2년 만에 지분 가치 ‘0원’",
@@ -372,7 +372,8 @@
     "김정현 상무 5년 만에 퇴사…넷마블, 기술 리더십 재편한 까닭",
     "네이버 멤버십 ‘롯데마트 무료배송’ 1년 연장…쿠팡과 배송 경쟁 계속",
     "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고",
-    "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소"
+    "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소",
+    "'차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'"
   ],
   "recent_sent_articles": [
     {
@@ -1473,6 +1474,13 @@
       "title_ko": "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소",
       "url": "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
       "ts": 1797400093
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "'차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
+      "url": "https://www.hankyung.com/article/2026121646421",
+      "ts": 1797413644
     }
   ]
 }
