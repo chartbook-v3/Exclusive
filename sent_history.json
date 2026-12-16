@@ -218,10 +218,10 @@
     "https://www.bloter.net/news/articleView.html?idxno=681367",
     "https://www.mk.co.kr/news/economy/12235333",
     "https://www.bloter.net/news/articleView.html?idxno=681415",
-    "https://www.mk.co.kr/news/business/12235415"
+    "https://www.mk.co.kr/news/business/12235415",
+    "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/"
   ],
   "titles": [
-    "유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수",
     "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진",
     "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
     "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
@@ -370,7 +370,8 @@
     "PEF 7개 중 1개 설립보고 기한 넘겼다…유암코는 273일",
     "쿠팡카드 휴면율 6%인데 레고랜드는 87%…엇갈린 PLCC 성적표",
     "김정현 상무 5년 만에 퇴사…넷마블, 기술 리더십 재편한 까닭",
-    "네이버 멤버십 ‘롯데마트 무료배송’ 1년 연장…쿠팡과 배송 경쟁 계속"
+    "네이버 멤버십 ‘롯데마트 무료배송’ 1년 연장…쿠팡과 배송 경쟁 계속",
+    "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고"
   ],
   "recent_sent_articles": [
     {
@@ -1457,6 +1458,13 @@
       "title_ko": "네이버 멤버십 ‘롯데마트 무료배송’ 1년 연장…쿠팡과 배송 경쟁 계속",
       "url": "https://www.mk.co.kr/news/business/12235415",
       "ts": 1797386787
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고",
+      "url": "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/",
+      "ts": 1797388409
     }
   ]
 }
