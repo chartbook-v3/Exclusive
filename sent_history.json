@@ -221,10 +221,10 @@
     "https://www.mk.co.kr/news/business/12235415",
     "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/",
     "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
-    "https://www.hankyung.com/article/2026121646421"
+    "https://www.hankyung.com/article/2026121646421",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15MjFvakhQeW01TEw1S2wwQ2tacUh4T2Q4U0kzZGVYUFdqLUtFYjFROTA2RUNGYTctX1lXT2RlempEMnlBQ3FVdzlaVnJ5ZDQ1VXJFWktKdWVoS0k?oc=5"
   ],
   "titles": [
-    "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
     "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
     "LG전자, 英 모시스 영상 제작 협력 사업 좌초… 투자 2년 만에 지분 가치 ‘0원’",
     "美시마론 팔고 공장도 매물로… 한화솔루션, 수소탱크 사업 손뗀다",
@@ -373,7 +373,8 @@
     "네이버 멤버십 ‘롯데마트 무료배송’ 1년 연장…쿠팡과 배송 경쟁 계속",
     "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고",
     "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소",
-    "'차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'"
+    "'차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
+    "스페이스X 출신, 국방 자금 마다하고 화성 탐사 나선다｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -1481,6 +1482,13 @@
       "title_ko": "'차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
       "url": "https://www.hankyung.com/article/2026121646421",
       "ts": 1797413644
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "스페이스X 출신, 국방 자금 마다하고 화성 탐사 나선다｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15MjFvakhQeW01TEw1S2wwQ2tacUh4T2Q4U0kzZGVYUFdqLUtFYjFROTA2RUNGYTctX1lXT2RlempEMnlBQ3FVdzlaVnJ5ZDQ1VXJFWktKdWVoS0k?oc=5",
+      "ts": 1797428495
     }
   ]
 }
