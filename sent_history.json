@@ -219,10 +219,10 @@
     "https://www.mk.co.kr/news/economy/12235333",
     "https://www.bloter.net/news/articleView.html?idxno=681415",
     "https://www.mk.co.kr/news/business/12235415",
-    "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/"
+    "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/",
+    "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/"
   ],
   "titles": [
-    "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진",
     "롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
     "에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
     "삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
@@ -371,7 +371,8 @@
     "쿠팡카드 휴면율 6%인데 레고랜드는 87%…엇갈린 PLCC 성적표",
     "김정현 상무 5년 만에 퇴사…넷마블, 기술 리더십 재편한 까닭",
     "네이버 멤버십 ‘롯데마트 무료배송’ 1년 연장…쿠팡과 배송 경쟁 계속",
-    "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고"
+    "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고",
+    "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소"
   ],
   "recent_sent_articles": [
     {
@@ -1465,6 +1466,13 @@
       "title_ko": "코레일·현대로템 ‘935억 철도 담합 손배소’ 조정 결렬… 내달 1심 선고",
       "url": "https://biz.chosun.com/topics/law_firm/2026/12/16/KG5GWCGPL5ETFK6FQPCGZ7UFEI/",
       "ts": 1797388409
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소",
+      "url": "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
+      "ts": 1797400093
     }
   ]
 }
