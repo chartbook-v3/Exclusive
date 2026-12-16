@@ -223,10 +223,10 @@
     "https://biz.chosun.com/topics/law_firm/2026/12/16/ARE4GQPGZBCUTP7SRGYCH3VV44/",
     "https://www.hankyung.com/article/2026121646421",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15MjFvakhQeW01TEw1S2wwQ2tacUh4T2Q4U0kzZGVYUFdqLUtFYjFROTA2RUNGYTctX1lXT2RlempEMnlBQ3FVdzlaVnJ5ZDQ1VXJFWktKdWVoS0k?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcU9ZckMydk90RFptZHZQSmdHbTRCemhxUnN3TzVmaDZtbTJWdklKTXNJc0lQLWdENGxJWmEzSWlHMkpQS1FlNjFyMHJMQkMwMElWamttYndMMzA?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcU9ZckMydk90RFptZHZQSmdHbTRCemhxUnN3TzVmaDZtbTJWdklKTXNJc0lQLWdENGxJWmEzSWlHMkpQS1FlNjFyMHJMQkMwMElWamttYndMMzA?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zWGZvMzU1R0Y5ZHRPRk5mTFg1TDBHc0lTMHBzNHBvVXI3RnNLY0gtTzV0elQyR3RNbmtEZzlsZXpXSjBWQnNLV3pCamV6eWJJOUtrWHE0MTRwTnM?oc=5"
   ],
   "titles": [
-    "LG전자, 英 모시스 영상 제작 협력 사업 좌초… 투자 2년 만에 지분 가치 ‘0원’",
     "美시마론 팔고 공장도 매물로… 한화솔루션, 수소탱크 사업 손뗀다",
     "'순자산 시총 3배 380억' 케이지에이, M&A 시장 매물로 나왔다",
     "젠슨 황 돌아왔는데…‘불륜설’ 엔비디아 부사장은 휴직｜Global Money Club",
@@ -375,7 +375,8 @@
     "최태원 동거인 김희영 측, 부친의 SK하이닉스 中 중개 의혹 보도한 매체 대표 고소",
     "'차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
     "스페이스X 출신, 국방 자금 마다하고 화성 탐사 나선다｜Global Money Club",
-    "엔비디아, 젠슨 황 혼외 관계 파문 속 헬스케어 임원 승진｜Global Money Club"
+    "엔비디아, 젠슨 황 혼외 관계 파문 속 헬스케어 임원 승진｜Global Money Club",
+    "테슬라, 캘리포니아 무인주행 시험 허가 신청…로보택시 확장 가속｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -1497,6 +1498,13 @@
       "title_ko": "엔비디아, 젠슨 황 혼외 관계 파문 속 헬스케어 임원 승진｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcU9ZckMydk90RFptZHZQSmdHbTRCemhxUnN3TzVmaDZtbTJWdklKTXNJc0lQLWdENGxJWmEzSWlHMkpQS1FlNjFyMHJMQkMwMElWamttYndMMzA?oc=5",
       "ts": 1797434953
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "테슬라, 캘리포니아 무인주행 시험 허가 신청…로보택시 확장 가속｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zWGZvMzU1R0Y5ZHRPRk5mTFg1TDBHc0lTMHBzNHBvVXI3RnNLY0gtTzV0elQyR3RNbmtEZzlsZXpXSjBWQnNLV3pCamV6eWJJOUtrWHE0MTRwTnM?oc=5",
+      "ts": 1797436795
     }
   ]
 }
