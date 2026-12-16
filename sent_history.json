@@ -216,10 +216,10 @@
     "https://www.mk.co.kr/news/business/12234935",
     "https://www.hankyung.com/article/2026121519671",
     "https://www.bloter.net/news/articleView.html?idxno=681367",
-    "https://www.mk.co.kr/news/economy/12235333"
+    "https://www.mk.co.kr/news/economy/12235333",
+    "https://www.bloter.net/news/articleView.html?idxno=681415"
   ],
   "titles": [
-    "박현주 회장 장남 준범씨, 미래에셋증권 팀장 초고속 승진",
     "삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
     "유진그룹, 다올투자증권 최대주주로…이병철 회장 지분 인수",
     "거래소, 저PBR 코스닥기업 '부실기업' 포함 추진",
@@ -368,7 +368,8 @@
     "'돈줄' 하이브리드車 주도권 갈등… 현대차·GM 각자도생 선언",
     "보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
     "PEF 7개 중 1개 설립보고 기한 넘겼다…유암코는 273일",
-    "쿠팡카드 휴면율 6%인데 레고랜드는 87%…엇갈린 PLCC 성적표"
+    "쿠팡카드 휴면율 6%인데 레고랜드는 87%…엇갈린 PLCC 성적표",
+    "김정현 상무 5년 만에 퇴사…넷마블, 기술 리더십 재편한 까닭"
   ],
   "recent_sent_articles": [
     {
@@ -1441,6 +1442,13 @@
       "title_ko": "쿠팡카드 휴면율 6%인데 레고랜드는 87%…엇갈린 PLCC 성적표",
       "url": "https://www.mk.co.kr/news/economy/12235333",
       "ts": 1797382303
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "김정현 상무 5년 만에 퇴사…넷마블, 기술 리더십 재편한 까닭",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681415",
+      "ts": 1797385576
     }
   ]
 }
