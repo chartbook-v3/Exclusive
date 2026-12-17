@@ -237,10 +237,10 @@
     "https://www.mt.co.kr/industry/2026/12/17/2026121715024586504",
     "https://www.hankyung.com/article/202612176870i",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZmRRRVEyeDBLcUxJeHR1Y2R3TENmcm0wY05YT3IzNEh2eG8xamtqb3VObW5nWUdpRDJrQVpIVmVJWGVlTk15LVBGODhLMG1nek9fY0JfRi1VeXgyWC1TYmM5Z2lvQmYwTEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbTIzOC1NdURkVW9JeGZJa3pRUUh1Q2JYSWJ6Y3JUd2xiajl6WnlqRFBNUTIwV2RlRm9NSTBZb0s2UFkwQmsycjlRUERiaXpqR185QUlmVzl2MGs?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbTIzOC1NdURkVW9JeGZJa3pRUUh1Q2JYSWJ6Y3JUd2xiajl6WnlqRFBNUTIwV2RlRm9NSTBZb0s2UFkwQmsycjlRUERiaXpqR185QUlmVzl2MGs?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMQUM0MHpWS1FYOG9kd2E1Rk9ZUmlHeG50TWk4bnRQa2txc1FQNnlzUTByaDlTOGlEMk5odi11YzA0YzY1S3RlRnp1UDIwNVNsN21ZVjA0RTItQUk?oc=5"
   ],
   "titles": [
-    "토스뱅크, 애플페이 오늘 시작",
     "재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다",
     "中 로봇 수출통제에 정부 긴급회의…반도체 이어 로봇 공급망도 흔든다[Why&Next]",
     "오석송 메타바이오메드 대표 “적대적 M&A 공시보고 알아…대응책 마련할 것” [시그널]",
@@ -389,7 +389,8 @@
     "현대차그룹, 로봇손 연구랩 출범…수소 사업 조직도 재편",
     "곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
     "대한항공-아시아나 마일리지 통합 지연…“3주간 전환? 올해말 소멸 어쩌라고?”",
-    "전투기에도 보안 반도체…英 방산업체, ASML 협력 스타트업에 투자｜Global Money Club"
+    "전투기에도 보안 반도체…英 방산업체, ASML 협력 스타트업에 투자｜Global Money Club",
+    "엔비디아, 칩 판매 넘어 서버 직접 소유…클라우드 매출도 나눈다｜Global Money Club"
   ],
   "recent_sent_articles": [
     {
@@ -1609,6 +1610,13 @@
       "title_ko": "전투기에도 보안 반도체…英 방산업체, ASML 협력 스타트업에 투자｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbTIzOC1NdURkVW9JeGZJa3pRUUh1Q2JYSWJ6Y3JUd2xiajl6WnlqRFBNUTIwV2RlRm9NSTBZb0s2UFkwQmsycjlRUERiaXpqR185QUlmVzl2MGs?oc=5",
       "ts": 1797501992
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "엔비디아, 칩 판매 넘어 서버 직접 소유…클라우드 매출도 나눈다｜Global Money Club",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMQUM0MHpWS1FYOG9kd2E1Rk9ZUmlHeG50TWk4bnRQa2txc1FQNnlzUTByaDlTOGlEMk5odi11YzA0YzY1S3RlRnp1UDIwNVNsN21ZVjA0RTItQUk?oc=5",
+      "ts": 1797534741
     }
   ]
 }
