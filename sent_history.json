@@ -226,10 +226,10 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IcU9ZckMydk90RFptZHZQSmdHbTRCemhxUnN3TzVmaDZtbTJWdklKTXNJc0lQLWdENGxJWmEzSWlHMkpQS1FlNjFyMHJMQkMwMElWamttYndMMzA?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zWGZvMzU1R0Y5ZHRPRk5mTFg1TDBHc0lTMHBzNHBvVXI3RnNLY0gtTzV0elQyR3RNbmtEZzlsZXpXSjBWQnNLV3pCamV6eWJJOUtrWHE0MTRwTnM?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SZ29obmFmY203eXhKR3lINUZ6UThpQmpONEJUZDQwMi1rWEV6cGRtb0c1OV9CYjExVXJlU3pnWU1maUh2d0NQRlVwYWVHcElOSVFKU29Nby1KREU?oc=5",
-    "https://www.etnews.com/20261217000160"
+    "https://www.etnews.com/20261217000160",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43MEhDOXljVTdTTTNOU3R5NEpobWFQcW14bklrS1pFRERPVk1WM3VhTjhrc0stdmM4b0tZTmtnTE1LdnlKeU5UZVYwdERocmFEVlhhX2lmbUFHYzJwOW5ycGRZVDRHZk5v?oc=5"
   ],
   "titles": [
-    "젠슨 황 돌아왔는데…‘불륜설’ 엔비디아 부사장은 휴직｜Global Money Club",
     "몸값 3000억이 30억으로…고려아연, 타이드스퀘어 투자 '참패'",
     "골드만 “스페이스X 칩 채권 사고 데이터센터 팔아라”｜Global Money Club",
     "미 법무부, 엔비디아에 소환장 발부…수사 협조 요청｜Global Money Club",
@@ -378,7 +378,8 @@
     "엔비디아, 젠슨 황 혼외 관계 파문 속 헬스케어 임원 승진｜Global Money Club",
     "테슬라, 캘리포니아 무인주행 시험 허가 신청…로보택시 확장 가속｜Global Money Club",
     "“앤트로픽, 엔비디아 칩 구매 위해 170억 달러 차입 협상”｜Global Money Club",
-    "카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장"
+    "카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
+    "메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다"
   ],
   "recent_sent_articles": [
     {
@@ -1521,6 +1522,13 @@
       "title_ko": "카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
       "url": "https://www.etnews.com/20261217000160",
       "ts": 1797471199
+    },
+    {
+      "source": "[단독] 뉴스1",
+      "title_en": "",
+      "title_ko": "메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43MEhDOXljVTdTTTNOU3R5NEpobWFQcW14bklrS1pFRERPVk1WM3VhTjhrc0stdmM4b0tZTmtnTE1LdnlKeU5UZVYwdERocmFEVlhhX2lmbUFHYzJwOW5ycGRZVDRHZk5v?oc=5",
+      "ts": 1797472704
     }
   ]
 }
