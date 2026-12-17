@@ -231,10 +231,10 @@
     "https://biz.chosun.com/moneymove/mmna/2026/12/17/JF6ZCQHKRBCIJJ5VE3PVB6X2KQ/",
     "https://www.bloter.net/news/articleView.html?idxno=681592",
     "https://biz.chosun.com/science-chosun/bio/2026/12/17/JRRVFITE2BHAHE4QU24YSXZ6MI/",
-    "https://www.bloter.net/news/articleView.html?idxno=681632"
+    "https://www.bloter.net/news/articleView.html?idxno=681632",
+    "https://www.mt.co.kr/tech/2026/12/17/2026121712562322556"
   ],
   "titles": [
-    "초유의 제재 나오나⋯쿠팡 ISMS-P 인증취소 절차 돌입",
     "미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속",
     "'AI 고객'에게 車파는 법은?…현대차그룹 싱크탱크 대응 주문",
     "논란의 고려아연 투자 엔터사, 현직 증선위원도 초기 주주였다",
@@ -383,7 +383,8 @@
     "[MM] [단독] 현대중공업파워시스템, 상장 모회사 미코 흡수합병 추진... 중복상장 포기",
     "한미약품 신임 대표에 최인영 부사장…신약 명가 이끈다",
     "말 바꾼 한미약품 황상연…자진 사임 대신 ‘셀프 해임’ 요청",
-    "美 NMSI, 버킷스튜디오 유상증자 추진…거래재개 힘 보탠다"
+    "美 NMSI, 버킷스튜디오 유상증자 추진…거래재개 힘 보탠다",
+    "네이버 '버드'에 그림 부탁하면…자체 모델 대신 오픈AI가 그린다"
   ],
   "recent_sent_articles": [
     {
@@ -1561,6 +1562,13 @@
       "title_ko": "美 NMSI, 버킷스튜디오 유상증자 추진…거래재개 힘 보탠다",
       "url": "https://www.bloter.net/news/articleView.html?idxno=681632",
       "ts": 1797485449
+    },
+    {
+      "source": "[단독] 머니투데이",
+      "title_en": "",
+      "title_ko": "네이버 '버드'에 그림 부탁하면…자체 모델 대신 오픈AI가 그린다",
+      "url": "https://www.mt.co.kr/tech/2026/12/17/2026121712562322556",
+      "ts": 1797486042
     }
   ]
 }
