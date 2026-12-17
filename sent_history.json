@@ -235,10 +235,10 @@
     "https://www.mt.co.kr/tech/2026/12/17/2026121712562322556",
     "https://www.mt.co.kr/industry/2026/12/17/2026121715581648727",
     "https://www.mt.co.kr/industry/2026/12/17/2026121715024586504",
-    "https://www.hankyung.com/article/202612176870i"
+    "https://www.hankyung.com/article/202612176870i",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZmRRRVEyeDBLcUxJeHR1Y2R3TENmcm0wY05YT3IzNEh2eG8xamtqb3VObW5nWUdpRDJrQVpIVmVJWGVlTk15LVBGODhLMG1nek9fY0JfRi1VeXgyWC1TYmM5Z2lvQmYwTEE?oc=5"
   ],
   "titles": [
-    "애플 ‘아이폰 듀오’, 화면 균열 여전한데…“수리 부품도 부족”｜Global Money Club",
     "디지털자산업 윤곽 드러내는 키움증권…코인송금·STO 동시 추진",
     "토스뱅크, 애플페이 오늘 시작",
     "재신임 송호성 “5년간 기아 대변혁, 전 임직원 덕분” ... 17종 선물 쐈다",
@@ -387,7 +387,8 @@
     "네이버 '버드'에 그림 부탁하면…자체 모델 대신 오픈AI가 그린다",
     "현대차 중국 사업, 장재훈 부회장이 직접 이끈다",
     "현대차그룹, 로봇손 연구랩 출범…수소 사업 조직도 재편",
-    "곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\""
+    "곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
+    "대한항공-아시아나 마일리지 통합 지연…“3주간 전환? 올해말 소멸 어쩌라고?”"
   ],
   "recent_sent_articles": [
     {
@@ -1593,6 +1594,13 @@
       "title_ko": "곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
       "url": "https://www.hankyung.com/article/202612176870i",
       "ts": 1797493320
+    },
+    {
+      "source": "[단독] 한겨레",
+      "title_en": "",
+      "title_ko": "대한항공-아시아나 마일리지 통합 지연…“3주간 전환? 올해말 소멸 어쩌라고?”",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZmRRRVEyeDBLcUxJeHR1Y2R3TENmcm0wY05YT3IzNEh2eG8xamtqb3VObW5nWUdpRDJrQVpIVmVJWGVlTk15LVBGODhLMG1nek9fY0JfRi1VeXgyWC1TYmM5Z2lvQmYwTEE?oc=5",
+      "ts": 1797500333
     }
   ]
 }
