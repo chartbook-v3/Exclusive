@@ -229,10 +229,10 @@
     "https://www.etnews.com/20261217000160",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43MEhDOXljVTdTTTNOU3R5NEpobWFQcW14bklrS1pFRERPVk1WM3VhTjhrc0stdmM4b0tZTmtnTE1LdnlKeU5UZVYwdERocmFEVlhhX2lmbUFHYzJwOW5ycGRZVDRHZk5v?oc=5",
     "https://biz.chosun.com/moneymove/mmna/2026/12/17/JF6ZCQHKRBCIJJ5VE3PVB6X2KQ/",
-    "https://www.bloter.net/news/articleView.html?idxno=681592"
+    "https://www.bloter.net/news/articleView.html?idxno=681592",
+    "https://biz.chosun.com/science-chosun/bio/2026/12/17/JRRVFITE2BHAHE4QU24YSXZ6MI/"
   ],
   "titles": [
-    "미 법무부, 엔비디아에 소환장 발부…수사 협조 요청｜Global Money Club",
     "이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다",
     "초유의 제재 나오나⋯쿠팡 ISMS-P 인증취소 절차 돌입",
     "미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속",
@@ -381,7 +381,8 @@
     "카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
     "메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다",
     "[MM] [단독] 현대중공업파워시스템, 상장 모회사 미코 흡수합병 추진... 중복상장 포기",
-    "한미약품 신임 대표에 최인영 부사장…신약 명가 이끈다"
+    "한미약품 신임 대표에 최인영 부사장…신약 명가 이끈다",
+    "말 바꾼 한미약품 황상연…자진 사임 대신 ‘셀프 해임’ 요청"
   ],
   "recent_sent_articles": [
     {
@@ -1545,6 +1546,13 @@
       "title_ko": "한미약품 신임 대표에 최인영 부사장…신약 명가 이끈다",
       "url": "https://www.bloter.net/news/articleView.html?idxno=681592",
       "ts": 1797481894
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "말 바꾼 한미약품 황상연…자진 사임 대신 ‘셀프 해임’ 요청",
+      "url": "https://biz.chosun.com/science-chosun/bio/2026/12/17/JRRVFITE2BHAHE4QU24YSXZ6MI/",
+      "ts": 1797485236
     }
   ]
 }
