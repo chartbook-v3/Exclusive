@@ -240,11 +240,11 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sbTIzOC1NdURkVW9JeGZJa3pRUUh1Q2JYSWJ6Y3JUd2xiajl6WnlqRFBNUTIwV2RlRm9NSTBZb0s2UFkwQmsycjlRUERiaXpqR185QUlmVzl2MGs?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMQUM0MHpWS1FYOG9kd2E1Rk9ZUmlHeG50TWk4bnRQa2txc1FQNnlzUTByaDlTOGlEMk5odi11YzA0YzY1S3RlRnp1UDIwNVNsN21ZVjA0RTItQUk?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xbzV0UjJOMlFUTmdad2k5MlpUdHduVllyUGstNVRlNnpacVhRRFNQTEdFYTdvcUtBYUJhdFJ1U3VubDMtZXdxR0xXOGxsMGdRemphblFlYWxEM1k?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbVd0S0dNWEU5SDBzTTRwemg2cWNtSUx0bDZubndTa2lPdWt4emdHc2ZuampEeXliYXVUZU1tejdITFViWE5EUDZ6UFAxX3NWSk9kWWZHQjZvTkE?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbVd0S0dNWEU5SDBzTTRwemg2cWNtSUx0bDZubndTa2lPdWt4emdHc2ZuampEeXliYXVUZU1tejdITFViWE5EUDZ6UFAxX3NWSk9kWWZHQjZvTkE?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wS2xYUWNTOGlDNjVlRnRqYWgwRTZveU1aS2JVcWU2YWlSb2trdlBLVEo5UG4td0NFTHdMVGx4SVduWmlqdXg5YUtROGxrZktJQU5PLUxtbExQaGppZHoxYUIzZ21nZGR0enlUZFBaVjjSAXRBVV95cUxQTkRSOGFzQ1MyQTAybDd3QXo2T0F6U29aRUM2Zzl3WVpoVnM5cWtPOTJKcWlNUDc5cUEwRjMxaWhZN1dDRUNVM1BKRmlMSUh1YV9hRGduTWpEaERnZG15VkFTZlc4OXozUkhQRlhJdEE4dnZ6RQ?oc=5",
+    "https://www.mk.co.kr/news/business/12237651"
   ],
   "titles": [
-    "오석송 메타바이오메드 대표 “적대적 M&A 공시보고 알아…대응책 마련할 것” [시그널]",
-    "네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
     "엔비디아의 지원에도 31억 달러 AI 칩 대출 난관｜Global Money Club",
     "LG전자 中에 TV사업 매각…'60년 대한민국 TV' 역사속으로",
     "[MM] [단독] 다우키움·CJ, 중앙일보 이사회 구성 합의... 신세계 추천 사외이사 1인만 미정",
@@ -392,7 +392,9 @@
     "전투기에도 보안 반도체…英 방산업체, ASML 협력 스타트업에 투자｜Global Money Club",
     "엔비디아, 칩 판매 넘어 서버 직접 소유…클라우드 매출도 나눈다｜Global Money Club",
     "엔비디아, 17조원대 허깅페이스 인수 설득…독점 우려에 “완전 개방” 약속｜Global Money Club",
-    "“삼성전자, 멕시코 오븐 생산 중단…신규 투자도 전면 재검토”｜Global Money Club"
+    "“삼성전자, 멕시코 오븐 생산 중단…신규 투자도 전면 재검토”｜Global Money Club",
+    "KT클라우드 내부 시스템 뚫렸다",
+    "쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다"
   ],
   "recent_sent_articles": [
     {
@@ -1633,6 +1635,20 @@
       "title_ko": "“삼성전자, 멕시코 오븐 생산 중단…신규 투자도 전면 재검토”｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YbVd0S0dNWEU5SDBzTTRwemg2cWNtSUx0bDZubndTa2lPdWt4emdHc2ZuampEeXliYXVUZU1tejdITFViWE5EUDZ6UFAxX3NWSk9kWWZHQjZvTkE?oc=5",
       "ts": 1797540832
+    },
+    {
+      "source": "[단독] IT조선",
+      "title_en": "",
+      "title_ko": "KT클라우드 내부 시스템 뚫렸다",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wS2xYUWNTOGlDNjVlRnRqYWgwRTZveU1aS2JVcWU2YWlSb2trdlBLVEo5UG4td0NFTHdMVGx4SVduWmlqdXg5YUtROGxrZktJQU5PLUxtbExQaGppZHoxYUIzZ21nZGR0enlUZFBaVjjSAXRBVV95cUxQTkRSOGFzQ1MyQTAybDd3QXo2T0F6U29aRUM2Zzl3WVpoVnM5cWtPOTJKcWlNUDc5cUEwRjMxaWhZN1dDRUNVM1BKRmlMSUh1YV9hRGduTWpEaERnZG15VkFTZlc4OXozUkhQRlhJdEE4dnZ6RQ?oc=5",
+      "ts": 1797560526
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다",
+      "url": "https://www.mk.co.kr/news/business/12237651",
+      "ts": 1797560527
     }
   ]
 }
