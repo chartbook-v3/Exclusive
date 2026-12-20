@@ -244,10 +244,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wS2xYUWNTOGlDNjVlRnRqYWgwRTZveU1aS2JVcWU2YWlSb2trdlBLVEo5UG4td0NFTHdMVGx4SVduWmlqdXg5YUtROGxrZktJQU5PLUxtbExQaGppZHoxYUIzZ21nZGR0enlUZFBaVjjSAXRBVV95cUxQTkRSOGFzQ1MyQTAybDd3QXo2T0F6U29aRUM2Zzl3WVpoVnM5cWtPOTJKcWlNUDc5cUEwRjMxaWhZN1dDRUNVM1BKRmlMSUh1YV9hRGduTWpEaERnZG15VkFTZlc4OXozUkhQRlhJdEE4dnZ6RQ?oc=5",
     "https://www.mk.co.kr/news/business/12237651",
     "https://www.hankyung.com/article/202612188904i",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNEo3X09JcWc1VkZJcUg0MGZkR0J3dFpWdWFiLVFUQ0lpajdjWlJxQU43dWVsbWFLM2Z5MVFVejZjSmZTdGlSclFSUllDY1hwZ0pxVTlIYlF5XzA?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNEo3X09JcWc1VkZJcUg0MGZkR0J3dFpWdWFiLVFUQ0lpajdjWlJxQU43dWVsbWFLM2Z5MVFVejZjSmZTdGlSclFSUllDY1hwZ0pxVTlIYlF5XzA?oc=5",
+    "https://www.hankyung.com/article/202612201143i"
   ],
   "titles": [
-    "[MM] [단독] 다우키움·CJ, 중앙일보 이사회 구성 합의... 신세계 추천 사외이사 1인만 미정",
     "클릭 한 번에 '성범죄자' 누명·영구정지…카카오톡 보안 취약점 또 노출",
     "라닉스, 경영권 매각 추진… ‘장부가 350억’ 논현동 사옥도 판다",
     "'삼성 D램 기술 中 유출' 공소청, 이씨 징역 10년·강씨 7년 구형",
@@ -396,7 +396,8 @@
     "KT클라우드 내부 시스템 뚫렸다",
     "쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다",
     "네이버 버드, 'AI 진짜 리뷰' 도입한다…피클과 차별화 [정지은의 테크킥]",
-    "아버지는 흔들렸지만 딸은 건재했다…엔비디아 실세 매디슨 황｜Global Money Club"
+    "아버지는 흔들렸지만 딸은 건재했다…엔비디아 실세 매디슨 황｜Global Money Club",
+    "가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다"
   ],
   "recent_sent_articles": [
     {
@@ -1665,6 +1666,13 @@
       "title_ko": "아버지는 흔들렸지만 딸은 건재했다…엔비디아 실세 매디슨 황｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNEo3X09JcWc1VkZJcUg0MGZkR0J3dFpWdWFiLVFUQ0lpajdjWlJxQU43dWVsbWFLM2Z5MVFVejZjSmZTdGlSclFSUllDY1hwZ0pxVTlIYlF5XzA?oc=5",
       "ts": 1797643627
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
+      "url": "https://www.hankyung.com/article/202612201143i",
+      "ts": 1797754255
     }
   ]
 }
