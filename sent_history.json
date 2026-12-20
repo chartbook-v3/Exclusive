@@ -245,10 +245,10 @@
     "https://www.mk.co.kr/news/business/12237651",
     "https://www.hankyung.com/article/202612188904i",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNEo3X09JcWc1VkZJcUg0MGZkR0J3dFpWdWFiLVFUQ0lpajdjWlJxQU43dWVsbWFLM2Z5MVFVejZjSmZTdGlSclFSUllDY1hwZ0pxVTlIYlF5XzA?oc=5",
-    "https://www.hankyung.com/article/202612201143i"
+    "https://www.hankyung.com/article/202612201143i",
+    "https://www.mk.co.kr/news/business/12238779"
   ],
   "titles": [
-    "클릭 한 번에 '성범죄자' 누명·영구정지…카카오톡 보안 취약점 또 노출",
     "라닉스, 경영권 매각 추진… ‘장부가 350억’ 논현동 사옥도 판다",
     "'삼성 D램 기술 中 유출' 공소청, 이씨 징역 10년·강씨 7년 구형",
     "신세계그룹, AI에 베팅...제프 베이조스 스타트업에 투자",
@@ -397,7 +397,8 @@
     "쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다",
     "네이버 버드, 'AI 진짜 리뷰' 도입한다…피클과 차별화 [정지은의 테크킥]",
     "아버지는 흔들렸지만 딸은 건재했다…엔비디아 실세 매디슨 황｜Global Money Club",
-    "가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다"
+    "가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
+    "K방산 외면했던 캐나다 …'75조 구축함사업' HD현대에 SOS"
   ],
   "recent_sent_articles": [
     {
@@ -1673,6 +1674,13 @@
       "title_ko": "가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
       "url": "https://www.hankyung.com/article/202612201143i",
       "ts": 1797754255
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "K방산 외면했던 캐나다 …'75조 구축함사업' HD현대에 SOS",
+      "url": "https://www.mk.co.kr/news/business/12238779",
+      "ts": 1797756264
     }
   ]
 }
