@@ -248,10 +248,10 @@
     "https://www.hankyung.com/article/202612201143i",
     "https://www.mk.co.kr/news/business/12238779",
     "https://www.hankyung.com/article/2026122012861",
-    "https://www.hankyung.com/article/2026122013211"
+    "https://www.hankyung.com/article/2026122013211",
+    "https://www.hankyung.com/article/2026122012491"
   ],
   "titles": [
-    "신세계그룹, AI에 베팅...제프 베이조스 스타트업에 투자",
     "메타, 스마트폰 닮은 기기 검토…AI ‘뮤즈’ 중심 하드웨어 재편｜Global Money Club",
     "AI 고전하는 애플에 손 내민 메타…“협력하면서 경쟁할 것”｜Global Money Club",
     "고속도로 운행 중단한 웨이모…“몸값 약 185조원에 직원 지분 매각 논의”｜Global Money Club",
@@ -400,7 +400,8 @@
     "가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
     "K방산 외면했던 캐나다 …'75조 구축함사업' HD현대에 SOS",
     "LG전자, 메타 인스타그램 전용칩 개발",
-    "메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로"
+    "메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
+    "\"3대 리스크 넘자\"…현대차그룹 조직 개편"
   ],
   "recent_sent_articles": [
     {
@@ -1697,6 +1698,13 @@
       "title_ko": "메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
       "url": "https://www.hankyung.com/article/2026122013211",
       "ts": 1797757992
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "\"3대 리스크 넘자\"…현대차그룹 조직 개편",
+      "url": "https://www.hankyung.com/article/2026122012491",
+      "ts": 1797761598
     }
   ]
 }
