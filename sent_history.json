@@ -253,11 +253,11 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hOWh6Yk9uRENXZ25xSHdOQXh2VzktaElTN0h6bnkxS1ZkTGRYQ0pBbHlkRTJTVUloajRxY3RGZGxQQzVqY19IY2IxM1ZQbXB2M3c?oc=5",
     "https://www.hankyung.com/article/202612212703i",
     "https://www.inews24.com/view/9990403",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dTBtUHcwRkxqZDNUSzUwQmppZlNoWEk5NjYxajJEQW56bU9OUmJOVlNUWVhRbzhQeVRUYVFwVktIOEZITjBDakZpLUxKdThLbmfSAVNBVV95cUxPNXAzMzZydk5ZeXBzMXZ2ME1xUHdrT0RZSGNjT3lEdjBSVDFMV2YyQWhhU3VnYkVpcEtxaXM1Ykw1Q1l4VmpHZEwyWWRQRURXdW1ZQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dTBtUHcwRkxqZDNUSzUwQmppZlNoWEk5NjYxajJEQW56bU9OUmJOVlNUWVhRbzhQeVRUYVFwVktIOEZITjBDakZpLUxKdThLbmfSAVNBVV95cUxPNXAzMzZydk5ZeXBzMXZ2ME1xUHdrT0RZSGNjT3lEdjBSVDFMV2YyQWhhU3VnYkVpcEtxaXM1Ykw1Q1l4VmpHZEwyWWRQRURXdW1ZQQ?oc=5",
+    "https://www.hankyung.com/article/2026122136981",
+    "https://www.hankyung.com/article/2026122136691"
   ],
   "titles": [
-    "인력 이탈 막는다…엔비디아, 직원들에 특별 주식 보상｜Global Money Club",
-    "SK온, 中 베이징차와 13년 합작 청산…지분 전량 매각",
     "현대모비스, 6년 베팅한 英 '엔비직스' 법정관리…'장부가 969억→0원 위기'",
     "쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나",
     "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
@@ -405,7 +405,9 @@
     "해외 비만약 반입 허용하자…온라인 불법판매·광고 적발 3배로",
     "삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
     "'지뢰밭' 된 공모주⋯10곳 중 8곳 '마이너스' [2026 IPO 성적표①]",
-    "반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”"
+    "반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
+    "HBM에 20조+α…삼성, 물량 총공세",
+    "메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산"
   ],
   "recent_sent_articles": [
     {
@@ -1737,6 +1739,20 @@
       "title_ko": "반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dTBtUHcwRkxqZDNUSzUwQmppZlNoWEk5NjYxajJEQW56bU9OUmJOVlNUWVhRbzhQeVRUYVFwVktIOEZITjBDakZpLUxKdThLbmfSAVNBVV95cUxPNXAzMzZydk5ZeXBzMXZ2ME1xUHdrT0RZSGNjT3lEdjBSVDFMV2YyQWhhU3VnYkVpcEtxaXM1Ykw1Q1l4VmpHZEwyWWRQRURXdW1ZQQ?oc=5",
       "ts": 1797844100
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "HBM에 20조+α…삼성, 물량 총공세",
+      "url": "https://www.hankyung.com/article/2026122136981",
+      "ts": 1797844251
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산",
+      "url": "https://www.hankyung.com/article/2026122136691",
+      "ts": 1797844252
     }
   ]
 }
