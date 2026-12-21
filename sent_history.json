@@ -258,10 +258,10 @@
     "https://www.hankyung.com/article/2026122136691",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tb0hsa0VmSDZyVWp3Sl9lTjliV3UxM21IM0p6dTlXVW9faWJxN0xNcWJ5RXphcVVKb2RqQjFqNDZKSDBWZU9aWmhYNTBMTUJrQWVlMmNib3BRTU0?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261222/135243098/2",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PbG1sV3ViYVdVY00xSDBDRC1pd0ZmRWJlNlJMWmtOX29jWDVLSWNjZEtLbG8wc08yMERzaDZyS0RVYk5EUVJYV2swdjVUNE1JSk1XQzNkWWxVTU9CTU93?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PbG1sV3ViYVdVY00xSDBDRC1pd0ZmRWJlNlJMWmtOX29jWDVLSWNjZEtLbG8wc08yMERzaDZyS0RVYk5EUVJYV2swdjVUNE1JSk1XQzNkWWxVTU9CTU93?oc=5",
+    "https://biz.chosun.com/distribution/food/2026/12/22/FBEYX4IRN5E3TOZ6M22YQUSQXU/"
   ],
   "titles": [
-    "시험 환경 벗어나 해킹한 AI…“EU, 앤트로픽·오픈AI 조사 추진”｜Global Money Club",
     "오픈AI, 내년 상장 앞두고 전략 선회…“이용자보다 매출”｜Global Money Club",
     "삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
     "센트로이드PE, 잭니클라우스GC 인수 추진",
@@ -410,7 +410,8 @@
     "메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산",
     "엔비디아 복귀한 젠슨 황, 직원들에 사과…“신뢰 되찾겠다”｜Global Money Club",
     "전력난-주민 반대에, 데이터센터 철회 작년의 2배",
-    "삼양식품 '페포' 美 상표 등록 허용…라면·소스는 제외"
+    "삼양식품 '페포' 美 상표 등록 허용…라면·소스는 제외",
+    "투썸플레이스 694억 유상감자에 가맹점주 반발… 칼라일 투자금 회수 해 넘긴다"
   ],
   "recent_sent_articles": [
     {
@@ -1777,6 +1778,13 @@
       "title_ko": "삼양식품 '페포' 美 상표 등록 허용…라면·소스는 제외",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PbG1sV3ViYVdVY00xSDBDRC1pd0ZmRWJlNlJMWmtOX29jWDVLSWNjZEtLbG8wc08yMERzaDZyS0RVYk5EUVJYV2swdjVUNE1JSk1XQzNkWWxVTU9CTU93?oc=5",
       "ts": 1797887955
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "투썸플레이스 694억 유상감자에 가맹점주 반발… 칼라일 투자금 회수 해 넘긴다",
+      "url": "https://biz.chosun.com/distribution/food/2026/12/22/FBEYX4IRN5E3TOZ6M22YQUSQXU/",
+      "ts": 1797890716
     }
   ]
 }
