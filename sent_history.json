@@ -249,10 +249,10 @@
     "https://www.mk.co.kr/news/business/12238779",
     "https://www.hankyung.com/article/2026122012861",
     "https://www.hankyung.com/article/2026122013211",
-    "https://www.hankyung.com/article/2026122012491"
+    "https://www.hankyung.com/article/2026122012491",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hOWh6Yk9uRENXZ25xSHdOQXh2VzktaElTN0h6bnkxS1ZkTGRYQ0pBbHlkRTJTVUloajRxY3RGZGxQQzVqY19IY2IxM1ZQbXB2M3c?oc=5"
   ],
   "titles": [
-    "메타, 스마트폰 닮은 기기 검토…AI ‘뮤즈’ 중심 하드웨어 재편｜Global Money Club",
     "AI 고전하는 애플에 손 내민 메타…“협력하면서 경쟁할 것”｜Global Money Club",
     "고속도로 운행 중단한 웨이모…“몸값 약 185조원에 직원 지분 매각 논의”｜Global Money Club",
     "삼성물산, 수트서플라이 10년 만에 손 뗀다…네덜란드 본사 직진출",
@@ -401,7 +401,8 @@
     "K방산 외면했던 캐나다 …'75조 구축함사업' HD현대에 SOS",
     "LG전자, 메타 인스타그램 전용칩 개발",
     "메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
-    "\"3대 리스크 넘자\"…현대차그룹 조직 개편"
+    "\"3대 리스크 넘자\"…현대차그룹 조직 개편",
+    "해외 비만약 반입 허용하자…온라인 불법판매·광고 적발 3배로"
   ],
   "recent_sent_articles": [
     {
@@ -1705,6 +1706,13 @@
       "title_ko": "\"3대 리스크 넘자\"…현대차그룹 조직 개편",
       "url": "https://www.hankyung.com/article/2026122012491",
       "ts": 1797761598
+    },
+    {
+      "source": "[단독] 뉴스1",
+      "title_en": "",
+      "title_ko": "해외 비만약 반입 허용하자…온라인 불법판매·광고 적발 3배로",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hOWh6Yk9uRENXZ25xSHdOQXh2VzktaElTN0h6bnkxS1ZkTGRYQ0pBbHlkRTJTVUloajRxY3RGZGxQQzVqY19IY2IxM1ZQbXB2M3c?oc=5",
+      "ts": 1797817702
     }
   ]
 }
