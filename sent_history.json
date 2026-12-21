@@ -256,10 +256,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dTBtUHcwRkxqZDNUSzUwQmppZlNoWEk5NjYxajJEQW56bU9OUmJOVlNUWVhRbzhQeVRUYVFwVktIOEZITjBDakZpLUxKdThLbmfSAVNBVV95cUxPNXAzMzZydk5ZeXBzMXZ2ME1xUHdrT0RZSGNjT3lEdjBSVDFMV2YyQWhhU3VnYkVpcEtxaXM1Ykw1Q1l4VmpHZEwyWWRQRURXdW1ZQQ?oc=5",
     "https://www.hankyung.com/article/2026122136981",
     "https://www.hankyung.com/article/2026122136691",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tb0hsa0VmSDZyVWp3Sl9lTjliV3UxM21IM0p6dTlXVW9faWJxN0xNcWJ5RXphcVVKb2RqQjFqNDZKSDBWZU9aWmhYNTBMTUJrQWVlMmNib3BRTU0?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tb0hsa0VmSDZyVWp3Sl9lTjliV3UxM21IM0p6dTlXVW9faWJxN0xNcWJ5RXphcVVKb2RqQjFqNDZKSDBWZU9aWmhYNTBMTUJrQWVlMmNib3BRTU0?oc=5",
+    "https://www.donga.com/news/Economy/article/all/20261222/135243098/2"
   ],
   "titles": [
-    "쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나",
     "쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
     "시험 환경 벗어나 해킹한 AI…“EU, 앤트로픽·오픈AI 조사 추진”｜Global Money Club",
     "오픈AI, 내년 상장 앞두고 전략 선회…“이용자보다 매출”｜Global Money Club",
@@ -408,7 +408,8 @@
     "반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
     "HBM에 20조+α…삼성, 물량 총공세",
     "메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산",
-    "엔비디아 복귀한 젠슨 황, 직원들에 사과…“신뢰 되찾겠다”｜Global Money Club"
+    "엔비디아 복귀한 젠슨 황, 직원들에 사과…“신뢰 되찾겠다”｜Global Money Club",
+    "전력난-주민 반대에, 데이터센터 철회 작년의 2배"
   ],
   "recent_sent_articles": [
     {
@@ -1761,6 +1762,13 @@
       "title_ko": "엔비디아 복귀한 젠슨 황, 직원들에 사과…“신뢰 되찾겠다”｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Tb0hsa0VmSDZyVWp3Sl9lTjliV3UxM21IM0p6dTlXVW9faWJxN0xNcWJ5RXphcVVKb2RqQjFqNDZKSDBWZU9aWmhYNTBMTUJrQWVlMmNib3BRTU0?oc=5",
       "ts": 1797880534
+    },
+    {
+      "source": "[단독] 동아일보",
+      "title_en": "",
+      "title_ko": "전력난-주민 반대에, 데이터센터 철회 작년의 2배",
+      "url": "https://www.donga.com/news/Economy/article/all/20261222/135243098/2",
+      "ts": 1797881573
     }
   ]
 }
