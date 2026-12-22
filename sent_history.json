@@ -262,10 +262,10 @@
     "https://biz.chosun.com/distribution/food/2026/12/22/FBEYX4IRN5E3TOZ6M22YQUSQXU/",
     "https://www.mk.co.kr/news/business/12240006",
     "https://www.hankyung.com/article/202612200904i",
-    "https://www.donga.com/news/Society/article/all/20261222/135244869/1"
+    "https://www.donga.com/news/Society/article/all/20261222/135244869/1",
+    "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/"
   ],
   "titles": [
-    "英 채텀하우스 “韓 경제안보 전략 배워야”…조선·반도체 경쟁력 주목",
     "너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
     "전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
     "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
@@ -414,7 +414,8 @@
     "투썸플레이스 694억 유상감자에 가맹점주 반발… 칼라일 투자금 회수 해 넘긴다",
     "“라면엔 역시 김밥…” 농심, ‘미 품절대란’ 김밥 제조사에 150억 투자",
     "美, 현대차 멕시코산 트레일러에 덤핑 최종 판정",
-    "중수청, 한화오션 압수수색…부정경쟁방지법 위반 혐의"
+    "중수청, 한화오션 압수수색…부정경쟁방지법 위반 혐의",
+    "SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증"
   ],
   "recent_sent_articles": [
     {
@@ -1809,6 +1810,13 @@
       "title_ko": "중수청, 한화오션 압수수색…부정경쟁방지법 위반 혐의",
       "url": "https://www.donga.com/news/Society/article/all/20261222/135244869/1",
       "ts": 1797904868
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증",
+      "url": "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/",
+      "ts": 1797914629
     }
   ]
 }
