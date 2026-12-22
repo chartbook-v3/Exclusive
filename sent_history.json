@@ -269,10 +269,10 @@
     "https://www.hankyung.com/article/202612225633i",
     "https://www.mt.co.kr/industry/2026/12/22/2026122213511562818",
     "https://www.hankyung.com/article/2026122261431",
-    "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/"
+    "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
+    "https://biz.chosun.com/industry/business-venture/2026/12/23/S3GIWH6HPRAOBD6GNCF3JO6LDQ/"
   ],
   "titles": [
-    "테슬라, 국내 FSD 특례에 200쪽분량 유럽 보고서 낸다",
     "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 조사",
     "메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지에 인수될 이유 없어\"",
     "공정위, 신세계면세점 현장조사...‘총수 친인척 여행사’ 특혜 의혹",
@@ -421,7 +421,8 @@
     "기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다",
     "같은 車라도 다른 車된다..기아 SDV 시대 '개인화' 승부수",
     "기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
-    "하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다"
+    "하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
+    "“LG전자가 히터 기술 무단 사용”...지재처·공정위, 中企 기술탈취 의혹 조사 착수"
   ],
   "recent_sent_articles": [
     {
@@ -1865,6 +1866,13 @@
       "title_ko": "하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
       "url": "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
       "ts": 1797969940
+    },
+    {
+      "source": "[단독] 조선비즈",
+      "title_en": "",
+      "title_ko": "“LG전자가 히터 기술 무단 사용”...지재처·공정위, 中企 기술탈취 의혹 조사 착수",
+      "url": "https://biz.chosun.com/industry/business-venture/2026/12/23/S3GIWH6HPRAOBD6GNCF3JO6LDQ/",
+      "ts": 1797973704
     }
   ]
 }
