@@ -263,10 +263,10 @@
     "https://www.mk.co.kr/news/business/12240006",
     "https://www.hankyung.com/article/202612200904i",
     "https://www.donga.com/news/Society/article/all/20261222/135244869/1",
-    "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/"
+    "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/",
+    "https://www.inews24.com/view/9990507"
   ],
   "titles": [
-    "너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
     "전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
     "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
     "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적",
@@ -415,7 +415,8 @@
     "“라면엔 역시 김밥…” 농심, ‘미 품절대란’ 김밥 제조사에 150억 투자",
     "美, 현대차 멕시코산 트레일러에 덤핑 최종 판정",
     "중수청, 한화오션 압수수색…부정경쟁방지법 위반 혐의",
-    "SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증"
+    "SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증",
+    "\"우버보다 수수료 낮게\"…쿠팡, 日 포장주문 시장 참전"
   ],
   "recent_sent_articles": [
     {
@@ -1817,6 +1818,13 @@
       "title_ko": "SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증",
       "url": "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/",
       "ts": 1797914629
+    },
+    {
+      "source": "[단독] 아이뉴스24",
+      "title_en": "",
+      "title_ko": "\"우버보다 수수료 낮게\"…쿠팡, 日 포장주문 시장 참전",
+      "url": "https://www.inews24.com/view/9990507",
+      "ts": 1797915638
     }
   ]
 }
