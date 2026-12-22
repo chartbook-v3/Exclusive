@@ -265,10 +265,10 @@
     "https://www.donga.com/news/Society/article/all/20261222/135244869/1",
     "https://www.chosun.com/economy/tech_it/2026/12/22/6WH5IFFUD5EY5HVOE7WRQVSQC4/",
     "https://www.inews24.com/view/9990507",
-    "https://biz.chosun.com/moneymove/mmna/2026/12/22/GQI7MCEJVNENLH4UQT3DVLZ66Y/"
+    "https://biz.chosun.com/moneymove/mmna/2026/12/22/GQI7MCEJVNENLH4UQT3DVLZ66Y/",
+    "https://www.hankyung.com/article/202612225633i"
   ],
   "titles": [
-    "한미약품, 오늘 황상연 대표 해임안 논의…黃, 라이프자산운용 고소",
     "KBS 양혁 PD, 하이브·SM·JYP·YG 뭉친 패노메논 이적",
     "LG전자도 사이버 공격 의심 정황…LG엔솔은 전 세계 공장 가동 중단",
     "中 공세 밀린 삼성전자, 옥외 LED 사업 접는다",
@@ -417,7 +417,8 @@
     "중수청, 한화오션 압수수색…부정경쟁방지법 위반 혐의",
     "SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증",
     "\"우버보다 수수료 낮게\"…쿠팡, 日 포장주문 시장 참전",
-    "[MM] [단독] 다우키움·CJ 중앙일보 인수, 공정위 문턱 넘었다… 연내 워크아웃 졸업 확실시"
+    "[MM] [단독] 다우키움·CJ 중앙일보 인수, 공정위 문턱 넘었다… 연내 워크아웃 졸업 확실시",
+    "기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다"
   ],
   "recent_sent_articles": [
     {
@@ -1833,6 +1834,13 @@
       "title_ko": "[MM] [단독] 다우키움·CJ 중앙일보 인수, 공정위 문턱 넘었다… 연내 워크아웃 졸업 확실시",
       "url": "https://biz.chosun.com/moneymove/mmna/2026/12/22/GQI7MCEJVNENLH4UQT3DVLZ66Y/",
       "ts": 1797920548
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다",
+      "url": "https://www.hankyung.com/article/202612225633i",
+      "ts": 1797923865
     }
   ]
 }
