@@ -277,10 +277,10 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMThyS1lEZUpKZ2VreXdwVWlzdmRrbzI2M2lIbnpZRE1tdjVxNzBmNVltS2t0UTVvcFBlVWIxQWhqMEFCT1Y3bVQ2Z19IdGF1UUZiQ3BKRmtMQUxITGlYbmlWV09rNFp6?oc=5",
     "https://www.hankyung.com/article/202612238074i",
     "http://www.edaily.co.kr/news/newspath.asp?newsid=05080726645681472",
-    "https://www.hankyung.com/article/202612239095i"
+    "https://www.hankyung.com/article/202612239095i",
+    "https://www.donga.com/news/Economy/article/all/20261223/135257759/2"
   ],
   "titles": [
-    "한미약품, 황상연 대표 9개월 만에 퇴진…연말까지 자진 사임",
     "젠슨 황 파문에 내부통제 비상…엔비디아, 창사 첫 최고준법감시인 물색｜Global Money Club",
     "테슬라 배터리 생산 총괄 퇴사했다｜Global Money Club",
     "해킹에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입",
@@ -429,7 +429,8 @@
     "네이버클라우드, 문자사업 재등록 포기…사업 접는다",
     "반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사",
     "삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
-    "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전"
+    "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전",
+    "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설"
   ],
   "recent_sent_articles": [
     {
@@ -1929,6 +1930,13 @@
       "title_ko": "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전",
       "url": "https://www.hankyung.com/article/202612239095i",
       "ts": 1798026586
+    },
+    {
+      "source": "[단독] 동아일보",
+      "title_en": "",
+      "title_ko": "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설",
+      "url": "https://www.donga.com/news/Economy/article/all/20261223/135257759/2",
+      "ts": 1798039876
     }
   ]
 }
