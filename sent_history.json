@@ -276,10 +276,10 @@
     "https://www.mk.co.kr/news/stock/12241194",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMThyS1lEZUpKZ2VreXdwVWlzdmRrbzI2M2lIbnpZRE1tdjVxNzBmNVltS2t0UTVvcFBlVWIxQWhqMEFCT1Y3bVQ2Z19IdGF1UUZiQ3BKRmtMQUxITGlYbmlWV09rNFp6?oc=5",
     "https://www.hankyung.com/article/202612238074i",
-    "http://www.edaily.co.kr/news/newspath.asp?newsid=05080726645681472"
+    "http://www.edaily.co.kr/news/newspath.asp?newsid=05080726645681472",
+    "https://www.hankyung.com/article/202612239095i"
   ],
   "titles": [
-    "“전력망 정원 최소 150명 늘려달라”… 한전, 72조 투자 속도전",
     "한미약품, 황상연 대표 9개월 만에 퇴진…연말까지 자진 사임",
     "젠슨 황 파문에 내부통제 비상…엔비디아, 창사 첫 최고준법감시인 물색｜Global Money Club",
     "테슬라 배터리 생산 총괄 퇴사했다｜Global Money Club",
@@ -428,7 +428,8 @@
     "토종 PEF 전주행 신호탄···10조 굴리는 IMM PE도 사무소 연다",
     "네이버클라우드, 문자사업 재등록 포기…사업 접는다",
     "반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사",
-    "삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수"
+    "삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
+    "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전"
   ],
   "recent_sent_articles": [
     {
@@ -1921,6 +1922,13 @@
       "title_ko": "삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
       "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=05080726645681472",
       "ts": 1798015457
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전",
+      "url": "https://www.hankyung.com/article/202612239095i",
+      "ts": 1798026586
     }
   ]
 }
