@@ -270,10 +270,10 @@
     "https://www.mt.co.kr/industry/2026/12/22/2026122213511562818",
     "https://www.hankyung.com/article/2026122261431",
     "https://www.chosun.com/economy/tech_it/2026/12/23/FGJDDVIMDJHA7NNDFTCQY43ISI/",
-    "https://biz.chosun.com/industry/business-venture/2026/12/23/S3GIWH6HPRAOBD6GNCF3JO6LDQ/"
+    "https://biz.chosun.com/industry/business-venture/2026/12/23/S3GIWH6HPRAOBD6GNCF3JO6LDQ/",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQT1lOaUNVX0JNclhhMlNmTmtMSmgtYkFpSW82by11c0tDa3BSZkVORTd2TS1yM0lEMzdjYlM3ZUwxTE1qaUpJay11Z1dteS12dFHSAVNBVV95cUxQY09Ub1FwZElZZkdweVNtVTEzZ3RpM25aMDZZcS1LU19mLTNHVUJ2YzZmeldNM1FzYnowc3JaR3pxemFmTWZMRW84UUJRWUdqN3RMUQ?oc=5"
   ],
   "titles": [
-    "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 조사",
     "메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지에 인수될 이유 없어\"",
     "공정위, 신세계면세점 현장조사...‘총수 친인척 여행사’ 특혜 의혹",
     "삼성 휴머노이드에 ‘꿈의 배터리’ 탑재…전고체 경쟁, 한-중 로봇서 붙는다",
@@ -422,7 +422,8 @@
     "같은 車라도 다른 車된다..기아 SDV 시대 '개인화' 승부수",
     "기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
     "하이닉스, 실리콘밸리에 AI용 반도체 검증 시설 구축한다",
-    "“LG전자가 히터 기술 무단 사용”...지재처·공정위, 中企 기술탈취 의혹 조사 착수"
+    "“LG전자가 히터 기술 무단 사용”...지재처·공정위, 中企 기술탈취 의혹 조사 착수",
+    "한솥밥 끝나도 협력은 확대…SK, ‘두산행’ 실트론 웨이퍼 내년 4500억 어치 산다"
   ],
   "recent_sent_articles": [
     {
@@ -1873,6 +1874,13 @@
       "title_ko": "“LG전자가 히터 기술 무단 사용”...지재처·공정위, 中企 기술탈취 의혹 조사 착수",
       "url": "https://biz.chosun.com/industry/business-venture/2026/12/23/S3GIWH6HPRAOBD6GNCF3JO6LDQ/",
       "ts": 1797973704
+    },
+    {
+      "source": "[단독] 서울경제",
+      "title_en": "",
+      "title_ko": "한솥밥 끝나도 협력은 확대…SK, ‘두산행’ 실트론 웨이퍼 내년 4500억 어치 산다",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQT1lOaUNVX0JNclhhMlNmTmtMSmgtYkFpSW82by11c0tDa3BSZkVORTd2TS1yM0lEMzdjYlM3ZUwxTE1qaUpJay11Z1dteS12dFHSAVNBVV95cUxQY09Ub1FwZElZZkdweVNtVTEzZ3RpM25aMDZZcS1LU19mLTNHVUJ2YzZmeldNM1FzYnowc3JaR3pxemFmTWZMRW84UUJRWUdqN3RMUQ?oc=5",
+      "ts": 1797991529
     }
   ]
 }
