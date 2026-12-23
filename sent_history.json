@@ -274,10 +274,10 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQT1lOaUNVX0JNclhhMlNmTmtMSmgtYkFpSW82by11c0tDa3BSZkVORTd2TS1yM0lEMzdjYlM3ZUwxTE1qaUpJay11Z1dteS12dFHSAVNBVV95cUxQY09Ub1FwZElZZkdweVNtVTEzZ3RpM25aMDZZcS1LU19mLTNHVUJ2YzZmeldNM1FzYnowc3JaR3pxemFmTWZMRW84UUJRWUdqN3RMUQ?oc=5",
     "https://biz.chosun.com/moneymove/mmna/2026/12/23/XOQEOJ4NMNE53M3K4AYH53666E/",
     "https://www.mk.co.kr/news/stock/12241194",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMThyS1lEZUpKZ2VreXdwVWlzdmRrbzI2M2lIbnpZRE1tdjVxNzBmNVltS2t0UTVvcFBlVWIxQWhqMEFCT1Y3bVQ2Z19IdGF1UUZiQ3BKRmtMQUxITGlYbmlWV09rNFp6?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMThyS1lEZUpKZ2VreXdwVWlzdmRrbzI2M2lIbnpZRE1tdjVxNzBmNVltS2t0UTVvcFBlVWIxQWhqMEFCT1Y3bVQ2Z19IdGF1UUZiQ3BKRmtMQUxITGlYbmlWV09rNFp6?oc=5",
+    "https://www.hankyung.com/article/202612238074i"
   ],
   "titles": [
-    "중수청, ‘이오타1 프로젝트’ 현대건설 등 압수수색 [시그널]",
     "대한항공, 아시아나 파트너사도 흡수…첫 타자는 에어차이나",
     "“전력망 정원 최소 150명 늘려달라”… 한전, 72조 투자 속도전",
     "한미약품, 황상연 대표 9개월 만에 퇴진…연말까지 자진 사임",
@@ -426,7 +426,8 @@
     "한솥밥 끝나도 협력은 확대…SK, ‘두산행’ 실트론 웨이퍼 내년 4500억 어치 산다",
     "[MM] [단독] 이병헌도 결별 수순… 카카오엔터 레이블 M&A 균열",
     "토종 PEF 전주행 신호탄···10조 굴리는 IMM PE도 사무소 연다",
-    "네이버클라우드, 문자사업 재등록 포기…사업 접는다"
+    "네이버클라우드, 문자사업 재등록 포기…사업 접는다",
+    "반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사"
   ],
   "recent_sent_articles": [
     {
@@ -1905,6 +1906,13 @@
       "title_ko": "네이버클라우드, 문자사업 재등록 포기…사업 접는다",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMThyS1lEZUpKZ2VreXdwVWlzdmRrbzI2M2lIbnpZRE1tdjVxNzBmNVltS2t0UTVvcFBlVWIxQWhqMEFCT1Y3bVQ2Z19IdGF1UUZiQ3BKRmtMQUxITGlYbmlWV09rNFp6?oc=5",
       "ts": 1798005131
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사",
+      "url": "https://www.hankyung.com/article/202612238074i",
+      "ts": 1798008638
     }
   ]
 }
