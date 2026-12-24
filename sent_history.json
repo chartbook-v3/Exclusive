@@ -286,10 +286,10 @@
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sT1Jvbnktbi11OEk2TmVybjJxWXQ1blFxLTNONE1OU1lveHpQMm5uYlRna002Q29HMlNVTFlBYmdDNEpyY094OWNNOGJldlA3VF9FSFlLeVN4aUJBZG5FR1Jn?oc=5",
     "https://www.mk.co.kr/news/business/12242279",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TFJKbEdKR1dCbmMzdnRYU1h5ejJsVUpyTEJ0QnZEM1hmUGJqSnNLREktLTQxZW5QcUtub3diOTBLd2pfS3lKX1pIT1JiQlV3WDhxdDJYd191a0RnczRDSWJoZ3k?oc=5",
-    "https://byline.network/2026/12/1223-9/"
+    "https://byline.network/2026/12/1223-9/",
+    "https://www.hankyung.com/article/2026122414271"
   ],
   "titles": [
-    "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
     "‘농슬라’로 떴던 대동, M&A 매물로 나왔다 [시그널]",
     "통합 항공사 출범 코앞 기내식 대란…대한항공·아시아나 지연율 60% 안팎 껑충",
     "아시아나 통합 앞둔 대한항공, 美노선 운임 최대 35만원 올려",
@@ -438,7 +438,8 @@
     "현대차·기아, `이포레스트센터` 간판 바꾼다…로봇·에너지 기술 강화",
     "“대기트럭만 50대, 우리 화물 어딨나요?”…아수라장 된 대한항공 화물터미널",
     "키움증권, 부채비율 550% 넘는 최윤 회장 대부업체에 304억 신용보강",
-    "토스페이먼츠의 AI 영업사원, 법적 문제 없나"
+    "토스페이먼츠의 AI 영업사원, 법적 문제 없나",
+    "카카오 손뗄때…네이버, 헬스케어 공격 앞으로"
   ],
   "recent_sent_articles": [
     {
@@ -2001,6 +2002,13 @@
       "title_ko": "토스페이먼츠의 AI 영업사원, 법적 문제 없나",
       "url": "https://byline.network/2026/12/1223-9/",
       "ts": 1798099120
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "카카오 손뗄때…네이버, 헬스케어 공격 앞으로",
+      "url": "https://www.hankyung.com/article/2026122414271",
+      "ts": 1798106443
     }
   ]
 }
