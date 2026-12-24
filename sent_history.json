@@ -279,10 +279,10 @@
     "http://www.edaily.co.kr/news/newspath.asp?newsid=05080726645681472",
     "https://www.hankyung.com/article/202612239095i",
     "https://www.donga.com/news/Economy/article/all/20261223/135257759/2",
-    "https://www.hankyung.com/article/202612237499i"
+    "https://www.hankyung.com/article/202612237499i",
+    "https://www.chosun.com/economy/realty/realestate_news/2026/12/24/MM2TMY3FGBQTGYRRMFRTANLEGI/"
   ],
   "titles": [
-    "테슬라 배터리 생산 총괄 퇴사했다｜Global Money Club",
     "해킹에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입",
     "네이버클라우드, 국내 스타트업들과 국방 AI 동맹 구축",
     "G마켓, 메타와도 손잡는다… ‘뮤즈’ 국내 파트너 참여 추진",
@@ -431,7 +431,8 @@
     "삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
     "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전",
     "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설",
-    "서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응"
+    "서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응",
+    "사적 만남 요구에 신체 접촉까지..신세계강남점 VIP의 추태"
   ],
   "recent_sent_articles": [
     {
@@ -1945,6 +1946,13 @@
       "title_ko": "서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응",
       "url": "https://www.hankyung.com/article/202612237499i",
       "ts": 1798073303
+    },
+    {
+      "source": "[단독] 조선일보",
+      "title_en": "",
+      "title_ko": "사적 만남 요구에 신체 접촉까지..신세계강남점 VIP의 추태",
+      "url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/24/MM2TMY3FGBQTGYRRMFRTANLEGI/",
+      "ts": 1798075490
     }
   ]
 }
