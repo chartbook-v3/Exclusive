@@ -278,10 +278,10 @@
     "https://www.hankyung.com/article/202612238074i",
     "http://www.edaily.co.kr/news/newspath.asp?newsid=05080726645681472",
     "https://www.hankyung.com/article/202612239095i",
-    "https://www.donga.com/news/Economy/article/all/20261223/135257759/2"
+    "https://www.donga.com/news/Economy/article/all/20261223/135257759/2",
+    "https://www.hankyung.com/article/202612237499i"
   ],
   "titles": [
-    "젠슨 황 파문에 내부통제 비상…엔비디아, 창사 첫 최고준법감시인 물색｜Global Money Club",
     "테슬라 배터리 생산 총괄 퇴사했다｜Global Money Club",
     "해킹에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입",
     "네이버클라우드, 국내 스타트업들과 국방 AI 동맹 구축",
@@ -430,7 +430,8 @@
     "반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사",
     "삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
     "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전",
-    "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설"
+    "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설",
+    "서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응"
   ],
   "recent_sent_articles": [
     {
@@ -1937,6 +1938,13 @@
       "title_ko": "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설",
       "url": "https://www.donga.com/news/Economy/article/all/20261223/135257759/2",
       "ts": 1798039876
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응",
+      "url": "https://www.hankyung.com/article/202612237499i",
+      "ts": 1798073303
     }
   ]
 }
