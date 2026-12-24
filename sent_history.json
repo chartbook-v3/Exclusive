@@ -284,10 +284,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kSkxhcDg4UVh6UDNlRG1IVXgwZUthemk3U0pmcmQwc1YxdHBQUmVhc1lyQ3RabkFCNHlydEx3QnRyckUxYml6Snhfc0N6MUhjMW03VnZ6d1V2YmppQkY0MQ?oc=5",
     "https://www.mk.co.kr/news/stock/12242046",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sT1Jvbnktbi11OEk2TmVybjJxWXQ1blFxLTNONE1OU1lveHpQMm5uYlRna002Q29HMlNVTFlBYmdDNEpyY094OWNNOGJldlA3VF9FSFlLeVN4aUJBZG5FR1Jn?oc=5",
-    "https://www.mk.co.kr/news/business/12242279"
+    "https://www.mk.co.kr/news/business/12242279",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TFJKbEdKR1dCbmMzdnRYU1h5ejJsVUpyTEJ0QnZEM1hmUGJqSnNLREktLTQxZW5QcUtub3diOTBLd2pfS3lKX1pIT1JiQlV3WDhxdDJYd191a0RnczRDSWJoZ3k?oc=5"
   ],
   "titles": [
-    "\"삼성에 납품하지 마라\"…휴머노이드 부품사 쟁탈전",
     "반도체 호황에 무거워진 '상생 숙제'…고민 깊어진 대기업들",
     "삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
     "‘농슬라’로 떴던 대동, M&A 매물로 나왔다 [시그널]",
@@ -436,7 +436,8 @@
     "LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다",
     "수은, 한화오션 공적자금 회수 시동거나…1.3조 영구채 분할요청",
     "현대차·기아, `이포레스트센터` 간판 바꾼다…로봇·에너지 기술 강화",
-    "“대기트럭만 50대, 우리 화물 어딨나요?”…아수라장 된 대한항공 화물터미널"
+    "“대기트럭만 50대, 우리 화물 어딨나요?”…아수라장 된 대한항공 화물터미널",
+    "키움증권, 부채비율 550% 넘는 최윤 회장 대부업체에 304억 신용보강"
   ],
   "recent_sent_articles": [
     {
@@ -1985,6 +1986,13 @@
       "title_ko": "“대기트럭만 50대, 우리 화물 어딨나요?”…아수라장 된 대한항공 화물터미널",
       "url": "https://www.mk.co.kr/news/business/12242279",
       "ts": 1798092535
+    },
+    {
+      "source": "[단독] 디지털데일리",
+      "title_en": "",
+      "title_ko": "키움증권, 부채비율 550% 넘는 최윤 회장 대부업체에 304억 신용보강",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5TFJKbEdKR1dCbmMzdnRYU1h5ejJsVUpyTEJ0QnZEM1hmUGJqSnNLREktLTQxZW5QcUtub3diOTBLd2pfS3lKX1pIT1JiQlV3WDhxdDJYd191a0RnczRDSWJoZ3k?oc=5",
+      "ts": 1798098068
     }
   ]
 }
