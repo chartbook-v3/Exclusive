@@ -280,10 +280,10 @@
     "https://www.hankyung.com/article/202612239095i",
     "https://www.donga.com/news/Economy/article/all/20261223/135257759/2",
     "https://www.hankyung.com/article/202612237499i",
-    "https://www.chosun.com/economy/realty/realestate_news/2026/12/24/MM2TMY3FGBQTGYRRMFRTANLEGI/"
+    "https://www.chosun.com/economy/realty/realestate_news/2026/12/24/MM2TMY3FGBQTGYRRMFRTANLEGI/",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kSkxhcDg4UVh6UDNlRG1IVXgwZUthemk3U0pmcmQwc1YxdHBQUmVhc1lyQ3RabkFCNHlydEx3QnRyckUxYml6Snhfc0N6MUhjMW03VnZ6d1V2YmppQkY0MQ?oc=5"
   ],
   "titles": [
-    "해킹에 공장 멈춘 LG엔솔…KB손보에 500억 사이버보험 가입",
     "네이버클라우드, 국내 스타트업들과 국방 AI 동맹 구축",
     "G마켓, 메타와도 손잡는다… ‘뮤즈’ 국내 파트너 참여 추진",
     "롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
@@ -432,7 +432,8 @@
     "일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전",
     "대한항공 통합 첫날, 미주노선 60만원 싼 운임 신설",
     "서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응",
-    "사적 만남 요구에 신체 접촉까지..신세계강남점 VIP의 추태"
+    "사적 만남 요구에 신체 접촉까지..신세계강남점 VIP의 추태",
+    "LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다"
   ],
   "recent_sent_articles": [
     {
@@ -1953,6 +1954,13 @@
       "title_ko": "사적 만남 요구에 신체 접촉까지..신세계강남점 VIP의 추태",
       "url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/24/MM2TMY3FGBQTGYRRMFRTANLEGI/",
       "ts": 1798075490
+    },
+    {
+      "source": "[단독] 아시아경제",
+      "title_en": "",
+      "title_ko": "LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kSkxhcDg4UVh6UDNlRG1IVXgwZUthemk3U0pmcmQwc1YxdHBQUmVhc1lyQ3RabkFCNHlydEx3QnRyckUxYml6Snhfc0N6MUhjMW03VnZ6d1V2YmppQkY0MQ?oc=5",
+      "ts": 1798077095
     }
   ]
 }
