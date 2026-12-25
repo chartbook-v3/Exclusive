@@ -292,10 +292,10 @@
     "https://www.mk.co.kr/news/business/12242877",
     "https://www.mk.co.kr/news/business/12243007",
     "https://www.mk.co.kr/news/economy/12243020",
-    "https://www.mk.co.kr/news/it/12243042"
+    "https://www.mk.co.kr/news/it/12243042",
+    "https://www.hankyung.com/article/2026122523891"
   ],
   "titles": [
-    "개인정보위, 변호사 모셔간다…쿠팡·SKT·KT 맞서 송무 역량 강화",
     "네이버, 이해진 의장 주재로 전략 워크숍…“긴장감 높았다”",
     "SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료",
     "넷마블 메타버스 백기…608억 적자에 250억 전초기지 매물로",
@@ -444,7 +444,8 @@
     "삼성이 만든 휴머노이드, CES서 K팝 아이돌과 손발 맞춘다",
     "\"반도체 소재 승부수\" … OCI, 인산설비 증설",
     "\"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
-    "'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식"
+    "'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식",
+    "삼성전기, 부산 MLCC 라인에 8천억 투입"
   ],
   "recent_sent_articles": [
     {
@@ -2049,6 +2050,13 @@
       "title_ko": "'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식",
       "url": "https://www.mk.co.kr/news/it/12243042",
       "ts": 1798187997
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "삼성전기, 부산 MLCC 라인에 8천억 투입",
+      "url": "https://www.hankyung.com/article/2026122523891",
+      "ts": 1798190720
     }
   ]
 }
