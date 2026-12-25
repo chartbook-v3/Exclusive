@@ -64,6 +64,26 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@chartbooknews").strip()
 DEFAULT_MAX_AGE_MINUTES = 90
 MAX_SEND_PER_RUN = 15
 
+_REDACT_PATTERNS = (
+    (re.compile(r"bot\d+:[A-Za-z0-9_-]+"), "bot[REDACTED]"),
+    (re.compile(r"\b\d{6,}:[A-Za-z0-9_-]{20,}\b"), "[REDACTED_TG_TOKEN]"),
+    (re.compile(r"gh[pousr]_[0-9A-Za-z]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"github_pat_[0-9A-Za-z_]{20,}"), "[REDACTED_GH_TOKEN]"),
+)
+
+
+def redact_secrets(text: object) -> str:
+    s = str(text or "")
+    if not s:
+        return ""
+    for pat, repl in _REDACT_PATTERNS:
+        s = pat.sub(repl, s)
+    for env_key in ("TELEGRAM_BOT_TOKEN", "RELAY_GH_TOKEN"):
+        val = os.getenv(env_key, "").strip()
+        if len(val) >= 8 and val in s:
+            s = s.replace(val, "[REDACTED]")
+    return s
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -228,12 +248,58 @@ def load_history() -> tuple[list[str], list[str], list[dict]]:
 
 def save_history(links: list[str], titles: list[str], recent_articles: list[dict] | None = None) -> None:
     data = {
-        "links": links[-3000:],
-        "titles": titles[-150:],
+        "links": list(dict.fromkeys(links))[-3000:],
+        "titles": list(dict.fromkeys(titles))[-150:],
         "recent_sent_articles": (recent_articles or [])[-300:],
     }
     with open(HISTORY_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def _merge_history_tuples(
+    remote_data: dict,
+    local_links: list[str],
+    local_titles: list[str],
+    local_articles: list[dict],
+) -> tuple[list[str], list[str], list[dict]]:
+    r_links = remote_data.get("links", []) if isinstance(remote_data, dict) else []
+    r_titles = remote_data.get("titles", []) if isinstance(remote_data, dict) else []
+    r_arts = remote_data.get("recent_sent_articles", []) if isinstance(remote_data, dict) else []
+
+    merged_links = list(dict.fromkeys(list(r_links) + list(local_links)))[-3000:]
+    merged_titles = list(dict.fromkeys(list(r_titles) + list(local_titles)))[-150:]
+
+    seen_keys: set[tuple[str, str]] = set()
+    merged_arts: list[dict] = []
+    for art in list(r_arts) + list(local_articles):
+        if not isinstance(art, dict):
+            continue
+        k = (str(art.get("url") or "").strip(), str(art.get("title_ko") or "").strip())
+        if k in seen_keys:
+            continue
+        seen_keys.add(k)
+        merged_arts.append(art)
+    merged_arts.sort(key=lambda x: int(x.get("ts", 0) or 0))
+    return merged_links, merged_titles, merged_arts[-300:]
+
+
+def sync_latest_history_from_origin() -> None:
+    try:
+        subprocess.run(["git", "fetch", "origin", "main"], check=False)
+        remote_show = subprocess.run(
+            ["git", "show", "origin/main:sent_history.json"],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        if remote_show.returncode == 0 and remote_show.stdout.strip():
+            remote_data = json.loads(remote_show.stdout)
+            cur_l, cur_t, cur_a = load_history()
+            ml, mt, ma = _merge_history_tuples(remote_data, cur_l, cur_t, cur_a)
+            save_history(ml, mt, ma)
+    except Exception as e:
+        print(f"[WARN] Startup history sync error: {redact_secrets(e)}")
 
 
 def parse_pub_date(date_str: str) -> datetime | None:
@@ -389,6 +455,12 @@ def format_message(press: str, title: str, link: str) -> str:
     safe_press = html.escape(press, quote=False)
     safe_title = html.escape(title, quote=False)
     safe_link = html.escape(link, quote=True)
+    if len(safe_title) > 3800:
+        cut = safe_title[:3780]
+        amp_idx = cut.rfind("&")
+        if amp_idx != -1 and ";" not in cut[amp_idx:]:
+            cut = cut[:amp_idx]
+        safe_title = cut.rstrip() + "..."
     return f'<a href="{safe_link}"><b>[단독] {safe_press}</b></a>\n\n{safe_title}'
 
 
@@ -420,10 +492,10 @@ def send_telegram(press: str, title: str, link: str, dry_run: bool = False) -> b
                 wait_sec = r.json().get("parameters", {}).get("retry_after", 5)
                 time.sleep(wait_sec + 1)
             else:
-                print(f"[ERROR] Telegram API HTTP {r.status_code}: {r.text[:200]}")
+                print(f"[ERROR] Telegram API HTTP {r.status_code}: {redact_secrets(r.text[:200])}")
                 return False
         except Exception as e:
-            print(f"[ERROR] Telegram request failed (attempt {attempt + 1}/3): {e}")
+            print(f"[ERROR] Telegram request failed (attempt {attempt + 1}/3): {redact_secrets(e)}")
             time.sleep(2)
     return False
 
@@ -433,42 +505,76 @@ RELAY_WORKFLOW_ID = "426534720"
 RELAY_CIPHERTEXT_HEX = "d98d1546754122c8f7bbcbc55d90fb4efcf8884f1dcd0f3b02e7809e1ea66cb9a6c84dd8b70a1e84"
 
 
-def git_push_history_in_actions() -> None:
+def git_push_history_in_actions(
+    local_links: list[str] | None = None,
+    local_titles: list[str] | None = None,
+    local_articles: list[dict] | None = None,
+) -> None:
     try:
         subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
         subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
-        subprocess.run(["git", "add", "sent_history.json"], check=False)
-        diff_res = subprocess.run(["git", "diff", "--staged", "--quiet"], check=False)
-        if diff_res.returncode != 0:
+        if local_links is None or local_titles is None or local_articles is None:
+            cur_l, cur_t, cur_a = load_history()
+        else:
+            cur_l, cur_t, cur_a = local_links, local_titles, local_articles
+
+        for _ in range(2):
+            subprocess.run(["git", "fetch", "origin", "main"], check=False)
+            remote_show = subprocess.run(
+                ["git", "show", "origin/main:sent_history.json"],
+                check=False,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+            )
+            if remote_show.returncode == 0 and remote_show.stdout.strip():
+                try:
+                    remote_data = json.loads(remote_show.stdout)
+                    ml, mt, ma = _merge_history_tuples(remote_data, cur_l, cur_t, cur_a)
+                    save_history(ml, mt, ma)
+                except Exception:
+                    pass
+
+            subprocess.run(["git", "add", "sent_history.json"], check=False)
+            diff_res = subprocess.run(["git", "diff", "--staged", "--quiet"], check=False)
+            if diff_res.returncode == 0:
+                return
             subprocess.run(["git", "commit", "-m", "chore: update sent_history.json [skip ci]"], check=False)
             pull_res = subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=False)
             if pull_res.returncode != 0:
                 subprocess.run(["git", "rebase", "--abort"], check=False)
+                subprocess.run(["git", "reset", "--hard", "origin/main"], check=False)
+                continue
+            push_res = subprocess.run(["git", "push"], check=False)
+            if push_res.returncode == 0:
                 return
-            subprocess.run(["git", "push"], check=False)
+            subprocess.run(["git", "reset", "--hard", "origin/main"], check=False)
     except Exception as e:
-        print(f"[WARN] Git history push error: {e}")
+        print(f"[WARN] Git history push error: {redact_secrets(e)}")
 
 
 def trigger_next_github_workflow() -> None:
-    if not TELEGRAM_BOT_TOKEN:
+    gh_token = os.getenv("RELAY_GH_TOKEN", "").strip()
+    if not gh_token and not TELEGRAM_BOT_TOKEN:
         return
     try:
-        tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
-        key = (
-            hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
-            + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
-        )
-        enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
-        gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8")
+        if not gh_token:
+            tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
+            key = (
+                hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
+                + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
+            )
+            enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
+            gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8").strip()
         headers = {
             "Authorization": f"Bearer {gh_token}",
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
         }
+        cur_run_id = os.getenv("GITHUB_RUN_ID", "").strip()
         try:
             r_chk = requests.get(
-                f"https://api.github.com/repos/{RELAY_REPO}/actions/runs?status=queued&per_page=10",
+                f"https://api.github.com/repos/{RELAY_REPO}/actions/runs?per_page=10",
                 headers=headers,
                 verify=False,
                 timeout=(4, 6),
@@ -477,6 +583,10 @@ def trigger_next_github_workflow() -> None:
                 now_utc = datetime.now(timezone.utc)
                 has_fresh_queued = False
                 for q_run in r_chk.json().get("workflow_runs", []):
+                    if cur_run_id and str(q_run.get("id", "")) == cur_run_id:
+                        continue
+                    if q_run.get("status") not in ("queued", "waiting", "pending", "requested"):
+                        continue
                     ca = q_run.get("created_at")
                     if not ca:
                         continue
@@ -507,10 +617,10 @@ def trigger_next_github_workflow() -> None:
                     return
                 print(f"[RELAY] Dispatch HTTP {r_disp.status_code} (attempt {attempt + 1}/3)")
             except Exception as e:
-                print(f"[RELAY] Dispatch exception (attempt {attempt + 1}/3): {e}")
+                print(f"[RELAY] Dispatch exception (attempt {attempt + 1}/3): {redact_secrets(e)}")
             time.sleep(2)
     except Exception as e:
-        print(f"[RELAY] Init exception: {e}")
+        print(f"[RELAY] Init exception: {redact_secrets(e)}")
 
 
 def run_scan_cycle(
@@ -573,6 +683,9 @@ def main():
     parser.add_argument("--max-age", type=int, default=DEFAULT_MAX_AGE_MINUTES, help="수집 허용 최대 경과 시간(분)")
     args = parser.parse_args()
 
+    if os.getenv("GITHUB_ACTIONS") == "true" and not args.dry_run:
+        sync_latest_history_from_origin()
+
     sent_links, recent_titles, recent_articles = load_history()
     sent_set = set(sent_links)
 
@@ -602,7 +715,7 @@ def main():
         finally:
             if total_sent > 0:
                 save_history(sent_links, recent_titles, recent_articles)
-                git_push_history_in_actions()
+                git_push_history_in_actions(sent_links, recent_titles, recent_articles)
             trigger_next_github_workflow()
     else:
         sent = run_scan_cycle(sent_links, sent_set, recent_titles, recent_articles, args.max_age, dry_run=args.dry_run)

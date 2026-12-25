@@ -38,6 +38,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: '@chartbooknews'
+          RELAY_GH_TOKEN: ${{ secrets.RELAY_GH_TOKEN }}
         run: |
           git fetch origin main && git reset --hard origin/main
           python Exclusive.py --max-age 90
@@ -49,6 +50,9 @@ jobs:
           git add sent_history.json
           if ! git diff --staged --quiet; then
             git commit -m "chore: update sent_history.json [skip ci]"
-            git pull --rebase origin ${{ github.ref_name }} || true
-            git push
+            if git pull --rebase origin "${{ github.ref_name }}"; then
+              git push
+            else
+              git rebase --abort || true
+            fi
           fi
