@@ -298,10 +298,10 @@
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
     "https://www.mk.co.kr/news/business/12243736",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kVUxmQ3QwamJqeEV3VlBHd05WS3dWT08wWWlCNy1CMFpOOWY3ZUFjdk4xUjVZTzM5bm9Sb2JIZEpXTkNpZVlvODhEX1JrSHVWMXfSAVNBVV95cUxOeTFqdk9DS1dSZjNZN3dUN1lUeUhKNEE3ME1Sc2tadlQ2U1JGUUhYd1RaRS0xdmllWE5OUDFkb09xeVktZjFvS0NkNzhiMmNCVWsxRQ?oc=5",
-    "https://www.mk.co.kr/news/business/12243792"
+    "https://www.mk.co.kr/news/business/12243792",
+    "http://www.edaily.co.kr/news/newspath.asp?newsid=01387446645683112"
   ],
   "titles": [
-    "빗썸의 ‘수상한’ 7만원 이벤트",
     "앤트로픽 계약 걸린 엔스케일, 자금난에 애니스케일 인수 철회｜Global Money Club",
     "비트코인 캐다 AI 데이터센터로…기가에너지 몸값 19억 달러｜Global Money Club",
     "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club",
@@ -450,7 +450,8 @@
     "삼성전자도 협력사 해킹에 사내 클라우드 뚫렸다…개인정보위 조사 착수",
     "HD 변압기·두산 터빈…텍사스서 일감 챙긴다",
     "네이버, 엔비디아가 찜한 ‘촉각 스타트업’에 투자",
-    "투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다"
+    "투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
+    "\"반도체 성과급 얼마?\" 삼전닉스 직원에게 직접 묻는다"
   ],
   "recent_sent_articles": [
     {
@@ -2097,6 +2098,13 @@
       "title_ko": "투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
       "url": "https://www.mk.co.kr/news/business/12243792",
       "ts": 1798367508
+    },
+    {
+      "source": "[단독] 이데일리",
+      "title_en": "",
+      "title_ko": "\"반도체 성과급 얼마?\" 삼전닉스 직원에게 직접 묻는다",
+      "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01387446645683112",
+      "ts": 1798401910
     }
   ]
 }
