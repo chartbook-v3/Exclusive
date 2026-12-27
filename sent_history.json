@@ -293,10 +293,10 @@
     "https://www.mk.co.kr/news/business/12243007",
     "https://www.mk.co.kr/news/economy/12243020",
     "https://www.mk.co.kr/news/it/12243042",
-    "https://www.hankyung.com/article/2026122523891"
+    "https://www.hankyung.com/article/2026122523891",
+    "https://www.mk.co.kr/news/stock/12243534"
   ],
   "titles": [
-    "네이버, 이해진 의장 주재로 전략 워크숍…“긴장감 높았다”",
     "SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료",
     "넷마블 메타버스 백기…608억 적자에 250억 전초기지 매물로",
     "쏘카 빌려 달리면 자율주행 데이터로...‘타면 할인’ 카셰어링 추진",
@@ -445,7 +445,8 @@
     "\"반도체 소재 승부수\" … OCI, 인산설비 증설",
     "\"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
     "'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식",
-    "삼성전기, 부산 MLCC 라인에 8천억 투입"
+    "삼성전기, 부산 MLCC 라인에 8천억 투입",
+    "日 노무라 수석전략가 “새해 증시, 반도체 랠리는 어렵다”"
   ],
   "recent_sent_articles": [
     {
@@ -2057,6 +2058,13 @@
       "title_ko": "삼성전기, 부산 MLCC 라인에 8천억 투입",
       "url": "https://www.hankyung.com/article/2026122523891",
       "ts": 1798190720
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "日 노무라 수석전략가 “새해 증시, 반도체 랠리는 어렵다”",
+      "url": "https://www.mk.co.kr/news/stock/12243534",
+      "ts": 1798349500
     }
   ]
 }
