@@ -308,10 +308,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoUEtJSEVtOHZtMzNybERMTjFYV2ZuTF91T2J6NVRDdzBNVlhfTVNyRzdBQTJVZjBmNTJ5Sk5NY3JoQWpfVVlYaG43VkNYZDVEckN4WW1KbWtJNE4zTnhkbEdpZGZZUXo1cUZKRmkzZ1nSAXRBVV95cUxPX0FlNlRCS2JrNUg5MU9JT2FwYWpYeHd6TVl4ZVRPekFtOWZ5UGNuSV8tSWh6MWdPOEFXOXluZ0F6Qkk2VjJnempqbTBoS0Y0NFduT0hrOXdDSHBTOGNHemFaUnktelBaRUpOQ0ZwNVpEQUdlTw?oc=5",
     "https://www.hankyung.com/article/202612286044i",
     "https://www.hankyung.com/article/202612286089i",
-    "https://www.hankyung.com/article/202612286231i"
+    "https://www.hankyung.com/article/202612286231i",
+    "https://www.hankyung.com/article/2026122865471"
   ],
   "titles": [
-    "\"40만원짜리 선물, 기아 직원만?\"…현대차 노조 '발끈'",
     "러시아 1위 통신사 MTS  “한국 6G·AI 방향 인상적…삼성·SKT·KT 협력 의지”",
     "신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대",
     "우리금융, 우리투자증권 8000억 추가 증자 검토…종투사 정조준",
@@ -460,7 +460,8 @@
     "‘통합 대한항공’ D+10, 인천발 여객기 10대 중 4대 지연",
     "이재용, 새해 첫 출근일 반도체 직원들과 '타운홀 미팅' 연다",
     "신동국 회장, 한미약품 주식으로 2000억 EB 발행 추진",
-    "동남아에서 美·유럽으로…달라진 보험사 M&A 공식"
+    "동남아에서 美·유럽으로…달라진 보험사 M&A 공식",
+    "\"사즉생\" 외친 이재용, 반도체 대박에도 '이례적 행보'"
   ],
   "recent_sent_articles": [
     {
@@ -2177,6 +2178,13 @@
       "title_ko": "동남아에서 美·유럽으로…달라진 보험사 M&A 공식",
       "url": "https://www.hankyung.com/article/202612286231i",
       "ts": 1798443113
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "\"사즉생\" 외친 이재용, 반도체 대박에도 '이례적 행보'",
+      "url": "https://www.hankyung.com/article/2026122865471",
+      "ts": 1798451609
     }
   ]
 }
