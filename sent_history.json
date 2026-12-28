@@ -301,11 +301,11 @@
     "https://www.mk.co.kr/news/business/12243792",
     "http://www.edaily.co.kr/news/newspath.asp?newsid=01387446645683112",
     "https://biz.chosun.com/stock/finance/2026/12/28/TJTPFEHEIJBYBA7PBR3WCDDOYA/",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UeFpUY1pvblBOX2xualJpVndXbTA1WERnczdjU2ZtS3hGQzI3QlptYjlBY0NfRnlyZ2dFUGZrYTN6SFdnc0dYSEctaHZKT0NvVzh4Z1UxRi1acFU?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UeFpUY1pvblBOX2xualJpVndXbTA1WERnczdjU2ZtS3hGQzI3QlptYjlBY0NfRnlyZ2dFUGZrYTN6SFdnc0dYSEctaHZKT0NvVzh4Z1UxRi1acFU?oc=5",
+    "https://www.hankyung.com/article/202612285636i",
+    "https://www.mk.co.kr/news/business/12244126"
   ],
   "titles": [
-    "구글 데이터센터 전력 댈 美 가스발전소…29억 달러 조달｜Global Money Club",
-    "LG전자, 실리콘밸리에 해외 첫 로봇 전진기지… 북미시장 공략",
     "네이버, ‘AI 슬롭’ 검색 노출 줄이는 시스템 개발",
     "한화도 탐낸 탄약 강자 풍산, 이번엔 대한항공과 무인기 협력 모색",
     "메타 AI 비서 '뮤즈' 한국 상륙…시장 쟁탈전 본격화",
@@ -453,7 +453,9 @@
     "투썸 임직원 주민번호 등 유출…위탁사 LG CNS 뚫렸다",
     "\"반도체 성과급 얼마?\" 삼전닉스 직원에게 직접 묻는다",
     "‘중복담보 의혹’ 대부업체 2곳 결국 법정관리 신청… 부실 뇌관 되나",
-    "“불평 그만하고 팔아라” 골드만삭스 CEO가 사모펀드에 날린 일침｜Global Money Club"
+    "“불평 그만하고 팔아라” 골드만삭스 CEO가 사모펀드에 날린 일침｜Global Money Club",
+    "현대차 호세 무뇨스 \"관세 등 악재에도 저력 발휘…내년 역대 최대 규모의 신차 출시\"",
+    "최태원 ‘반도체 승부수’… SK하이닉스 핵심 ‘코퍼레이이트센터’ 서린빌딩 입성"
   ],
   "recent_sent_articles": [
     {
@@ -2121,6 +2123,20 @@
       "title_ko": "“불평 그만하고 팔아라” 골드만삭스 CEO가 사모펀드에 날린 일침｜Global Money Club",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UeFpUY1pvblBOX2xualJpVndXbTA1WERnczdjU2ZtS3hGQzI3QlptYjlBY0NfRnlyZ2dFUGZrYTN6SFdnc0dYSEctaHZKT0NvVzh4Z1UxRi1acFU?oc=5",
       "ts": 1798426789
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "현대차 호세 무뇨스 \"관세 등 악재에도 저력 발휘…내년 역대 최대 규모의 신차 출시\"",
+      "url": "https://www.hankyung.com/article/202612285636i",
+      "ts": 1798436556
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "최태원 ‘반도체 승부수’… SK하이닉스 핵심 ‘코퍼레이이트센터’ 서린빌딩 입성",
+      "url": "https://www.mk.co.kr/news/business/12244126",
+      "ts": 1798436558
     }
   ]
 }
