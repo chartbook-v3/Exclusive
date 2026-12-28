@@ -310,10 +310,10 @@
     "https://www.hankyung.com/article/202612286089i",
     "https://www.hankyung.com/article/202612286231i",
     "https://www.hankyung.com/article/2026122865471",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeWkwc3kwLTdXODBITWZoSENKQ2h1M0tabmhDRHVwYUJqTXJxTGNIZnpPdXZlemd0WDBlZWhCYk84ZTdFWFZyVUpESzNLalBFcXdyVXh1aWhqWlcxdXpHVmVPN2o?oc=5"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeWkwc3kwLTdXODBITWZoSENKQ2h1M0tabmhDRHVwYUJqTXJxTGNIZnpPdXZlemd0WDBlZWhCYk84ZTdFWFZyVUpESzNLalBFcXdyVXh1aWhqWlcxdXpHVmVPN2o?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UWGg0cVU1OERXYS12MURIVEw4OEJuN055eGswTFA1aFJlMkVtYjVFbVhOX1RyUXhndWMzTG1tb2VFSWRwbnJ4UHlSaWlzV0c1YzhvTWhIbUVVSUZiX0R6TlJrXzVHcTJvQW42VXczZw?oc=5"
   ],
   "titles": [
-    "신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대",
     "우리금융, 우리투자증권 8000억 추가 증자 검토…종투사 정조준",
     "현대차그룹, 1차 협력사 부품 관세 보전키로",
     "LG생활건강, 비건 화장품 ‘퓨리토서울’ 인수 추진",
@@ -462,7 +462,8 @@
     "신동국 회장, 한미약품 주식으로 2000억 EB 발행 추진",
     "동남아에서 美·유럽으로…달라진 보험사 M&A 공식",
     "\"사즉생\" 외친 이재용, 반도체 대박에도 '이례적 행보'",
-    "美 법원 \"협의하라\" 명령…구글, 백종원에 비방 유튜버 정보 넘길까"
+    "美 법원 \"협의하라\" 명령…구글, 백종원에 비방 유튜버 정보 넘길까",
+    "스코틀랜드 연기금, 쿠팡 집단소송 대표 원고 선정 불발"
   ],
   "recent_sent_articles": [
     {
@@ -2193,6 +2194,13 @@
       "title_ko": "美 법원 \"협의하라\" 명령…구글, 백종원에 비방 유튜버 정보 넘길까",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeWkwc3kwLTdXODBITWZoSENKQ2h1M0tabmhDRHVwYUJqTXJxTGNIZnpPdXZlemd0WDBlZWhCYk84ZTdFWFZyVUpESzNLalBFcXdyVXh1aWhqWlcxdXpHVmVPN2o?oc=5",
       "ts": 1798452132
+    },
+    {
+      "source": "[단독] 한겨레",
+      "title_en": "",
+      "title_ko": "스코틀랜드 연기금, 쿠팡 집단소송 대표 원고 선정 불발",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UWGg0cVU1OERXYS12MURIVEw4OEJuN055eGswTFA1aFJlMkVtYjVFbVhOX1RyUXhndWMzTG1tb2VFSWRwbnJ4UHlSaWlzV0c1YzhvTWhIbUVVSUZiX0R6TlJrXzVHcTJvQW42VXczZw?oc=5",
+      "ts": 1798487204
     }
   ]
 }
