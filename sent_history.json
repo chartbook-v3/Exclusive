@@ -319,10 +319,10 @@
     "https://www.bloter.net/news/articleView.html?idxno=682630",
     "https://www.hankyung.com/article/202612298340i",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5",
-    "https://www.mk.co.kr/news/business/12245096"
+    "https://www.mk.co.kr/news/business/12245096",
+    "https://www.mk.co.kr/news/business/12245137"
   ],
   "titles": [
-    "롯데케미칼, 여수 이어 울산도 4조 2교대 추진",
     "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전",
     "네이버, AI 에이전트 ‘버드’ 다음 주 출시한다",
     "네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
@@ -471,7 +471,8 @@
     "SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
     "전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\"",
     "‘해킹 조사 중에’ LG CNS 또 침해…정부 “연계성 확인 중”",
-    "75조 투입 캐나다 군함 ‘몸집 키운다’…HD현대중공업 ‘구원투수’ 나서나"
+    "75조 투입 캐나다 군함 ‘몸집 키운다’…HD현대중공업 ‘구원투수’ 나서나",
+    "에이피알 고객상담 시스템 뚫렸다…6개 브랜드 정보유출 우려"
   ],
   "recent_sent_articles": [
     {
@@ -2265,6 +2266,13 @@
       "title_ko": "75조 투입 캐나다 군함 ‘몸집 키운다’…HD현대중공업 ‘구원투수’ 나서나",
       "url": "https://www.mk.co.kr/news/business/12245096",
       "ts": 1798526611
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "에이피알 고객상담 시스템 뚫렸다…6개 브랜드 정보유출 우려",
+      "url": "https://www.mk.co.kr/news/business/12245137",
+      "ts": 1798529542
     }
   ]
 }
