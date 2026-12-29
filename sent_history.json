@@ -313,10 +313,10 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeWkwc3kwLTdXODBITWZoSENKQ2h1M0tabmhDRHVwYUJqTXJxTGNIZnpPdXZlemd0WDBlZWhCYk84ZTdFWFZyVUpESzNLalBFcXdyVXh1aWhqWlcxdXpHVmVPN2o?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UWGg0cVU1OERXYS12MURIVEw4OEJuN055eGswTFA1aFJlMkVtYjVFbVhOX1RyUXhndWMzTG1tb2VFSWRwbnJ4UHlSaWlzV0c1YzhvTWhIbUVVSUZiX0R6TlJrXzVHcTJvQW42VXczZw?oc=5",
     "https://www.hankyung.com/article/202612285948i",
-    "https://www.mk.co.kr/news/business/12244896"
+    "https://www.mk.co.kr/news/business/12244896",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCTE16TFBKUFhWU1hDV3UwMDFtSlJvaUFBczNnQ2NQelRzWW5LWnZkVl9sRDg2bjJXQ2FPaTlaeG0wWlpHYVdTbDRiT1FxUzhHQWtaNkpyNG9FczZza2o3TQ?oc=5"
   ],
   "titles": [
-    "LG생활건강, 비건 화장품 ‘퓨리토서울’ 인수 추진",
     "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
     "HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
     "현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
@@ -465,7 +465,8 @@
     "美 법원 \"협의하라\" 명령…구글, 백종원에 비방 유튜버 정보 넘길까",
     "스코틀랜드 연기금, 쿠팡 집단소송 대표 원고 선정 불발",
     "한국이 6900억 들이는데…AI칩 주인은 엔비디아? [김주완의 AX 인사이드]",
-    "쿠팡 로켓페이, 오프라인 상륙…간편결제 판 흔든다"
+    "쿠팡 로켓페이, 오프라인 상륙…간편결제 판 흔든다",
+    "부품업계, 현대차그룹에 원가절감안 2만7000건 제출했다[벼랑 끝 車부품]"
   ],
   "recent_sent_articles": [
     {
@@ -2217,6 +2218,13 @@
       "title_ko": "쿠팡 로켓페이, 오프라인 상륙…간편결제 판 흔든다",
       "url": "https://www.mk.co.kr/news/business/12244896",
       "ts": 1798508609
+    },
+    {
+      "source": "[단독] 아시아경제",
+      "title_en": "",
+      "title_ko": "부품업계, 현대차그룹에 원가절감안 2만7000건 제출했다[벼랑 끝 車부품]",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCTE16TFBKUFhWU1hDV3UwMDFtSlJvaUFBczNnQ2NQelRzWW5LWnZkVl9sRDg2bjJXQ2FPaTlaeG0wWlpHYVdTbDRiT1FxUzhHQWtaNkpyNG9FczZza2o3TQ?oc=5",
+      "ts": 1798510543
     }
   ]
 }
