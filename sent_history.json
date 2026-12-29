@@ -315,10 +315,10 @@
     "https://www.hankyung.com/article/202612285948i",
     "https://www.mk.co.kr/news/business/12244896",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCTE16TFBKUFhWU1hDV3UwMDFtSlJvaUFBczNnQ2NQelRzWW5LWnZkVl9sRDg2bjJXQ2FPaTlaeG0wWlpHYVdTbDRiT1FxUzhHQWtaNkpyNG9FczZza2o3TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdW5SNzl6bGh4WEE1ZkQwQkFiTmRqX2NTLWJoRHJBTzkyVVFwRXo1a0pxQ0JwdjcxdW5WeFplSV85cVRhRGh0eFctVkRSa2ZiRURwejMxMGZtQzAtNUZRc3EtRV9mZnRUbDVfNUd3ZDXSAXRBVV95cUxPVXNqcndrazd3eV9IbGI3V3JDTWoxWXRqVWZxVkRndU40dzNuWVlxdEYtVEE0VHlBd3FXNU1BMVFpZC1sbDM3NFJDdnltOW9hM2NIMjZVR2UxVVh0aGFWbTc5dXBOTU9Sa0ppVmx6S1BSVEJ0Sw?oc=5"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdW5SNzl6bGh4WEE1ZkQwQkFiTmRqX2NTLWJoRHJBTzkyVVFwRXo1a0pxQ0JwdjcxdW5WeFplSV85cVRhRGh0eFctVkRSa2ZiRURwejMxMGZtQzAtNUZRc3EtRV9mZnRUbDVfNUd3ZDXSAXRBVV95cUxPVXNqcndrazd3eV9IbGI3V3JDTWoxWXRqVWZxVkRndU40dzNuWVlxdEYtVEE0VHlBd3FXNU1BMVFpZC1sbDM3NFJDdnltOW9hM2NIMjZVR2UxVVh0aGFWbTc5dXBOTU9Sa0ppVmx6S1BSVEJ0Sw?oc=5",
+    "https://www.bloter.net/news/articleView.html?idxno=682630"
   ],
   "titles": [
-    "HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
     "현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
     "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
     "로완, 텍사스 400MW 데이터센터 공사 중단｜Global Money Club",
@@ -467,7 +467,8 @@
     "한국이 6900억 들이는데…AI칩 주인은 엔비디아? [김주완의 AX 인사이드]",
     "쿠팡 로켓페이, 오프라인 상륙…간편결제 판 흔든다",
     "부품업계, 현대차그룹에 원가절감안 2만7000건 제출했다[벼랑 끝 車부품]",
-    "TSMC·AMD·ASE·앰코까지…랜섬웨어 조직 ‘더 젠틀맨’, 무더기 해킹 주장"
+    "TSMC·AMD·ASE·앰코까지…랜섬웨어 조직 ‘더 젠틀맨’, 무더기 해킹 주장",
+    "SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비"
   ],
   "recent_sent_articles": [
     {
@@ -2233,6 +2234,13 @@
       "title_ko": "TSMC·AMD·ASE·앰코까지…랜섬웨어 조직 ‘더 젠틀맨’, 무더기 해킹 주장",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdW5SNzl6bGh4WEE1ZkQwQkFiTmRqX2NTLWJoRHJBTzkyVVFwRXo1a0pxQ0JwdjcxdW5WeFplSV85cVRhRGh0eFctVkRSa2ZiRURwejMxMGZtQzAtNUZRc3EtRV9mZnRUbDVfNUd3ZDXSAXRBVV95cUxPVXNqcndrazd3eV9IbGI3V3JDTWoxWXRqVWZxVkRndU40dzNuWVlxdEYtVEE0VHlBd3FXNU1BMVFpZC1sbDM3NFJDdnltOW9hM2NIMjZVR2UxVVh0aGFWbTc5dXBOTU9Sa0ppVmx6S1BSVEJ0Sw?oc=5",
       "ts": 1798513591
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682630",
+      "ts": 1798519833
     }
   ]
 }
