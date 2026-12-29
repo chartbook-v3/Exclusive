@@ -317,10 +317,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCTE16TFBKUFhWU1hDV3UwMDFtSlJvaUFBczNnQ2NQelRzWW5LWnZkVl9sRDg2bjJXQ2FPaTlaeG0wWlpHYVdTbDRiT1FxUzhHQWtaNkpyNG9FczZza2o3TQ?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdW5SNzl6bGh4WEE1ZkQwQkFiTmRqX2NTLWJoRHJBTzkyVVFwRXo1a0pxQ0JwdjcxdW5WeFplSV85cVRhRGh0eFctVkRSa2ZiRURwejMxMGZtQzAtNUZRc3EtRV9mZnRUbDVfNUd3ZDXSAXRBVV95cUxPVXNqcndrazd3eV9IbGI3V3JDTWoxWXRqVWZxVkRndU40dzNuWVlxdEYtVEE0VHlBd3FXNU1BMVFpZC1sbDM3NFJDdnltOW9hM2NIMjZVR2UxVVh0aGFWbTc5dXBOTU9Sa0ppVmx6S1BSVEJ0Sw?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=682630",
-    "https://www.hankyung.com/article/202612298340i"
+    "https://www.hankyung.com/article/202612298340i",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5"
   ],
   "titles": [
-    "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
     "로완, 텍사스 400MW 데이터센터 공사 중단｜Global Money Club",
     "롯데케미칼, 여수 이어 울산도 4조 2교대 추진",
     "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전",
@@ -469,7 +469,8 @@
     "부품업계, 현대차그룹에 원가절감안 2만7000건 제출했다[벼랑 끝 車부품]",
     "TSMC·AMD·ASE·앰코까지…랜섬웨어 조직 ‘더 젠틀맨’, 무더기 해킹 주장",
     "SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
-    "전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\""
+    "전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\"",
+    "‘해킹 조사 중에’ LG CNS 또 침해…정부 “연계성 확인 중”"
   ],
   "recent_sent_articles": [
     {
@@ -2249,6 +2250,13 @@
       "title_ko": "전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\"",
       "url": "https://www.hankyung.com/article/202612298340i",
       "ts": 1798525083
+    },
+    {
+      "source": "[단독] 한겨레",
+      "title_en": "",
+      "title_ko": "‘해킹 조사 중에’ LG CNS 또 침해…정부 “연계성 확인 중”",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5",
+      "ts": 1798526506
     }
   ]
 }
