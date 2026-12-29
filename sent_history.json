@@ -318,10 +318,10 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdW5SNzl6bGh4WEE1ZkQwQkFiTmRqX2NTLWJoRHJBTzkyVVFwRXo1a0pxQ0JwdjcxdW5WeFplSV85cVRhRGh0eFctVkRSa2ZiRURwejMxMGZtQzAtNUZRc3EtRV9mZnRUbDVfNUd3ZDXSAXRBVV95cUxPVXNqcndrazd3eV9IbGI3V3JDTWoxWXRqVWZxVkRndU40dzNuWVlxdEYtVEE0VHlBd3FXNU1BMVFpZC1sbDM3NFJDdnltOW9hM2NIMjZVR2UxVVh0aGFWbTc5dXBOTU9Sa0ppVmx6S1BSVEJ0Sw?oc=5",
     "https://www.bloter.net/news/articleView.html?idxno=682630",
     "https://www.hankyung.com/article/202612298340i",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5",
+    "https://www.mk.co.kr/news/business/12245096"
   ],
   "titles": [
-    "로완, 텍사스 400MW 데이터센터 공사 중단｜Global Money Club",
     "롯데케미칼, 여수 이어 울산도 4조 2교대 추진",
     "​[단독] 메이사, 기술성 평가 고배…키움증권과 내년 IPO 재도전",
     "네이버, AI 에이전트 ‘버드’ 다음 주 출시한다",
@@ -470,7 +470,8 @@
     "TSMC·AMD·ASE·앰코까지…랜섬웨어 조직 ‘더 젠틀맨’, 무더기 해킹 주장",
     "SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
     "전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\"",
-    "‘해킹 조사 중에’ LG CNS 또 침해…정부 “연계성 확인 중”"
+    "‘해킹 조사 중에’ LG CNS 또 침해…정부 “연계성 확인 중”",
+    "75조 투입 캐나다 군함 ‘몸집 키운다’…HD현대중공업 ‘구원투수’ 나서나"
   ],
   "recent_sent_articles": [
     {
@@ -2257,6 +2258,13 @@
       "title_ko": "‘해킹 조사 중에’ LG CNS 또 침해…정부 “연계성 확인 중”",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBROUhtZ0R5MlU2MzhzdVNRRHMyRV8wVkpfREJaLXl6OUJMQmJHV3ZiMHpXcFFBcEIxWnpYcGhKeGNpTVFGTldsUHBEU3Z0Slg2czBBcmh1WGhTMDF0VGV4dQ?oc=5",
       "ts": 1798526506
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "75조 투입 캐나다 군함 ‘몸집 키운다’…HD현대중공업 ‘구원투수’ 나서나",
+      "url": "https://www.mk.co.kr/news/business/12245096",
+      "ts": 1798526611
     }
   ]
 }
