@@ -325,10 +325,10 @@
     "https://www.inews24.com/view/9993524",
     "https://www.inews24.com/view/9993588",
     "https://www.hankyung.com/article/202612301460i",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kVVZnWmlLdF9lZEhFbmFOWjgwZ0RyVU1rc21RQTNwaWFTckwtbDM0dm5yLW1ldS1iYjEzSkVpMTFMYmdZdjRGNm9ENGlLbFpDUjBMR0U5Tml0MG4ydkhJ?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kVVZnWmlLdF9lZEhFbmFOWjgwZ0RyVU1rc21RQTNwaWFTckwtbDM0dm5yLW1ldS1iYjEzSkVpMTFMYmdZdjRGNm9ENGlLbFpDUjBMR0U5Tml0MG4ydkhJ?oc=5",
+    "https://www.hankyung.com/article/202612301433i"
   ],
   "titles": [
-    "압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
     "NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해",
     "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
     "삼성전자, 리벨리온에 2억 달러 투자한다",
@@ -477,7 +477,8 @@
     "삼성SDS가 만든 공무원용 '온AI' 운영⋯'솔리데오' 컨소시엄이 맡는다",
     "KT, 3년 만에 '요고' 간판 뗀다⋯'다이렉트'로 브랜드 개편",
     "보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
-    "한국 오기 전부터 외국인 잡는다…신세계百, 내년 상반기 글로벌 앱 출시"
+    "한국 오기 전부터 외국인 잡는다…신세계百, 내년 상반기 글로벌 앱 출시",
+    "美에 AI칩 자료 안 내면…韓 기업 GPU 구매 막힐 수도 [김주완의 AX 인사이드]"
   ],
   "recent_sent_articles": [
     {
@@ -2313,6 +2314,13 @@
       "title_ko": "한국 오기 전부터 외국인 잡는다…신세계百, 내년 상반기 글로벌 앱 출시",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kVVZnWmlLdF9lZEhFbmFOWjgwZ0RyVU1rc21RQTNwaWFTckwtbDM0dm5yLW1ldS1iYjEzSkVpMTFMYmdZdjRGNm9ENGlLbFpDUjBMR0U5Tml0MG4ydkhJ?oc=5",
       "ts": 1798665529
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "美에 AI칩 자료 안 내면…韓 기업 GPU 구매 막힐 수도 [김주완의 AX 인사이드]",
+      "url": "https://www.hankyung.com/article/202612301433i",
+      "ts": 1798671837
     }
   ]
 }
