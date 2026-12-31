@@ -336,10 +336,10 @@
     "https://www.hankyung.com/article/202612313591i",
     "https://www.mt.co.kr/tech/2026/12/31/2026123113362018507",
     "https://www.bloter.net/news/articleView.html?idxno=682950",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QMVRDSzFtUlN4X1ZnVjA1ejdmbWJfWndmVUdCaTVOa2pna2tqdU9CVTVodGhQV3hZdTcwUHR5WVRaZlVfeC1HMk1RNEhBNldYVDU4Zzhn?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QMVRDSzFtUlN4X1ZnVjA1ejdmbWJfWndmVUdCaTVOa2pna2tqdU9CVTVodGhQV3hZdTcwUHR5WVRaZlVfeC1HMk1RNEhBNldYVDU4Zzhn?oc=5",
+    "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
   ],
   "titles": [
-    "210억원 ‘군용 로봇개’ 구매 기종 내년 12월말 선정…현대로템 vs LIG D&A 2파전[이현호의 방산!톡]",
     "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
     "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
     "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥",
@@ -488,7 +488,8 @@
     "'샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
     "앤트로픽 클로드, 한국만 기기정보 수집 제외? 개보위 확인 나섰다",
     "창원기전, 엘에스이 지분 먼저 샀다…3000억 반도체 빅딜",
-    "용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상"
+    "용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
+    "LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성"
   ],
   "recent_sent_articles": [
     {
@@ -2401,6 +2402,13 @@
       "title_ko": "용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QMVRDSzFtUlN4X1ZnVjA1ejdmbWJfWndmVUdCaTVOa2pna2tqdU9CVTVodGhQV3hZdTcwUHR5WVRaZlVfeC1HMk1RNEhBNldYVDU4Zzhn?oc=5",
       "ts": 1798711160
+    },
+    {
+      "source": "[단독] 동아일보",
+      "title_en": "",
+      "title_ko": "LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+      "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+      "ts": 1798718048
     }
   ]
 }
