@@ -330,10 +330,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RalEzVFI5eFBjZjNMMmMyRFZnaERLcGo5b25pOG5iSWUwWEl2SXhLZ3hLRFB4dXlzUjdvcVpzU1J2VXUweW1xbzRPdnlKbEltWTVjU2ptYWhUWTFxZERtMw?oc=5",
     "https://www.mk.co.kr/news/business/12246702",
     "https://www.mk.co.kr/news/stock/12246798",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1YXQ2eDFTaFRueDB6RFE0U2pYY0VTRXpaTGNUbVBlZTdqWTlDend4YVFNYlhaalQ2SUVNOTJvMTFUeWVaTjNuYVlFZlRUNjYtRUZ0aENhWlljd2cxUHlj?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1YXQ2eDFTaFRueDB6RFE0U2pYY0VTRXpaTGNUbVBlZTdqWTlDend4YVFNYlhaalQ2SUVNOTJvMTFUeWVaTjNuYVlFZlRUNjYtRUZ0aENhWlljd2cxUHlj?oc=5",
+    "https://www.bloter.net/news/articleView.html?idxno=682941"
   ],
   "titles": [
-    "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인",
     "국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
     "‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
     "'8.32% 최대주주' 우리금융 우리사주조합, 독립이사 추천권 요구",
@@ -482,7 +482,8 @@
     "올해 기술수출 3건 한미약품, 특별성과급 200% 쐈다",
     "쿠팡, 후숙과일 브랜드 ‘더피크’ 론칭한다…새벽배송으로 ‘가장 맛있는 때’ 공략",
     "‘백상예술대상’ 주관 HLL중앙, 하이브 품으로",
-    "GS25, 새해부터 국제택배비 인상…CU도 검토·이마트24는 중단"
+    "GS25, 새해부터 국제택배비 인상…CU도 검토·이마트24는 중단",
+    "넷마블, 계열사 임원이 빌린 USDC…105억 법적 회수 나섰다"
   ],
   "recent_sent_articles": [
     {
@@ -2353,6 +2354,13 @@
       "title_ko": "GS25, 새해부터 국제택배비 인상…CU도 검토·이마트24는 중단",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1YXQ2eDFTaFRueDB6RFE0U2pYY0VTRXpaTGNUbVBlZTdqWTlDend4YVFNYlhaalQ2SUVNOTJvMTFUeWVaTjNuYVlFZlRUNjYtRUZ0aENhWlljd2cxUHlj?oc=5",
       "ts": 1798684611
+    },
+    {
+      "source": "[단독] 블로터",
+      "title_en": "",
+      "title_ko": "넷마블, 계열사 임원이 빌린 USDC…105억 법적 회수 나섰다",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682941",
+      "ts": 1798694858
     }
   ]
 }
