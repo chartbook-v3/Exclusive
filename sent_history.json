@@ -327,10 +327,10 @@
     "https://www.hankyung.com/article/202612301460i",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kVVZnWmlLdF9lZEhFbmFOWjgwZ0RyVU1rc21RQTNwaWFTckwtbDM0dm5yLW1ldS1iYjEzSkVpMTFMYmdZdjRGNm9ENGlLbFpDUjBMR0U5Tml0MG4ydkhJ?oc=5",
     "https://www.hankyung.com/article/202612301433i",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RalEzVFI5eFBjZjNMMmMyRFZnaERLcGo5b25pOG5iSWUwWEl2SXhLZ3hLRFB4dXlzUjdvcVpzU1J2VXUweW1xbzRPdnlKbEltWTVjU2ptYWhUWTFxZERtMw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RalEzVFI5eFBjZjNMMmMyRFZnaERLcGo5b25pOG5iSWUwWEl2SXhLZ3hLRFB4dXlzUjdvcVpzU1J2VXUweW1xbzRPdnlKbEltWTVjU2ptYWhUWTFxZERtMw?oc=5",
+    "https://www.mk.co.kr/news/business/12246702"
   ],
   "titles": [
-    "이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사",
     "삼성전자, 리벨리온에 2억 달러 투자한다",
     "삼성전자, 미래 먹거리로 NPU 낙점…K-AI칩 생태계 키운다",
     "아마존 상품 쿠팡서 되팔아 월 16% 수익…고수익 미끼로 투자 유인",
@@ -479,7 +479,8 @@
     "보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
     "한국 오기 전부터 외국인 잡는다…신세계百, 내년 상반기 글로벌 앱 출시",
     "美에 AI칩 자료 안 내면…韓 기업 GPU 구매 막힐 수도 [김주완의 AX 인사이드]",
-    "올해 기술수출 3건 한미약품, 특별성과급 200% 쐈다"
+    "올해 기술수출 3건 한미약품, 특별성과급 200% 쐈다",
+    "쿠팡, 후숙과일 브랜드 ‘더피크’ 론칭한다…새벽배송으로 ‘가장 맛있는 때’ 공략"
   ],
   "recent_sent_articles": [
     {
@@ -2329,6 +2330,13 @@
       "title_ko": "올해 기술수출 3건 한미약품, 특별성과급 200% 쐈다",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RalEzVFI5eFBjZjNMMmMyRFZnaERLcGo5b25pOG5iSWUwWEl2SXhLZ3hLRFB4dXlzUjdvcVpzU1J2VXUweW1xbzRPdnlKbEltWTVjU2ptYWhUWTFxZERtMw?oc=5",
       "ts": 1798676693
+    },
+    {
+      "source": "[단독] 매일경제",
+      "title_en": "",
+      "title_ko": "쿠팡, 후숙과일 브랜드 ‘더피크’ 론칭한다…새벽배송으로 ‘가장 맛있는 때’ 공략",
+      "url": "https://www.mk.co.kr/news/business/12246702",
+      "ts": 1798677945
     }
   ]
 }
