@@ -337,10 +337,10 @@
     "https://www.mt.co.kr/tech/2026/12/31/2026123113362018507",
     "https://www.bloter.net/news/articleView.html?idxno=682950",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QMVRDSzFtUlN4X1ZnVjA1ejdmbWJfWndmVUdCaTVOa2pna2tqdU9CVTVodGhQV3hZdTcwUHR5WVRaZlVfeC1HMk1RNEhBNldYVDU4Zzhn?oc=5",
-    "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
+    "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+    "https://www.hankyung.com/article/202701015017i"
   ],
   "titles": [
-    "삼성전자, 스마트글래스 규정 마련…DX '조건부허용'·DS '제한'",
     "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
     "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥",
     "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다",
@@ -489,7 +489,8 @@
     "앤트로픽 클로드, 한국만 기기정보 수집 제외? 개보위 확인 나섰다",
     "창원기전, 엘에스이 지분 먼저 샀다…3000억 반도체 빅딜",
     "용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
-    "LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성"
+    "LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+    "AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주"
   ],
   "recent_sent_articles": [
     {
@@ -2409,6 +2410,13 @@
       "title_ko": "LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
       "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
       "ts": 1798718048
+    },
+    {
+      "source": "[단독] 한국경제",
+      "title_en": "",
+      "title_ko": "AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+      "url": "https://www.hankyung.com/article/202701015017i",
+      "ts": 1798785385
     }
   ]
 }
