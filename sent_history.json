@@ -338,10 +338,10 @@
     "https://www.bloter.net/news/articleView.html?idxno=682950",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QMVRDSzFtUlN4X1ZnVjA1ejdmbWJfWndmVUdCaTVOa2pna2tqdU9CVTVodGhQV3hZdTcwUHR5WVRaZlVfeC1HMk1RNEhBNldYVDU4Zzhn?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
-    "https://www.hankyung.com/article/202701015017i"
+    "https://www.hankyung.com/article/202701015017i",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tb2dtN0cxWlYwbFFZX25Bbnd2Zl9rX0VWTDM3STZLMXFsYXFRVnVGemstS1djMzl2QnBXeXBpUWZqaExIOHpmdEdpY3VYRmE3RV94X0Jn?oc=5"
   ],
   "titles": [
-    "삼성전자, 평택 P5 용적률 450% 확정…캐파 50% 확대",
     "포스코퓨처엠, 中 내화물 합작사 청산…그룹 구조조정 불똥",
     "한전이 공들였던 사우디 원전 美가 가져갈듯... 한국선 현대건설 참여한다",
     "국민연금·KIC 美 엣지 데이터센터 펀드에 1조 베팅",
@@ -490,7 +490,8 @@
     "창원기전, 엘에스이 지분 먼저 샀다…3000억 반도체 빅딜",
     "용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
     "LG CNS 등 LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-    "AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주"
+    "AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+    "‘세무냥이’ 여친·가족, 구글·AI 계정 20여개 빌려줬다"
   ],
   "recent_sent_articles": [
     {
@@ -2417,6 +2418,13 @@
       "title_ko": "AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
       "url": "https://www.hankyung.com/article/202701015017i",
       "ts": 1798785385
+    },
+    {
+      "source": "[단독] 중앙일보",
+      "title_en": "",
+      "title_ko": "‘세무냥이’ 여친·가족, 구글·AI 계정 20여개 빌려줬다",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tb2dtN0cxWlYwbFFZX25Bbnd2Zl9rX0VWTDM3STZLMXFsYXFRVnVGemstS1djMzl2QnBXeXBpUWZqaExIOHpmdEdpY3VYRmE3RV94X0Jn?oc=5",
+      "ts": 1798786362
     }
   ]
 }
